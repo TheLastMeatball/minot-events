@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"
+  />
+  <meta name="referrer" content="no-referrer" />
+  <title>Minot Events Hub | Minot AFB &amp; Greater Minot Area</title>
+  <meta
+    name="description"
+    content="Minot AFB and Greater Minot Area events: today's schedule, monthly calendar, 5th FSS on-base activities, local sports, and community happenings, updated every 6 hours."
+  />
+  <meta name="theme-color" content="#0b1930" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Minot Events" />
+  <link rel="manifest" href="manifest.json?v=17" />
+  <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png?v=17" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=17" />
+  <link rel="stylesheet" href="styles.css?v=19" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img class="brand-mark-img" src="icons/icon-192.png" alt="" width="38" height="38" />
+        <div>
+          <span class="brand-title">Minot Events Hub</span>
+          <span class="brand-subtitle">Minot AFB &amp; Magic City</span>
+        </div>
+      </a>
+
+      <nav class="header-nav hide-md" aria-label="Page sections">
+        <a href="#today-section" class="nav-link">Today</a>
+        <a href="#calendar-section" class="nav-link">Calendar</a>
+        <a href="#leagues-section" class="nav-link">Leagues &amp; Links</a>
+        <a href="#categories-section" class="nav-link">Categories</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="btn-app-guide" class="btn btn-header btn-header-app" type="button" title="Save Minot Events as an icon on your phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <span>Get App</span>
+        </button>
+        <button id="btn-subscribe" class="btn btn-header" type="button" title="Subscribe in Apple, Google, or Outlook Calendar">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span class="hide-xs">Sync Calendar</span>
+        </button>
+        <button id="btn-sources" class="btn btn-header" type="button" title="View automated bot sync status">
+          <span id="status-dot" class="status-dot status-ok" aria-hidden="true"></span>
+          <span class="hide-xs">Sources</span>
+        </button>
+        <button id="btn-theme" class="btn btn-icon-header" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="icon-sun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Military-Focused Hero Banner -->
+  <section id="top" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          MINOT AFB &middot; GREATER MINOT AREA
+        </div>
+        <h1 class="hero-title">See What's Happening in Minot!</h1>
+      </div>
+
+      <div class="hero-stats" id="hero-stats" aria-label="Live event counts">
+        <button type="button" class="hero-stat" data-jump="today">
+          <span class="hero-stat-num" id="stat-today">0</span>
+          <span class="hero-stat-label">Today</span>
+        </button>
+        <button type="button" class="hero-stat" data-jump="weekend">
+          <span class="hero-stat-num" id="stat-weekend">0</span>
+          <span class="hero-stat-label">This Weekend</span>
+        </button>
+        <button type="button" class="hero-stat hero-stat-base" data-jump="on-base">
+          <span class="hero-stat-num" id="stat-onbase">0</span>
+          <span class="hero-stat-label">On-Base (MAFB)</span>
+        </button>
+        <button type="button" class="hero-stat hero-stat-free" data-jump="free">
+          <span class="hero-stat-num" id="stat-free">0</span>
+          <span class="hero-stat-label">Free Events</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Top Command Bar: All / On-Base / Off-Base + Search -->
+  <div class="command-bar-wrap">
+    <div class="container command-bar">
+      <div class="segmented" role="group" aria-label="Location filter" id="scope-filter">
+        <button type="button" class="seg-btn active" data-scope="all">All</button>
+        <button type="button" class="seg-btn" data-scope="on-base">On-Base (MAFB)</button>
+        <button type="button" class="seg-btn" data-scope="off-base">Off-Base (Minot)</button>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="search-input" type="search" placeholder="Search events, venues, hockey, trivia, free…" autocomplete="off" />
+        <button id="btn-clear-search" class="clear-search hidden" type="button" aria-label="Clear search">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <!-- Instant Search Results Overlay Section (only visible when typing a search query) -->
+    <section id="search-results-section" class="page-section hidden" aria-live="polite">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="search-results-title">Search Results</h2>
+          <p class="section-sub" id="search-results-sub"></p>
+        </div>
+        <button id="btn-exit-search" class="btn btn-secondary btn-sm" type="button">Clear Search</button>
+      </div>
+      <div id="search-results-grid" class="spotlight-grid"></div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 1: TODAY'S EVENTS (Front and Center!)
+         ========================================================= -->
+    <section id="today-section" class="page-section" aria-labelledby="today-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="today-heading" class="section-title">Happening Today</h2>
+          <p id="today-date-sub" class="section-sub">Loading Minot schedule…</p>
+        </div>
+
+        <div class="pill-switch" role="tablist" aria-label="Quick timeframe" id="spotlight-tabs">
+          <button type="button" class="pill-btn active" data-spot="today">Today</button>
+          <button type="button" class="pill-btn" data-spot="tonight">Tonight (5 PM+)</button>
+          <button type="button" class="pill-btn" data-spot="tomorrow">Tomorrow</button>
+          <button type="button" class="pill-btn" data-spot="weekend">This Weekend</button>
+          <button type="button" class="pill-btn" data-spot="week">Next 7 Days</button>
+        </div>
+      </div>
+
+      <!-- Auto-shown only while 5th FSS has a live Holiday Hours flyer posted -->
+      <div id="fss-holiday-banner" class="holiday-banner-slot hidden"></div>
+
+      <div id="spotlight-feed" aria-live="polite">
+        <div class="loading-state">
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading today's Minot AFB &amp; Magic City events…</p>
+        </div>
+      </div>
+
+      <!-- On-Base This Week shelf for dorm Airmen (shown in All view) -->
+      <div id="onbase-shelf" class="onbase-shelf hidden"></div>
+
+      <!-- Auto-populated "Coming Up Next" shelf when Today has only a few events -->
+      <div id="upnext-shelf" class="upnext-shelf hidden"></div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: MONTHLY CALENDAR (Second!)
+         ========================================================= -->
+    <section id="calendar-section" class="page-section" aria-labelledby="calendar-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="calendar-heading" class="section-title">Monthly Calendar</h2>
+        </div>
+
+        <div class="cal-legend" aria-label="Calendar color key">
+          <span class="legend-item"><span class="cal-dot cal-dot-base"></span> On-Base (MAFB)</span>
+          <span class="legend-item"><span class="cal-dot cal-dot-community"></span> Off-Base (Minot)</span>
+        </div>
+      </div>
+
+      <div class="calendar-layout">
+        <div class="calendar-card">
+          <div class="cal-header">
+            <button id="cal-prev" class="btn btn-secondary btn-sm" type="button" aria-label="Previous month">&larr; Prev</button>
+            <div class="cal-header-center">
+              <h3 id="cal-month-label" class="cal-month-label"></h3>
+              <button id="cal-today-btn" class="btn-link" type="button">Jump to Today</button>
+            </div>
+            <button id="cal-next" class="btn btn-secondary btn-sm" type="button" aria-label="Next month">Next &rarr;</button>
+          </div>
+          <div class="cal-weekdays" aria-hidden="true">
+            <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+          </div>
+          <div id="cal-grid" class="cal-grid"></div>
+        </div>
+
+        <aside class="cal-agenda-card" aria-live="polite">
+          <div id="cal-selected-header" class="agenda-header"></div>
+          <div id="cal-selected-list" class="agenda-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: JOIN A LEAGUE & BASE / COMMUNITY QUICK LINKS
+         ========================================================= -->
+    <section id="leagues-section" class="page-section" aria-labelledby="leagues-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="leagues-heading" class="section-title">Join a League &amp; Quick Links</h2>
+        </div>
+      </div>
+
+      <div class="leagues-columns">
+        <!-- On-Base Column -->
+        <div class="league-col league-col-base">
+          <div class="league-col-banner league-banner-base">
+            <div class="league-banner-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <strong>MINOT AFB ONLY &middot; VALID DoD ID REQUIRED</strong>
+            </div>
+            <span class="league-banner-sub">Military, families &amp; authorized DoD ID holders only (not open to the general public)</span>
+          </div>
+          <div class="league-list">
+            <a class="league-item" href="https://5thforcesupport.com/mcadoo-fitness-center/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>McAdoo Fitness &amp; Intramural Sports</strong>
+                <p>Squadron basketball, volleyball, soccer, softball, climbing wall &amp; 24/7 gym access. Call 701-723-2145.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/bowling/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Rough Rider Lanes: Bowling, Leagues &amp; Game Watch</strong>
+                <p id="fac-bowling-hours">Hours auto-synced from 5th FSS. Multi-sport simulator, leagues &amp; major sports on TV. Call 701-727-4715.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/outdoor-recreation/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Outdoor Recreation (ODR) &amp; Equipment Rentals</strong>
+                <p>Ski &amp; adventure trips, archery, paintball, indoor pool, campers &amp; gear rentals. Call 701-723-3648.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/information-tickets-travel/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Information, Tickets &amp; Travel (ITT)</strong>
+                <p>Discounted military tickets (Disney, Universal, Go City passes) &amp; hotel deals. Call 701-723-3648.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/rockers-bar-grill/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Rockers Bar &amp; Grill</strong>
+                <p>Karaoke nights, progressive bingo, Friday Flicks double-features &amp; base social nights.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/youth-sports/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Base Youth Sports, Auto Hobby &amp; Arts/Crafts</strong>
+                <p>On-base youth leagues, Youth Center programs, and M&amp;FRC family workshops.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Off-Base Column -->
+        <div class="league-col league-col-community">
+          <div class="league-col-banner league-banner-community">
+            <div class="league-banner-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <strong>GREATER MINOT &middot; OPEN TO THE PUBLIC</strong>
+            </div>
+            <span class="league-banner-sub">Off-base leagues, arenas &amp; local clubs open to everyone</span>
+          </div>
+          <div class="league-list">
+            <a class="league-item" href="https://www.quickscores.com/ymcaminot" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Minot Family YMCA: Leagues &amp; QuickScores</strong>
+                <p>Adult basketball, volleyball, cornhole &amp; youth sports league schedules and sign-ups.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://minotparks.com/programs-activities/adult-programs/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Minot Park District: Adult Softball &amp; Rec</strong>
+                <p>Men's, women's &amp; co-ed slow-pitch softball leagues and seasonal city recreation programs.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://minotparks.com/maysa-arena/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Maysa Arena: Open Skate &amp; Open Hockey</strong>
+                <p>Public ice skating, stick &amp; puck sessions, plus home ice for Minotauros &amp; MSU hockey.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://www.minotseniorhockey.com/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>MASH Adult Hockey League</strong>
+                <p>Minot Adult Senior Hockey: organized local adult rec &amp; competitive ice hockey.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="http://www.minotrifleandpistol.com/calendar.html" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Minot Rifle &amp; Pistol Club (MRPC)</strong>
+                <p>Action pistol &amp; multi-gun matches (USPSA practical pistol, IDPA defensive pistol, rifle/pistol/shotgun), .22 rifle nights &amp; long-range shoots. Beginners welcome.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a class="league-item" href="https://5thforcesupport.com/golf-course/" target="_blank" rel="noopener noreferrer">
+              <div class="league-item-main">
+                <strong>Rough Rider Golf Course (Minot AFB / US-83)</strong>
+                <p id="fac-golf-hours">9-hole course off US Highway 83 (open to military with E1-E4 discounts and general public). Spring-Fall hours &amp; tournaments auto-synced. Call 701-723-3164.</p>
+              </div>
+              <span class="league-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: BROWSE BY CATEGORY
+         ========================================================= -->
+    <section id="categories-section" class="page-section" aria-labelledby="categories-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="categories-heading" class="section-title">Browse by Category</h2>
+        </div>
+
+        <div class="cat-tools">
+          <select id="source-select" class="select-input" aria-label="Filter by source">
+            <option value="all">All Sources</option>
+          </select>
+          <button id="btn-reset-cat" class="btn btn-secondary btn-sm hidden" type="button">Reset Category</button>
+        </div>
+      </div>
+
+      <!-- Visual Category Cards -->
+      <div id="category-grid" class="category-grid" aria-label="Event categories"></div>
+
+      <!-- Filtered Upcoming List for Selected Category -->
+      <div class="cat-results-bar">
+        <h3 id="cat-results-heading" class="cat-results-title">All Upcoming Events</h3>
+        <span id="cat-results-count" class="cat-results-count"></span>
+      </div>
+
+      <div id="category-feed" class="category-feed" aria-live="polite"></div>
+
+      <div id="load-more-wrap" class="load-more-wrap hidden">
+        <button id="btn-load-more" class="btn btn-secondary" type="button">Show More Events</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Minot Events Hub</strong>: Built for the Airmen &amp; families of Minot Air Force Base and the Greater Minot community.
+        <p class="footer-note">
+          Auto-pulled every 6 hours from public Minot AFB &amp; local community calendars (5th FSS, Visit Minot, Minot State University, Mouse River Players, Minot Public Library, Northern Sentry, Bottineau Winter Park, YMCA &amp; local clubs).
+          Always check the official event link for weather updates, base access, or registration. All times in Central Time (CT).
+        </p>
+        <p class="footer-note footer-disclaimer">
+          Unofficial community resource. Not affiliated with or endorsed by the U.S. Air Force, Department of War, the City of Minot, or any websites/organizations that appear on this page.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Event Detail Modal -->
+  <dialog id="event-modal" class="modal">
+    <div class="modal-card">
+      <div id="modal-banner" class="modal-banner hidden"></div>
+      <div class="modal-body">
+        <div class="modal-head">
+          <div id="modal-badges" class="card-badges"></div>
+          <button id="modal-close" class="btn btn-icon" type="button" aria-label="Close details">&times;</button>
+        </div>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <div id="modal-meta" class="modal-meta"></div>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div class="modal-actions">
+          <a id="modal-source-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+            View Official Event &nearr;
+          </a>
+          <button id="modal-share-btn" class="btn btn-secondary" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            <span>Share</span>
+          </button>
+          <a id="modal-gcal-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">
+            + Google Cal
+          </a>
+          <button id="modal-ics-btn" class="btn btn-secondary" type="button">
+            .ics
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 5th FSS Holiday / Special Hours Flyer Modal -->
+  <dialog id="holiday-modal" class="modal modal-wide">
+    <div class="modal-card modal-pad">
+      <div class="modal-head">
+        <h2 id="holiday-modal-title" class="modal-title-sm">Minot AFB Facility Holiday Hours</h2>
+        <button class="btn btn-icon modal-dismiss" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="holiday-modal-body" class="holiday-flyer-wrap"></div>
+      <div class="modal-actions holiday-modal-actions">
+        <a id="holiday-modal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          Open Full Size &nearr;
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Save as Phone App Modal -->
+  <dialog id="app-modal" class="modal">
+    <div class="modal-card modal-pad">
+      <div class="modal-head">
+        <h2 class="modal-title-sm">Put Minot Events on Your Phone</h2>
+        <button class="btn btn-icon modal-dismiss" type="button" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-intro">
+        No App Store download needed. Save this site straight to your phone screen so it opens in one tap like a regular app.
+      </p>
+
+      <div id="native-install-wrap" class="native-install-wrap hidden">
+        <button id="btn-native-install" class="btn btn-primary btn-block" type="button">
+          Install Minot Events App (1 Tap)
+        </button>
+      </div>
+
+      <div class="segmented app-os-tabs" role="tablist" id="app-os-tabs">
+        <button type="button" class="seg-btn active" data-os="ios">iPhone (Safari)</button>
+        <button type="button" class="seg-btn" data-os="android">Android (Chrome)</button>
+      </div>
+
+      <!-- iPhone Visual Steps -->
+      <ol id="steps-ios" class="install-steps">
+        <li class="install-step">
+          <span class="step-badge">1</span>
+          <div class="step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          </div>
+          <div>
+            <strong>Tap the Share button</strong>
+            <p>Look at the bottom middle of Safari for the square with the upward arrow.</p>
+          </div>
+        </li>
+        <li class="install-step">
+          <span class="step-badge">2</span>
+          <div class="step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          </div>
+          <div>
+            <strong>Tap "Add to Home Screen"</strong>
+            <p>Scroll down the share sheet until you see the plus-box icon.</p>
+          </div>
+        </li>
+        <li class="install-step">
+          <span class="step-badge">3</span>
+          <div class="step-icon-box step-icon-app" aria-hidden="true">
+            <img src="icons/icon-192.png" alt="" width="42" height="42" />
+          </div>
+          <div>
+            <strong>Tap "Add" in the top-right</strong>
+            <p>Done! The <strong>Minot Events</strong> icon now lives on your Home Screen.</p>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Android Visual Steps -->
+      <ol id="steps-android" class="install-steps hidden">
+        <li class="install-step">
+          <span class="step-badge">1</span>
+          <div class="step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+          </div>
+          <div>
+            <strong>Tap the menu button (&vellip;)</strong>
+            <p>Look in the top-right corner of Chrome.</p>
+          </div>
+        </li>
+        <li class="install-step">
+          <span class="step-badge">2</span>
+          <div class="step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="8" x2="12" y2="14"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+          </div>
+          <div>
+            <strong>Tap "Add to Home screen" or "Install app"</strong>
+            <p>Chrome will prompt you with the Minot Events icon.</p>
+          </div>
+        </li>
+        <li class="install-step">
+          <span class="step-badge">3</span>
+          <div class="step-icon-box step-icon-app" aria-hidden="true">
+            <img src="icons/icon-192.png" alt="" width="42" height="42" />
+          </div>
+          <div>
+            <strong>Tap "Install" or "Add"</strong>
+            <p>Done! Opens full-screen as <strong>Minot Events</strong> right from your phone's app grid.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </dialog>
+
+  <!-- Subscribe Modal -->
+  <dialog id="subscribe-modal" class="modal">
+    <div class="modal-card modal-pad">
+      <div class="modal-head">
+        <h2 class="modal-title-sm">Subscribe to Auto-Updating Calendars</h2>
+        <button class="btn btn-icon modal-dismiss" type="button" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-intro">
+        Add any of these live <code>.ics</code> feeds to Apple Calendar, Google Calendar, or Outlook.
+        Your phone stays updated automatically whenever the bot syncs.
+      </p>
+      <div class="feed-list">
+        <div class="feed-item">
+          <div>
+            <strong>All Minot AFB &amp; Community Events</strong>
+            <div class="feed-sub">Every on-base and off-base listing in one feed</div>
+          </div>
+          <div class="feed-btns">
+            <a class="btn btn-secondary btn-sm" href="data/minot-events.ics" download>Download .ics</a>
+            <button class="btn btn-ghost btn-sm copy-feed-btn" type="button" data-feed="data/minot-events.ics">Copy URL</button>
+          </div>
+        </div>
+        <div class="feed-item">
+          <div>
+            <strong>Minot AFB (On-Base Only)</strong>
+            <div class="feed-sub">5th FSS &amp; Minot AFB community events</div>
+          </div>
+          <div class="feed-btns">
+            <a class="btn btn-secondary btn-sm" href="data/on-base.ics" download>Download .ics</a>
+            <button class="btn btn-ghost btn-sm copy-feed-btn" type="button" data-feed="data/on-base.ics">Copy URL</button>
+          </div>
+        </div>
+        <div class="feed-item">
+          <div>
+            <strong>Shooting Sports &amp; MRPC Competitions</strong>
+            <div class="feed-sub">USPSA, IDPA, Multi-Gun, Buffalo Shoot, clinics &amp; more</div>
+          </div>
+          <div class="feed-btns">
+            <a class="btn btn-secondary btn-sm" href="data/shooting-sports.ics" download>Download .ics</a>
+            <button class="btn btn-ghost btn-sm copy-feed-btn" type="button" data-feed="data/shooting-sports.ics">Copy URL</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Sources / Bot Health Modal -->
+  <dialog id="sources-modal" class="modal">
+    <div class="modal-card modal-pad">
+      <div class="modal-head">
+        <h2 class="modal-title-sm">Automated Feed Sources</h2>
+        <button class="btn btn-icon modal-dismiss" type="button" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-intro" id="sources-meta">
+        Synced automatically every 6 hours.
+      </p>
+      <div id="sources-list" class="sources-list"></div>
+    </div>
+  </dialog>
+
+  <!-- Mobile-Only Floating "Save as Phone App" Bar (auto-hides once installed) -->
+  <aside id="mobile-install-bar" class="mobile-install-bar hidden" aria-label="Save Minot Events as a phone app">
+    <img class="install-bar-icon" src="icons/icon-192.png" alt="" width="40" height="40" />
+    <div class="install-bar-copy">
+      <strong>Save Minot Events as a Phone App!</strong>
+    </div>
+    <button id="btn-bar-install" class="btn btn-install-cta" type="button">Get App</button>
+    <button id="btn-bar-dismiss" class="install-bar-close" type="button" aria-label="Dismiss">&times;</button>
+  </aside>
+
+  <script type="module" src="app.js?v=19"></script>
+</body>
+</html>

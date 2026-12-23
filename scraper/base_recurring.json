@@ -1,0 +1,26 @@
+{
+  "_notes": [
+    "Optional manual overrides for base nights NOT yet listed on 5thforcesupport.com.",
+    "NOTE: Rough Rider Lanes Thursday $2 Bowling, Saturday 18+ Afterhours, and Rough Rider Golf Course hours/tournaments are ALREADY scraped LIVE every 6 hours by scraper/adapters/fss_facilities.py.",
+    "Only flip 'enabled' to true below for extra nights (like League Bowling Night) until 5th FSS posts them on their website.",
+    "weekdays: 0=Mon, 1=Tue, 2=Wed, 3=Thu, 4=Fri, 5=Sat, 6=Sun"
+  ],
+  "horizon_days": 45,
+  "items": [
+    {
+      "id": "rrl-bowling-league",
+      "enabled": false,
+      "title": "Rough Rider Lanes: Base Bowling League Night",
+      "weekdays": [2],
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "venue": "Rough Rider Lanes",
+      "address": "140 Peacekeeper Place, Minot AFB, ND",
+      "cost": "",
+      "url": "https://5thforcesupport.com/bowling/",
+      "categories": ["Sports", "Food & Social"],
+      "description": "Weekly base bowling league night at Rough Rider Lanes. Call 701-727-4715 to sign up a team or join as an individual.",
+      "exclude_dates": []
+    }
+  ]
+}

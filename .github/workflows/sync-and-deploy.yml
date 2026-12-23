@@ -1,0 +1,74 @@
+name: Sync Minot Events & Deploy Site
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (UTC)
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "site/data/**"
+
+# Least-privilege default: deny all permissions unless explicitly granted per job
+permissions: {}
+
+concurrency:
+  group: "pages-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync Minot AFB & community event feeds
+        run: python3 scraper/sync.py
+
+      - name: Commit refreshed event feeds if changed
+        run: |
+          git config user.name "Minot Events Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-sync Minot event feeds"
+            git push
+          else
+            echo "No event changes detected."
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

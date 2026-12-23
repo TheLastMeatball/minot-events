@@ -1,0 +1,1263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Minot Events Hub//Automated Aggregator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minot AFB (On-Base) Events
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:631fef5b2914@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:[MAFB] NAF Job Fair
+LOCATION:The B-Fifty Brew\, 202 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/naf-job-fair-2/2026-12-23/
+DESCRIPTION:We’re hiring! Looking for your next career opportunity? Stop by
+  B-Fifty Brew on Wednesdays throughout December for our upcoming NAF Job F
+ airs! 📅 Dates: December 2\, 9\, 16 & 23 ⏰ Time: 11:00 AM – 1:00 PM 📍 Locat
+ ion: B-Fifty Brew Bring your resume and any relevant supporting documents\
+ , as on-the-spot hiring… | Source: 5th FSS (Minot AFB) | Details: https://
+ 5thforcesupport.com/event/naf-job-fair-2/2026-12-23/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:46c7274e8b31@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:[MAFB] AFGSC Family Day
+URL:https://5thforcesupport.com/event/afgsc-family-day-7/
+DESCRIPTION:For all 5 FSS holiday hours of operation\, visit our website ht
+ tps://5thforcesupport.com/ | Source: 5th FSS (Minot AFB) | Details: https:
+ //5thforcesupport.com/event/afgsc-family-day-7/
+CATEGORIES:Family & Kids,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:db6040b786ca@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[MAFB] Christmas Day
+URL:https://5thforcesupport.com/event/christmas-day/
+DESCRIPTION:For all 5 FSS holiday hours of operation\, visit our website ht
+ tps://5thforcesupport.com/ | Source: 5th FSS (Minot AFB) | Details: https:
+ //5thforcesupport.com/event/christmas-day/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:1fc5de7ab1f7@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20261225T223000Z
+DTEND:20261226T050000Z
+SUMMARY:[MAFB] Friday Flicks
+URL:https://5thforcesupport.com/event/friday-flicks-2-2/2026-12-25/
+DESCRIPTION:Grab some free popcorn and join us at Rockers Bar & Grill for F
+ riday Flicks! Enjoy a double-feature lineup of movies throughout November\
+ , with each showing beginning at 4:30PM. | Source: 5th FSS (Minot AFB) | D
+ etails: https://5thforcesupport.com/event/friday-flicks-2-2/2026-12-25/
+CATEGORIES:Arts & Music,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce705410852@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2026-12-26/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2026-12-26/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:b0ba0be9b3b6@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20261227T030000Z
+DTEND:20261227T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:14465d24c4f4@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[MAFB] FREE BOOK DAY!!
+URL:https://www.amazon.com/stores/author/B0F6H5RNG3/allbooks?ccs_id=75b1a18
+ 0-e63d-4cca-baff-8452ba117e77
+DESCRIPTION:All e-books and short stories by author FR Thompson FREE for th
+ e Minot AFB community on Monday December 28th! | Source: Northern Sentry |
+  Details: https://www.amazon.com/stores/author/B0F6H5RNG3/allbooks?ccs_id=
+ 75b1a180-e63d-4cca-baff-8452ba117e77
+CATEGORIES:Community & Fair,Free
+END:VEVENT
+BEGIN:VEVENT
+UID:2681693da87e@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MAFB] New Year’s Day
+URL:https://5thforcesupport.com/event/new-years-day-2/
+DESCRIPTION:For all 5 FSS holiday hours of operation\, visit our website ht
+ tps://5thforcesupport.com/ | Source: 5th FSS (Minot AFB) | Details: https:
+ //5thforcesupport.com/event/new-years-day-2/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:bf08fe4f7234@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-01-02/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-01-02/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:188f224f0591@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270103T030000Z
+DTEND:20270103T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:9260d34e1b5a@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[MAFB] AFGSC Family Day
+URL:https://5thforcesupport.com/event/afgsc-family-day-8/
+DESCRIPTION:For all 5 FSS holiday hours of operation\, visit our website ht
+ tps://5thforcesupport.com/ | Source: 5th FSS (Minot AFB) | Details: https:
+ //5thforcesupport.com/event/afgsc-family-day-8/
+CATEGORIES:Family & Kids,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:b297a6424e60@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270104T103000Z
+DTEND:20270130T033000Z
+SUMMARY:[MAFB] Biggest Loser 2027
+URL:https://5thforcesupport.com/event/biggest-loser-2027/
+DESCRIPTION:Ready to take on a new challenge in 2027? Join the Biggest Lose
+ r Challenge at McAdoo Fitness Center for six months of motivation\, dedica
+ tion\, and healthier habits! The challenge kicks off with initial weigh-in
+ s January 4–29\, 2027. Participants will compete for a prize awarded to th
+ e person with the greatest… | Source: 5th FSS (Minot AFB) | Details: https
+ ://5thforcesupport.com/event/biggest-loser-2027/
+CATEGORIES:Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:f43d415c4227@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270107T220000Z
+DTEND:20270108T030000Z
+SUMMARY:[MAFB] Rough Rider Lanes: $2 Bowling Night
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:$2 per game bowling every Thursday at Rough Rider Lanes (plus M
+ ulti-Sport Simulator and snack bar). Call 701-727-4715 for lane availabili
+ ty or holiday hours. | Source: 5th FSS Facilities (Live) | Details: https:
+ //5thforcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:5e82074308e1@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:[MAFB] Paint & Sip
+URL:https://5thforcesupport.com/event/paint-sip-5/
+DESCRIPTION:PAINT\, SIP & GET CREATIVE! Ready for a night full of fun\, cre
+ ativity\, and a little color? Join us on January 7 & 21 from 6 PM – 9 PM f
+ or a lively\, beginner-friendly Paint & Sip night with arts and crafts! Po
+ ur a glass\, grab a brush\, and let your creativity flow! No experience ne
+ eded – just bring your imagination and… | Source: 5th FSS (Minot AFB) | De
+ tails: https://5thforcesupport.com/event/paint-sip-5/
+CATEGORIES:Family & Kids,Arts & Music
+END:VEVENT
+BEGIN:VEVENT
+UID:312a3bf34018@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270108T160000Z
+DTEND:20270108T160000Z
+SUMMARY:[MAFB] New Year\, New Strides 5K
+URL:https://5thforcesupport.com/event/new-year-new-strides-5k/
+DESCRIPTION:New Year\, New Strides 5K! 🎉 Start 2027 on the right foot and r
+ un into the new year with us! Join us for a 5K (3.1 miles) at McAdoo Fitne
+ ss Center or the Dakrat Dome. Whether you’re chasing a new personal best o
+ r simply looking to get moving\, this is the perfect way to kick off the y
+ ear! Date: January 8\, 2027 Time… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/new-year-new-strides-5k/
+CATEGORIES:Fitness,Outdoors & Rec
+END:VEVENT
+BEGIN:VEVENT
+UID:ebf64e1a59fc@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270108T190000Z
+DTEND:20270108T200000Z
+SUMMARY:[MAFB] Conversations with the Mayor
+URL:https://5thforcesupport.com/event/conversations-with-the-mayor/
+DESCRIPTION:Conversations with the Mayor is an educational series where May
+ or will share insights about his role in the community and lead open discu
+ ssions on topics related to North Dakota government\, history\, economics\
+ , and current events. Each session is designed around North Dakota educati
+ onal standards and tailored to… | Source: 5th FSS (Minot AFB) | Details: h
+ ttps://5thforcesupport.com/event/conversations-with-the-mayor/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b9481f1479@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270108T220000Z
+DTEND:20270109T030000Z
+SUMMARY:[MAFB] Club Member Luau
+URL:https://5thforcesupport.com/event/club-member-luau/
+DESCRIPTION:ALOHA! Get ready for a night of fun at our Club Member Apprecia
+ tion Luau! Join us January 8 at the Jimmy Doolittle Center for an evening 
+ filled with giveaways\, delicious food\, prizes\, and island vibes! Club m
+ embers enjoy a FREE buffet from 1630–1830. Non-members are welcome too for
+  just $10 per person or $30 per… | Source: 5th FSS (Minot AFB) | Details: 
+ https://5thforcesupport.com/event/club-member-luau/
+CATEGORIES:Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:7809bb299e63@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270108T223000Z
+DTEND:20270109T040000Z
+SUMMARY:[MAFB] Friday Flicks
+URL:https://5thforcesupport.com/event/friday-flicks-6/2027-01-08/
+DESCRIPTION:Grab some free popcorn and join us at Rockers Bar & Grill for F
+ riday Flicks! Enjoy a double-feature lineup of movies throughout the month
+ \, with each showing beginning at 4:30PM. | Source: 5th FSS (Minot AFB) | 
+ Details: https://5thforcesupport.com/event/friday-flicks-6/2027-01-08/
+CATEGORIES:Arts & Music,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:d52661259e94@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-01-09/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-01-09/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:eebb6867a685@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270109T150000Z
+DTEND:20270109T180000Z
+SUMMARY:[MAFB] Kids Paint Class
+URL:https://5thforcesupport.com/event/kids-paint-class-3/
+DESCRIPTION:LITTLE ARTISTS\, BIG IMAGINATIONS! Get ready for a morning full
+  of color\, creativity and FUN! Join us on January 9 & 23 from 9 AM – 12 P
+ M for our exciting Kids’ Art & Crafts Classes! Designed especially for lit
+ tle creatives\, our beginner-friendly classes are all about exploring\, ex
+ perimenting and having fun while… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/kids-paint-class-3/
+CATEGORIES:Family & Kids,Arts & Music,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:b625aa0f0924@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270109T190000Z
+DTEND:20270109T230000Z
+SUMMARY:[MAFB] Dinosaur Discoveries
+URL:https://5thforcesupport.com/event/dinosaur-discoveries/
+DESCRIPTION:Get ready for a prehistoric adventure! Stomp on over to the MAF
+ B Library for Dinosaur Discoveries ! Join us for a dino-mite afternoon fil
+ led with crafts\, fun activities\, and dinosaur-themed adventures for kids
+  of all ages. January 9\, 2027 1:00 PM MAFB Library Bring your little expl
+ orers and get ready to ROAR into… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/dinosaur-discoveries/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:a15569fe95a9@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270110T030000Z
+DTEND:20270110T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:810c79bebaa8@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270111T140000Z
+DTEND:20270111T210000Z
+SUMMARY:[MAFB] New Provider Orientation
+LOCATION:Family Child Care\, 168 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/new-provider-orientation/2027-01-11/
+DESCRIPTION:This orientation is a great opportunity to learn about the FCC 
+ program\, explore the requirements\, and discover the benefits and support
+  available to providers. What You’ll Learn: Family Child Care (FCC) progra
+ m overview. Licensing and certification requirements. Health\, safety\, an
+ d sanitation standards. Child… | Source: 5th FSS (Minot AFB) | Details: ht
+ tps://5thforcesupport.com/event/new-provider-orientation/2027-01-11/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:a3b5c226e798@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270111T140000Z
+DTEND:20270112T210000Z
+SUMMARY:[MAFB] Yellow Belt Process Improvement Fundamentals Class
+URL:https://5thforcesupport.com/event/yellow-belt-process-improvement-funda
+ mentals-class-2/
+DESCRIPTION:READY TO LEVEL UP YOUR WORKFLOW? EARN YOUR YELLOW BELT! Looking
+  to sharpen your skills\, improve efficiency\, and make your day-to-day wo
+ rkflow run a little smoother? Join the Yellow Belt Class \, hosted by the 
+ 5th FSS Manpower Office at the Atomic Spark Innovation Lab! Learn new tool
+ s\, explore ways to improve… | Source: 5th FSS (Minot AFB) | Details: http
+ s://5thforcesupport.com/event/yellow-belt-process-improvement-fundamentals
+ -class-2/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:4e3de3385774@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270112T140000Z
+DTEND:20270112T210000Z
+SUMMARY:[MAFB] New Provider Orientation
+LOCATION:Family Child Care\, 168 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/new-provider-orientation/2027-01-12/
+DESCRIPTION:This orientation is a great opportunity to learn about the FCC 
+ program\, explore the requirements\, and discover the benefits and support
+  available to providers. What You’ll Learn: Family Child Care (FCC) progra
+ m overview. Licensing and certification requirements. Health\, safety\, an
+ d sanitation standards. Child… | Source: 5th FSS (Minot AFB) | Details: ht
+ tps://5thforcesupport.com/event/new-provider-orientation/2027-01-12/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:8e89b30f8af8@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270113T140000Z
+DTEND:20270113T210000Z
+SUMMARY:[MAFB] New Provider Orientation
+LOCATION:Family Child Care\, 168 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/new-provider-orientation/2027-01-13/
+DESCRIPTION:This orientation is a great opportunity to learn about the FCC 
+ program\, explore the requirements\, and discover the benefits and support
+  available to providers. What You’ll Learn: Family Child Care (FCC) progra
+ m overview. Licensing and certification requirements. Health\, safety\, an
+ d sanitation standards. Child… | Source: 5th FSS (Minot AFB) | Details: ht
+ tps://5thforcesupport.com/event/new-provider-orientation/2027-01-13/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:e112e2841a41@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270114T000000Z
+DTEND:20270114T030000Z
+SUMMARY:[MAFB] Teen Night: Bowl & Glow Bash
+URL:https://5thforcesupport.com/event/teen-night-bowl-glow-bash-2/
+DESCRIPTION:Get ready to glow! Join us for Teen Night: Bowl & Glow Bash on 
+ January 13\, 2027\, from 6–9 PM at Rough Rider Lanes! Turn down the lights
+  and turn up the fun for an evening of bowling\, glowing vibes\, and great
+  company. Dinner will be provided! Don’t miss out on the fun—register by J
+ anuary 8 for just $20. 🌟 Grab your… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/teen-night-bowl-glow-bash-2/
+CATEGORIES:Family & Kids,Sports,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:d76215a4b63b@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270114T140000Z
+DTEND:20270114T210000Z
+SUMMARY:[MAFB] New Provider Orientation
+LOCATION:Family Child Care\, 168 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/new-provider-orientation/2027-01-14/
+DESCRIPTION:This orientation is a great opportunity to learn about the FCC 
+ program\, explore the requirements\, and discover the benefits and support
+  available to providers. What You’ll Learn: Family Child Care (FCC) progra
+ m overview. Licensing and certification requirements. Health\, safety\, an
+ d sanitation standards. Child… | Source: 5th FSS (Minot AFB) | Details: ht
+ tps://5thforcesupport.com/event/new-provider-orientation/2027-01-14/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:0244c77064b5@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270114T220000Z
+DTEND:20270115T030000Z
+SUMMARY:[MAFB] Rough Rider Lanes: $2 Bowling Night
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:$2 per game bowling every Thursday at Rough Rider Lanes (plus M
+ ulti-Sport Simulator and snack bar). Call 701-727-4715 for lane availabili
+ ty or holiday hours. | Source: 5th FSS Facilities (Live) | Details: https:
+ //5thforcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:32c39a055a6c@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[MAFB] BGCA National Arts Contest: Submissions Due
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/bgca-national-arts-contest-submission
+ s-due/
+DESCRIPTION:Calling all young artists\, creators\, performers\, and storyte
+ llers! It’s your time to shine! Show off your imagination\, share your tal
+ ents\, and let your creativity take center stage in the BGCA National Arts
+  Contest! Whether you love drawing\, painting\, photography\, digital desi
+ gn\, writing\, music\, or performing… | Source: 5th FSS (Minot AFB) | Deta
+ ils: https://5thforcesupport.com/event/bgca-national-arts-contest-submissi
+ ons-due/
+CATEGORIES:Family & Kids,Arts & Music
+END:VEVENT
+BEGIN:VEVENT
+UID:580a4afdc713@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270115T223000Z
+DTEND:20270116T003000Z
+SUMMARY:[MAFB] Tug of War Tournament
+URL:https://5thforcesupport.com/event/tug-of-war-tournament/
+DESCRIPTION:Think your squadron has what it takes? It’s time to put your st
+ rength and teamwork to the test! Join us for a Squadron Tug of War Showdow
+ n at McAdoo Fitness Center on January 15. Gather your squadron\, grab the 
+ rope\, and pull together for some friendly competition and ultimate squadr
+ on bragging rights! January 15… | Source: 5th FSS (Minot AFB) | Details: h
+ ttps://5thforcesupport.com/event/tug-of-war-tournament/
+CATEGORIES:Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbe8cb39065@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:[MAFB] Skate Night
+URL:https://5thforcesupport.com/event/skate-night-4/
+DESCRIPTION:Lace up and roll on over for Skate Night! Join us January 15\, 
+ 2027\, from 6–8 PM at the Youth Center for an evening of skating\, music\,
+  and fun! Open to ages 5–18. Admission is $5 for members and $7 for nonmem
+ bers. Bring your own skates or rollerblades\, or borrow a pair from us! He
+ lmets are required for all skaters… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/skate-night-4/
+CATEGORIES:Family & Kids,Arts & Music,Outdoors & Rec
+END:VEVENT
+BEGIN:VEVENT
+UID:e4bc88a72839@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-01-16/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-01-16/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:2b4767179213@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270116T130000Z
+DTEND:20270117T010000Z
+SUMMARY:[MAFB] ODR Ski Trip – Huff Hills
+URL:https://5thforcesupport.com/event/odr-ski-trip-huff-hills/
+DESCRIPTION:Hit the slopes with Outdoor Recreation’s 2027 North Dakota Ski 
+ Tour! Join us for an exciting winter getaway and enjoy a day of skiing or 
+ snowboarding at some of North Dakota’s favorite winter destinations. Trip 
+ Dates & Pricing: Huff Hills – January 16: $75 per person Bottineau – Janua
+ ry 23: $65 per person Bottineau –… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/odr-ski-trip-huff-hills/
+CATEGORIES:Outdoors & Rec
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe38412af9f@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:[MAFB] What’s Cooking? Master Chef Virtual Cooking Class
+URL:https://5thforcesupport.com/event/virtual-cooking-class/
+DESCRIPTION:Get ready to sharpen your culinary skills and bring restaurant-
+ quality dishes into your own kitchen! What’s Cooking? – Master Chef Editio
+ n is back for 2027\, featuring MasterChef Season 4 winner Chef Luca Manfé!
+  Whether you’re a seasoned home cook or just starting your culinary journe
+ y\, you’ll have the opportunity to… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/virtual-cooking-class/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:7deb14fdfbf7@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270117T030000Z
+DTEND:20270117T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:c8dfdfd7c64f@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270121T180000Z
+DTEND:20270121T190000Z
+SUMMARY:[MAFB] Parent Advisory Board Quarter 1
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/parent-advisory-board-quarter-1/
+DESCRIPTION:Join us for the First Quarter CYP Parent Advisory Board Meeting
+  at the Youth Center! This meeting is an opportunity for parents\, familie
+ s\, and community members to connect with CYP leadership\, learn about the
+  refreshed Parent Advisory Board\, and contribute to the improvement of ch
+ ildcare and youth programs. Meeting… | Source: 5th FSS (Minot AFB) | Detai
+ ls: https://5thforcesupport.com/event/parent-advisory-board-quarter-1/
+CATEGORIES:Family & Kids,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:e22a6aace9ab@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270121T220000Z
+DTEND:20270122T030000Z
+SUMMARY:[MAFB] Rough Rider Lanes: $2 Bowling Night
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:$2 per game bowling every Thursday at Rough Rider Lanes (plus M
+ ulti-Sport Simulator and snack bar). Call 701-727-4715 for lane availabili
+ ty or holiday hours. | Source: 5th FSS Facilities (Live) | Details: https:
+ //5thforcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:ccbe4b6572af@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270122T000000Z
+DTEND:20270122T030000Z
+SUMMARY:[MAFB] Paint & Sip
+URL:https://5thforcesupport.com/event/paint-sip-6/
+DESCRIPTION:PAINT\, SIP & GET CREATIVE! Ready for a night full of fun\, cre
+ ativity\, and a little color? Join us on January 7 & 21 from 6 PM – 9 PM f
+ or a lively\, beginner-friendly Paint & Sip night with arts and crafts! Po
+ ur a glass\, grab a brush\, and let your creativity flow! No experience ne
+ eded – just bring your imagination and… | Source: 5th FSS (Minot AFB) | De
+ tails: https://5thforcesupport.com/event/paint-sip-6/
+CATEGORIES:Family & Kids,Arts & Music
+END:VEVENT
+BEGIN:VEVENT
+UID:861feec2ac76@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270122T213000Z
+DTEND:20270123T003000Z
+SUMMARY:[MAFB] 3v3 Basketball
+LOCATION:Fitness Center\, 220 Tanker Trail\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/3v3-basketball/
+DESCRIPTION:Get ready for some friendly competition at our 3v3 Co-Ed Basket
+ ball Tournament! Teams of three will compete in a tournament-style format 
+ for the chance to claim the overall championship. Tournament Details: Open
+  to co-ed teams. Maximum of 12 teams. Each game has a 10-minute time limit
+  or ends when a team reaches 11… | Source: 5th FSS (Minot AFB) | Details: 
+ https://5thforcesupport.com/event/3v3-basketball/
+CATEGORIES:Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:d64934158400@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270122T223000Z
+DTEND:20270123T040000Z
+SUMMARY:[MAFB] Friday Flicks
+URL:https://5thforcesupport.com/event/friday-flicks-6/2027-01-22/
+DESCRIPTION:Grab some free popcorn and join us at Rockers Bar & Grill for F
+ riday Flicks! Enjoy a double-feature lineup of movies throughout the month
+ \, with each showing beginning at 4:30PM. | Source: 5th FSS (Minot AFB) | 
+ Details: https://5thforcesupport.com/event/friday-flicks-6/2027-01-22/
+CATEGORIES:Arts & Music,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc812238d59@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:[MAFB] Nerf Mayhem
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/nerf-mayhem/
+DESCRIPTION:Get ready for Nerf Mayhem! Join us for an action-packed event a
+ t the Youth Center! Participants ages 9 and up can team up\, develop strat
+ egies\, and compete in exciting Nerf battles. Bring your friends and get r
+ eady for some friendly competition! Event Details: Age Group: Youth ages 9
+ + Cost: $10 for Youth Center… | Source: 5th FSS (Minot AFB) | Details: htt
+ ps://5thforcesupport.com/event/nerf-mayhem/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:08c6cde8ba4d@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-01-23/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-01-23/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:fe3181a1c6ae@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270123T130000Z
+DTEND:20270124T010000Z
+SUMMARY:[MAFB] ODR Ski Trip – Bottineau
+URL:https://5thforcesupport.com/event/odr-ski-trip-bottineau/
+DESCRIPTION:Hit the slopes with Outdoor Recreation’s 2027 North Dakota Ski 
+ Tour! Join us for an exciting winter getaway and enjoy a day of skiing or 
+ snowboarding at some of North Dakota’s favorite winter destinations. Trip 
+ Dates & Pricing: Huff Hills – January 16: $75 per person Bottineau – Janua
+ ry 23: $65 per person Bottineau –… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/odr-ski-trip-bottineau/
+CATEGORIES:Outdoors & Rec
+END:VEVENT
+BEGIN:VEVENT
+UID:2bd6759032bd@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270123T150000Z
+DTEND:20270123T180000Z
+SUMMARY:[MAFB] Kids Paint Class
+URL:https://5thforcesupport.com/event/kids-paint-class-4/
+DESCRIPTION:LITTLE ARTISTS\, BIG IMAGINATIONS! Get ready for a morning full
+  of color\, creativity and FUN! Join us on January 9 & 23 from 9 AM – 12 P
+ M for our exciting Kids’ Art & Crafts Classes! Designed especially for lit
+ tle creatives\, our beginner-friendly classes are all about exploring\, ex
+ perimenting and having fun while… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/kids-paint-class-4/
+CATEGORIES:Family & Kids,Arts & Music,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:b97158047bfc@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270124T030000Z
+DTEND:20270124T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:52704be82c4a@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270125T230000Z
+DTEND:20270126T020000Z
+SUMMARY:[MAFB] Flag Football Tournament
+LOCATION:Fitness Center\, 220 Tanker Trail\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/flag-football-tournament/2027-01-25/
+DESCRIPTION:Get your squadron together and join us for three days of friend
+ ly competition\, teamwork\, and fun at the McAdoo Fitness Center Dome! The
+  tournament will follow a single-elimination format \, with a maximum of 1
+ 4 teams competing for the championship. Event Details: Dates: 25–27 Januar
+ y 2027 Time: 1700–2000 Location… | Source: 5th FSS (Minot AFB) | Details: 
+ https://5thforcesupport.com/event/flag-football-tournament/2027-01-25/
+CATEGORIES:Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:de1d68fedc2d@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270126T230000Z
+DTEND:20270127T020000Z
+SUMMARY:[MAFB] Flag Football Tournament
+LOCATION:Fitness Center\, 220 Tanker Trail\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/flag-football-tournament/2027-01-26/
+DESCRIPTION:Get your squadron together and join us for three days of friend
+ ly competition\, teamwork\, and fun at the McAdoo Fitness Center Dome! The
+  tournament will follow a single-elimination format \, with a maximum of 1
+ 4 teams competing for the championship. Event Details: Dates: 25–27 Januar
+ y 2027 Time: 1700–2000 Location… | Source: 5th FSS (Minot AFB) | Details: 
+ https://5thforcesupport.com/event/flag-football-tournament/2027-01-26/
+CATEGORIES:Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:93f979e38ea9@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270127T230000Z
+DTEND:20270128T020000Z
+SUMMARY:[MAFB] Flag Football Tournament
+LOCATION:Fitness Center\, 220 Tanker Trail\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/flag-football-tournament-2/
+DESCRIPTION:Get your squadron together and join us for three days of friend
+ ly competition\, teamwork\, and fun at the McAdoo Fitness Center Dome! The
+  tournament will follow a single-elimination format \, with a maximum of 1
+ 4 teams competing for the championship. Event Details: Dates: 25–27 Januar
+ y 2027 Time: 1700–2000 Location… | Source: 5th FSS (Minot AFB) | Details: 
+ https://5thforcesupport.com/event/flag-football-tournament-2/
+CATEGORIES:Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:4d72095230ad@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270128T140000Z
+DTEND:20270128T220000Z
+SUMMARY:[MAFB] Intramural Basketball
+URL:https://5thforcesupport.com/event/intramural-basketball/
+DESCRIPTION:Get ready to hit the court! Intramural Basketball is kicking of
+ f at Minot AFB McAdoo Fitness Center in February 2027. Teams and players a
+ re encouraged to get ready for a season of competition\, teamwork\, and fr
+ iendly rivalry! Important Dates: LOI Due: 28 January 2027 at 1600 Coaches 
+ Meeting: 2 February 2027 at 1300… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/intramural-basketball/
+CATEGORIES:Sports,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:10855463c96c@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270128T220000Z
+DTEND:20270129T030000Z
+SUMMARY:[MAFB] Rough Rider Lanes: $2 Bowling Night
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:$2 per game bowling every Thursday at Rough Rider Lanes (plus M
+ ulti-Sport Simulator and snack bar). Call 701-727-4715 for lane availabili
+ ty or holiday hours. | Source: 5th FSS Facilities (Live) | Details: https:
+ //5thforcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e50ef02332@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270129T220000Z
+DTEND:20270129T233000Z
+SUMMARY:[MAFB] Membership Day
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/membership-day-3/
+DESCRIPTION:It’s time to celebrate YOU! Join us on January 29\, 2027\, at t
+ he Youth Center for Membership Day! We’re showing our appreciation for all
+  our amazing Youth Center members with a special day dedicated to celebrat
+ ing YOU. We love having you as part of our Youth Center family\, and we ca
+ n’t wait to celebrate with you! Come… | Source: 5th FSS (Minot AFB) | Deta
+ ils: https://5thforcesupport.com/event/membership-day-3/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:6ff9caab8cf8@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270129T223000Z
+DTEND:20270130T040000Z
+SUMMARY:[MAFB] Friday Flicks
+URL:https://5thforcesupport.com/event/friday-flicks-6/2027-01-29/
+DESCRIPTION:Grab some free popcorn and join us at Rockers Bar & Grill for F
+ riday Flicks! Enjoy a double-feature lineup of movies throughout the month
+ \, with each showing beginning at 4:30PM. | Source: 5th FSS (Minot AFB) | 
+ Details: https://5thforcesupport.com/event/friday-flicks-6/2027-01-29/
+CATEGORIES:Arts & Music,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f290f77663@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-01-30/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-01-30/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:8f679e9ea807@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270131T030000Z
+DTEND:20270131T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:51be08188b6a@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270204T220000Z
+DTEND:20270205T030000Z
+SUMMARY:[MAFB] Rough Rider Lanes: $2 Bowling Night
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:$2 per game bowling every Thursday at Rough Rider Lanes (plus M
+ ulti-Sport Simulator and snack bar). Call 701-727-4715 for lane availabili
+ ty or holiday hours. | Source: 5th FSS Facilities (Live) | Details: https:
+ //5thforcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:74e00193ae51@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-02-06/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-02-06/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:9541da63e831@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270207T030000Z
+DTEND:20270207T055900Z
+SUMMARY:[MAFB] Rough Rider Lanes (Adult Only Bowling)
+LOCATION:Rough Rider Lanes\, 140 Peacekeeper Place\, Minot AFB\, ND
+URL:https://5thforcesupport.com/bowling/
+DESCRIPTION:Saturday late-night unlimited bowling for ages 18 and older at 
+ Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm
+  holiday hours. | Source: 5th FSS Facilities (Live) | Details: https://5th
+ forcesupport.com/bowling/
+CATEGORIES:Sports,Food & Social,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:3cc2ba8ee9ff@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270211T000000Z
+DTEND:20270211T030000Z
+SUMMARY:[MAFB] Teen Night: Jump Jam
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/teen-night-jump-jam/
+DESCRIPTION:Jump Into the Fun! Get ready to bounce\, jump\, flip\, and have
+  a blast with your friends! Join us for an exciting evening at Get Air Tra
+ mpoline Park\, where you can enjoy jumping\, showing off your moves\, and 
+ having fun with friends. Dinner will be provided! Event Details: Location:
+  Get Air Trampoline Park Age Group… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/teen-night-jump-jam/
+CATEGORIES:Family & Kids,Outdoors & Rec,Food & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:3f2c875229b8@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+SUMMARY:[MAFB] Dungeons and Dragons Night
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/dungeons-and-dragons-night/
+DESCRIPTION:Enter a World of Adventure! Step into a world of imagination\, 
+ adventure\, and storytelling at our Dungeons & Dragons Night! Join us for 
+ a two-hour campaign where you’ll create memorable adventures\, face exciti
+ ng challenges\, and explore new worlds with other players. Event Details: 
+ Age Group: Youth ages 9+ Cost: $10… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/dungeons-and-dragons-night/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:73069d815473@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270212T190000Z
+DTEND:20270212T200000Z
+SUMMARY:[MAFB] Conversations with the Mayor
+URL:https://5thforcesupport.com/event/conversations-with-the-mayor-2/
+DESCRIPTION:Conversations with the Mayor is an educational series where May
+ or will share insights about his role in the community and lead open discu
+ ssions on topics related to North Dakota government\, history\, economics\
+ , and current events. Each session is designed around North Dakota educati
+ onal standards and tailored to… | Source: 5th FSS (Minot AFB) | Details: h
+ ttps://5thforcesupport.com/event/conversations-with-the-mayor-2/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:9e6e8f247d06@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-02-13/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-02-13/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:7fb8eca54dbd@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270220T000000Z
+DTEND:20270220T030000Z
+SUMMARY:[MAFB] Locked In
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/locked-in/
+DESCRIPTION:Can You Beat the Clock? Bring your friends and put your problem
+ -solving skills to the test at Locked In! Join us at Escape Pointe for an 
+ exciting escape room experience where you’ll work together to solve puzzle
+ s\, crack clues\, and race against the clock. Can your team figure out the
+  mystery and escape in time? Event… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/locked-in/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:2277cd0d8b01@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-02-20/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-02-20/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:54730cf857ca@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270226T220000Z
+DTEND:20270226T233000Z
+SUMMARY:[MAFB] Membership Day
+LOCATION:Youth Center\, 286 Peacekeeper Pl\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/membership-day-4/
+DESCRIPTION:Celebrating Our Youth Center Members! It’s Membership Day! Join
+  us at the Youth Center as we celebrate and show appreciation for all our 
+ amazing members. This is a special opportunity to recognize our youth\, ce
+ lebrate being part of the Youth Center community\, and enjoy an afternoon 
+ together! Event Details: Who Can… | Source: 5th FSS (Minot AFB) | Details:
+  https://5thforcesupport.com/event/membership-day-4/
+CATEGORIES:Family & Kids,Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:5ec03d10ad7c@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-02-27/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-02-27/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac8f82975f2@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270227T130000Z
+DTEND:20270228T010000Z
+SUMMARY:[MAFB] ODR Ski Trip – Bottineau
+URL:https://5thforcesupport.com/event/odr-ski-trip-bottineau-2/
+DESCRIPTION:Hit the slopes with Outdoor Recreation’s 2027 North Dakota Ski 
+ Tour! Join us for an exciting winter getaway and enjoy a day of skiing or 
+ snowboarding at some of North Dakota’s favorite winter destinations. Trip 
+ Dates & Pricing: Huff Hills – January 16: $75 per person Bottineau – Janua
+ ry 23: $65 per person Bottineau –… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/odr-ski-trip-bottineau-2/
+CATEGORIES:Outdoors & Rec
+END:VEVENT
+BEGIN:VEVENT
+UID:cfe5ed1b388e@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270227T220000Z
+DTEND:20270228T010000Z
+SUMMARY:[MAFB] What’s Cooking? Master Chef Virtual Cooking Class
+URL:https://5thforcesupport.com/event/virtual-cooking-class-2/
+DESCRIPTION:Get ready to sharpen your culinary skills and bring restaurant-
+ quality dishes into your own kitchen! What’s Cooking? – Master Chef Editio
+ n is back for 2027\, featuring MasterChef Season 4 winner Chef Luca Manfé!
+  Whether you’re a seasoned home cook or just starting your culinary journe
+ y\, you’ll have the opportunity to… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/virtual-cooking-class-2/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:d0aa73feb8d4@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[MAFB] Winter Reading Program Ends
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-reading-program-ends/
+DESCRIPTION:Cozy Up with a Good Book This Winter! Make this winter a little
+  more magical with the Library’s Winter Reading Program! Whether you’re re
+ ading on your own or enjoying story time with someone special\, every page
+  counts! Sign up and log your reading from December 1 through March 1 . Re
+ aders of all ages\, including… | Source: 5th FSS (Minot AFB) | Details: ht
+ tps://5thforcesupport.com/event/winter-reading-program-ends/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:9a45b1e2fb8d@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270301T140000Z
+DTEND:20270302T230000Z
+SUMMARY:[MAFB] Yellow Belt Process Improvement Fundamentals Class
+URL:https://5thforcesupport.com/event/yellow-belt-process-improvement-funda
+ mentals-class-3/
+DESCRIPTION:READY TO LEVEL UP YOUR WORKFLOW? EARN YOUR YELLOW BELT! Looking
+  to sharpen your skills\, improve efficiency\, and make your day-to-day wo
+ rkflow run a little smoother? Join the Yellow Belt Class \, hosted by the 
+ 5th FSS Manpower Office at the Atomic Spark Innovation Lab! Learn new tool
+ s\, explore ways to improve… | Source: 5th FSS (Minot AFB) | Details: http
+ s://5thforcesupport.com/event/yellow-belt-process-improvement-fundamentals
+ -class-3/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8e34dcaab9@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-03-06/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-03-06/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5ee8d8e4b1@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-03-13/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-03-13/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:2ed4c8d18d55@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270319T180000Z
+DTEND:20270319T190000Z
+SUMMARY:[MAFB] Conversations with the Mayor
+URL:https://5thforcesupport.com/event/conversations-with-the-mayor-3/
+DESCRIPTION:Conversations with the Mayor is an educational series where May
+ or will share insights about his role in the community and lead open discu
+ ssions on topics related to North Dakota government\, history\, economics\
+ , and current events. Each session is designed around North Dakota educati
+ onal standards and tailored to… | Source: 5th FSS (Minot AFB) | Details: h
+ ttps://5thforcesupport.com/event/conversations-with-the-mayor-3/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:25cbb26acdb4@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-03-20/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-03-20/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:4adf02e65d53@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270320T210000Z
+DTEND:20270321T000000Z
+SUMMARY:[MAFB] What’s Cooking? Master Chef Virtual Cooking Class
+URL:https://5thforcesupport.com/event/virtual-cooking-class-3/
+DESCRIPTION:Get ready to sharpen your culinary skills and bring restaurant-
+ quality dishes into your own kitchen! What’s Cooking? – Master Chef Editio
+ n is back for 2027\, featuring MasterChef Season 4 winner Chef Luca Manfé!
+  Whether you’re a seasoned home cook or just starting your culinary journe
+ y\, you’ll have the opportunity to… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/virtual-cooking-class-3/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:68fb0ee46d46@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-03-27/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-03-27/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:469f3e160443@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270329T093000Z
+DTEND:20270404T023000Z
+SUMMARY:[MAFB] Biggest Loser 2027 – Mid Term Weigh-in
+URL:https://5thforcesupport.com/event/biggest-loser-2027-mid-term-weigh-in/
+DESCRIPTION:The Biggest Loser Challenge is halfway there! Participants\, it
+ ’s time for your midpoint weigh-in March 29 – April 3\, 2027 \, at McAdoo 
+ Fitness Center. Keep up the motivation\, celebrate your progress\, and sta
+ y committed to building healthier habits! Six months\, one challenge\, and
+  a healthier you! Questions? Call McAdoo… | Source: 5th FSS (Minot AFB) | 
+ Details: https://5thforcesupport.com/event/biggest-loser-2027-mid-term-wei
+ gh-in/
+CATEGORIES:Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:01c56da02553@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270401T220000Z
+DTEND:20270402T020000Z
+SUMMARY:[MAFB] Prairie Warrior Auction
+LOCATION:ND State Fair Center\, 2005 E Burdick Expy\, Minot\, ND
+URL:https://visitminot.org/event-calendar/prairie-warrior-auction/
+DESCRIPTION:Join us for the 39th Annual Prairie Warrior Auction! This silen
+ t and live auction benefits morale-boosting activities at Minot Air Force 
+ Base\, including Operation Homebound\, which funds the purchase of airline
+  tickets for first-term Airmen to travel home to see their families during
+  the holiday season. Doors open at… | Source: Visit Minot | Details: https
+ ://visitminot.org/event-calendar/prairie-warrior-auction/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:de557d900a85@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-04-03/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-04-03/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:10ba66103784@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270409T180000Z
+DTEND:20270409T190000Z
+SUMMARY:[MAFB] Conversations with the Mayor
+URL:https://5thforcesupport.com/event/conversations-with-the-mayor-4/
+DESCRIPTION:Conversations with the Mayor is an educational series where May
+ or will share insights about his role in the community and lead open discu
+ ssions on topics related to North Dakota government\, history\, economics\
+ , and current events. Each session is designed around North Dakota educati
+ onal standards and tailored to… | Source: 5th FSS (Minot AFB) | Details: h
+ ttps://5thforcesupport.com/event/conversations-with-the-mayor-4/
+CATEGORIES:Community & Fair
+END:VEVENT
+BEGIN:VEVENT
+UID:8fbdb4fa9529@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-04-10/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-04-10/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:3771b0fc3513@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[MAFB] Winter STEAM Challenges
+LOCATION:Library\, 156 Missile Ave\, Minot AFB\, ND
+URL:https://5thforcesupport.com/event/winter-steam-challenges/2027-04-17/
+DESCRIPTION:Chill Out & Challenge Yourself with Winter STEAM! Keep your bra
+ in buzzing all winter long with fun\, hands-on STEAM challenges! Each week
+  brings a new adventure featuring take-home activity kits or exciting demo
+ nstration videos posted to the Library Facebook page by 10 AM on Saturdays
+ . Get creative\, experiment\, and… | Source: 5th FSS (Minot AFB) | Details
+ : https://5thforcesupport.com/event/winter-steam-challenges/2027-04-17/
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:6988194390a2@minot-events-hub
+DTSTAMP:20261223T225944Z
+DTSTART:20270417T210000Z
+DTEND:20270418T000000Z
+SUMMARY:[MAFB] What’s Cooking? Master Chef Virtual Cooking Class
+URL:https://5thforcesupport.com/event/virtual-cooking-class-4/
+DESCRIPTION:Get ready to sharpen your culinary skills and bring restaurant-
+ quality dishes into your own kitchen! What’s Cooking? – Master Chef Editio
+ n is back for 2027\, featuring MasterChef Season 4 winner Chef Luca Manfé!
+  Whether you’re a seasoned home cook or just starting your culinary journe
+ y\, you’ll have the opportunity to… | Source: 5th FSS (Minot AFB) | Detail
+ s: https://5thforcesupport.com/event/virtual-cooking-class-4/
+CATEGORIES:Community & Fair
+END:VEVENT
+END:VCALENDAR
