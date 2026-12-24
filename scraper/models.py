@@ -282,6 +282,39 @@ def is_religious_worship_service(title: str, venue: str = "", description: str =
     return False
 
 
+BARE_HOLIDAY_NOTICE_RE = re.compile(
+    r"^(?:"
+    r"afgsc\s+family\s+day|family\s+day|down\s+day|goal\s+day|"
+    r"new\s+year'?s?\s+day|martin\s+luther\s+king(?:\s+jr\.?)?\s+day|mlk\s+day|"
+    r"presidents?'?\s+day|memorial\s+day|juneteenth(?:\s+national\s+independence\s+day)?|"
+    r"independence\s+day|4th\s+of\s+july|labor\s+day|columbus\s+day|"
+    r"indigenous\s+peoples?'?\s+day|veterans?'?\s+day|thanksgiving(?:\s+day)?|"
+    r"christmas\s+eve|christmas\s+day|holiday\s+closure|facility\s+closed|closed"
+    r")$",
+    re.I,
+)
+
+
+def is_holiday_or_closure_notice(
+    title: str,
+    description: str = "",
+    raw_categories: Optional[List[str]] = None,
+    all_day: bool = False,
+) -> bool:
+    """Filter out bare holiday/family-day/closure calendar notices that are not actual attendable events."""
+    t_norm = re.sub(r"\s+", " ", (title or "").replace("’", "'").replace("‘", "'")).strip()
+    if not t_norm:
+        return False
+    if any((c or "").strip().lower() == "closures" for c in (raw_categories or [])):
+        return True
+    desc_low = (description or "").strip().lower()
+    if desc_low.startswith("for all 5 fss holiday hours of operation"):
+        return True
+    if all_day and BARE_HOLIDAY_NOTICE_RE.match(t_norm):
+        return True
+    return False
+
+
 def make_event(
     *,
     source_id: str,
@@ -308,6 +341,8 @@ def make_event(
     clean_venue = strip_html(venue, max_len=120)
     clean_desc = strip_html(description, max_len=320)
     if is_religious_worship_service(clean_title, clean_venue, clean_desc):
+        return None
+    if is_holiday_or_closure_notice(clean_title, clean_desc, raw_categories, bool(all_day)):
         return None
 
     start_dt = to_minot_dt(start)
