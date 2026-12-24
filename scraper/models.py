@@ -256,6 +256,32 @@ def classify_categories(
     return [c for c in VALID_CATEGORIES if c in cats]
 
 
+WORSHIP_TITLE_PATTERNS = [
+    re.compile(r"\bworship\b", re.I),
+    re.compile(r"\b(?:church|sunday|midweek|evening|morning|candlelight|sunrise|christmas eve|good friday|easter|holy week|advent|lenten|prayer|memorial)\s+service\b", re.I),
+    re.compile(r"\b(?:ash wednesday|maundy thursday|holy communion|vespers|midnight mass|holy mass|catholic mass|shabbat service|jummah|bible study|sunday school|prayer meeting|prayer vigil|sermon|devotional|catechism)\b", re.I),
+]
+
+RELIGIOUS_VENUE_RE = re.compile(r"\b(?:church|parish|cathedral|synagogue|mosque|temple|chapel|lutheran|baptist|methodist|catholic|presbyterian|episcopal|assemblies of god)\b", re.I)
+
+
+def is_religious_worship_service(title: str, venue: str = "", description: str = "") -> bool:
+    """Filter out strictly religious worship/liturgical services while keeping general community events hosted at churches."""
+    t = (title or "").strip()
+    if not t:
+        return False
+    if any(pat.search(t) for pat in WORSHIP_TITLE_PATTERNS):
+        return True
+    # Catch generic "<Holiday> Service" when hosted at a religious venue (without catching "community service" or "service member")
+    if (
+        re.search(r"\bservice\b", t, re.I)
+        and not re.search(r"\b(?:community|customer|military|air force|public|food|career|tax|shuttle)\s+service|\bservice\s+(?:member|dog|project|day)\b", t, re.I)
+        and RELIGIOUS_VENUE_RE.search(f"{t} {venue}")
+    ):
+        return True
+    return False
+
+
 def make_event(
     *,
     source_id: str,
@@ -279,6 +305,11 @@ def make_event(
     if not clean_title:
         return None
 
+    clean_venue = strip_html(venue, max_len=120)
+    clean_desc = strip_html(description, max_len=320)
+    if is_religious_worship_service(clean_title, clean_venue, clean_desc):
+        return None
+
     start_dt = to_minot_dt(start)
     if not start_dt:
         return None
@@ -286,9 +317,7 @@ def make_event(
     if end_dt and end_dt < start_dt:
         end_dt = None
 
-    clean_venue = strip_html(venue, max_len=120)
     clean_address = strip_html(address, max_len=160)
-    clean_desc = strip_html(description, max_len=320)
     clean_cost = strip_html(cost, max_len=40)
 
     scope = force_scope or classify_scope(source_id, clean_title, clean_venue, clean_address, clean_desc)
