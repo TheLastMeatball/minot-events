@@ -17,7 +17,6 @@ A **100% automated, zero-maintenance** events hub for **Minot Air Force Base (5t
 | **Bottineau Winter Park** | Regional (Ski/Tubing/Music) | Events page (`skibwp.com/events/`) |
 | **Northern Sentry** | Base & Community | `schema.org/Event` JSON-LD |
 | **ND State Fair Center** | Off-Base (Fair/Concerts) | EventON / RSS |
-| **Downtown Minot** | Off-Base (Downtown) | Featured Event Cards |
 | **Minot Family YMCA** | Off-Base (Family/Fitness) | `schema.org/Event` JSON-LD |
 
 > **Zero external dependencies:** Both the Python sync bot (`scraper/`) and the static web app (`site/`) use zero third-party packages — nothing to `npm install`, nothing to break, and runs in ~20 seconds on GitHub Actions for **$0/month**.

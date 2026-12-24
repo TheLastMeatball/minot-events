@@ -22,7 +22,6 @@ if str(SCRAPER_DIR) not in sys.path:
     sys.path.insert(0, str(SCRAPER_DIR))
 
 from adapters.bottineau_winter_park import fetch_bottineau_winter_park_events
-from adapters.downtown_minot import fetch_downtown_minot_events
 from adapters.fss_facilities import fetch_fss_facilities_live
 from adapters.mouse_river_players import fetch_mouse_river_players_events
 from adapters.mrpc import fetch_mrpc_events
@@ -142,13 +141,6 @@ SOURCES: List[Dict[str, Any]] = [
         "scope": "off-base",
         "url": "https://ndstatefair.com/events/",
         "fetcher": fetch_nd_state_fair_events,
-    },
-    {
-        "id": "downtown-minot",
-        "name": "Downtown Minot",
-        "scope": "off-base",
-        "url": "https://downtownminot.com/events/",
-        "fetcher": fetch_downtown_minot_events,
     },
     {
         "id": "ymca-minot",
