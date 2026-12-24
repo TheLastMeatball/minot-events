@@ -4,13 +4,17 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import re
 import urllib.parse
 from datetime import datetime, timedelta
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 from zoneinfo import ZoneInfo
 
 MINOT_TZ = ZoneInfo("America/Chicago")
+EXCLUSIONS_PATH = Path(__file__).resolve().parent / "event_exclusions.json"
+_EXCLUSIONS_CACHE: Optional[List[Dict[str, str]]] = None
 
 VALID_CATEGORIES = [
     "Shooting Sports",
@@ -315,6 +319,33 @@ def is_holiday_or_closure_notice(
     return False
 
 
+def _load_exclusions() -> List[Dict[str, str]]:
+    global _EXCLUSIONS_CACHE
+    if _EXCLUSIONS_CACHE is not None:
+        return _EXCLUSIONS_CACHE
+    if not EXCLUSIONS_PATH.exists():
+        _EXCLUSIONS_CACHE = []
+        return _EXCLUSIONS_CACHE
+    try:
+        data = json.loads(EXCLUSIONS_PATH.read_text(encoding="utf-8"))
+        _EXCLUSIONS_CACHE = [x for x in (data.get("exclusions") or []) if isinstance(x, dict)]
+    except Exception:
+        _EXCLUSIONS_CACHE = []
+    return _EXCLUSIONS_CACHE
+
+
+def is_manually_excluded(title: str, ymd: str) -> bool:
+    t_low = (title or "").lower()
+    for rule in _load_exclusions():
+        rule_date = (rule.get("date") or "").strip()
+        rule_title = (rule.get("title_contains") or "").strip().lower()
+        if rule_date and rule_date != ymd:
+            continue
+        if rule_title and rule_title in t_low:
+            return True
+    return False
+
+
 def make_event(
     *,
     source_id: str,
@@ -347,6 +378,8 @@ def make_event(
 
     start_dt = to_minot_dt(start)
     if not start_dt:
+        return None
+    if is_manually_excluded(clean_title, start_dt.strftime("%Y-%m-%d")):
         return None
     end_dt = to_minot_dt(end) if end else None
     if end_dt and end_dt < start_dt:

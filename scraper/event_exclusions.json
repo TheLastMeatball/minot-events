@@ -1,0 +1,10 @@
+{
+  "_notes": "Suppress specific canceled event instances that an upstream website forgot to remove from its calendar.",
+  "exclusions": [
+    {
+      "date": "2026-12-25",
+      "title_contains": "friday flicks",
+      "reason": "Canceled per 5th FSS Christmas Holiday Hours flyer"
+    }
+  ]
+}
