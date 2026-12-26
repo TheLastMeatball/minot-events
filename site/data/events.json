@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:10:48.813219-06:00",
+  "generated_at": "2026-12-26T12:52:16.110164-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,10 +14,10 @@
     "Free"
   ],
   "counts": {
-    "total": 501,
+    "total": 506,
     "on_base": 78,
-    "off_base": 423,
-    "shooting_sports": 77
+    "off_base": 428,
+    "shooting_sports": 80
   },
   "facilities": {
     "bowling": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-25T19:10:51.797586-06:00"
+      "checked_at": "2026-12-26T12:52:19.806361-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-25T19:10:51.797586-06:00"
+      "checked_at": "2026-12-26T12:52:19.806361-06:00"
     },
     "holiday_hours": {
       "title": "Christmas Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
       "is_image": true,
-      "checked_at": "2026-12-25T19:10:51.797586-06:00"
+      "checked_at": "2026-12-26T12:52:19.806361-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 64,
-      "duration_sec": 2.98,
+      "duration_sec": 3.69,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 64
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 2.61,
+      "duration_sec": 3.67,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 12
     },
     {
@@ -76,11 +76,11 @@
       "scope": "off-base",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
-      "raw_count": 78,
-      "duration_sec": 0.9,
+      "raw_count": 82,
+      "duration_sec": 1.08,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
-      "active_count": 76
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
+      "active_count": 79
     },
     {
       "id": "visit-minot",
@@ -89,9 +89,9 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 271,
-      "duration_sec": 10.15,
+      "duration_sec": 8.57,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 245
     },
     {
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.46,
+      "duration_sec": 0.33,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 0
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 22,
-      "duration_sec": 0.76,
+      "duration_sec": 1.04,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 21
     },
     {
@@ -124,11 +124,11 @@
       "scope": "off-base",
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
-      "raw_count": 54,
-      "duration_sec": 0.54,
+      "raw_count": 56,
+      "duration_sec": 0.56,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
-      "active_count": 54
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
+      "active_count": 56
     },
     {
       "id": "msu-campus",
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.43,
+      "duration_sec": 0.5,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 3
     },
     {
@@ -151,7 +151,7 @@
       "raw_count": 12,
       "duration_sec": 0.21,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 12
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.47,
+      "duration_sec": 0.41,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 2
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.17,
+      "duration_sec": 2.78,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.36,
+      "duration_sec": 0.81,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 0
     },
     {
@@ -197,75 +197,13 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.19,
+      "duration_sec": 0.14,
       "error": null,
-      "last_synced": "2026-12-25T19:10:48.813219-06:00",
+      "last_synced": "2026-12-26T12:52:16.110164-06:00",
       "active_count": 0
     }
   ],
   "events": [
-    {
-      "id": "769ff8e2208d",
-      "title": "Outdoor Ice Skating – Citizens Alley",
-      "start": "2026-12-25T08:00:00-06:00",
-      "end": "2026-12-25T20:00:00-06:00",
-      "date": "2026-12-25",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "⛸️ Grab your skates and skate on real ice in the outdoor rink at Citizens Alley! Enjoy leisure skating daily from 8 AM-8 PM when the rink isn’t reserved or hosting a scheduled activity. Bring your own skates to skate for FREE or rent a pair during Skate Shack hours. Start Time: 8:00 AM End Time: 8:00 PM",
-      "url": "https://visitminot.org/event-calendar/outdoor-ice-skating/2026-12-25/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "1a163898c715",
-      "title": "TODDLER JUMP TIME!! High Air Ground",
-      "start": "2026-12-25T10:00:00-06:00",
-      "end": "2026-12-25T15:00:00-06:00",
-      "date": "2026-12-25",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "It’s Toddler Time every Friday from 10-3pm! Parent and child 3 and under for only $12! Add another child for $8",
-      "url": "https://northernsentry.com/events/toddler-jump-time-high-air-ground/",
-      "image": "https://northernsentry.com/wp-content/uploads/2024/02/Calendar-of-Events-169-2024-01-19T152126.215.avif",
-      "cost": "",
-      "categories": [
-        "Family & Kids"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "196c6e2bb2b8",
-      "title": "Christmas in the Park",
-      "start": "2026-12-25T17:30:00-06:00",
-      "end": "2026-12-25T22:00:00-06:00",
-      "date": "2026-12-25",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Oak Park",
-      "address": "1300 4th Ave NW, Minot, ND",
-      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
-      "url": "https://visitminot.org/event-calendar/christmas-in-the-park/2026-12-25/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
-      "cost": "$10",
-      "categories": [
-        "Outdoors & Rec"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
     {
       "id": "6ce705410852",
       "title": "Winter STEAM Challenges",
@@ -1504,6 +1442,26 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "92cda9994b66",
+      "title": "TODDLER JUMP TIME!! High Air Ground",
+      "start": "2027-01-01T10:00:00-06:00",
+      "end": "2027-01-01T15:00:00-06:00",
+      "date": "2027-01-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "It’s Toddler Time every Friday from 10-3pm! Parent and child 3 and under for only $12! Add another child for $8",
+      "url": "https://northernsentry.com/events/toddler-jump-time-high-air-ground/",
+      "image": "https://northernsentry.com/wp-content/uploads/2024/02/Calendar-of-Events-169-2024-01-19T152126.215.avif",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
     },
     {
       "id": "bb8b5383a36f",
@@ -10588,6 +10546,149 @@
       ],
       "source_id": "5fss",
       "source_name": "5th FSS (Minot AFB)"
+    },
+    {
+      "id": "b3f0e9930c3d",
+      "title": "Buffalo Shoot (Long-Range Rifle Match)",
+      "start": "2027-04-24T08:00:00-05:00",
+      "end": "2027-04-24T16:00:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
+      "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
+      "url": "http://www.minotrifleandpistol.com/calendar.html",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Shooting Sports"
+      ],
+      "source_id": "mrpc",
+      "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "a51e892b9efd",
+      "title": "Junior Air Rifle Marksmanship (Early Session)",
+      "start": "2027-04-24T08:30:00-05:00",
+      "end": "2027-04-24T10:00:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Indoor Range MRPC",
+      "address": "1600 62nd St SW, Minot, ND",
+      "description": "Youth air rifle marksmanship practice and coaching at Minot Rifle & Pistol Club. Club notes: Contact Nathan with questions at 1 (406) 925-9341",
+      "url": "http://www.minotrifleandpistol.com/calendar.html",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Shooting Sports",
+        "Family & Kids"
+      ],
+      "source_id": "mrpc",
+      "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "5a9e5486437e",
+      "title": "Minot Tastes & Creations Market",
+      "start": "2027-04-24T10:00:00-05:00",
+      "end": "2027-04-24T18:00:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Dakota Square Mall",
+      "address": "2400 10th street SW, Minot, ND",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-04-24/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "1bc40afc5864",
+      "title": "Junior Air Rifle Marksmanship (Late Session)",
+      "start": "2027-04-24T10:30:00-05:00",
+      "end": "2027-04-24T12:00:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Indoor Range MRPC",
+      "address": "1600 62nd St SW, Minot, ND",
+      "description": "Youth air rifle marksmanship practice and coaching at Minot Rifle & Pistol Club. Club notes: Contact Nathan with questions at 1 (406) 925-9341",
+      "url": "http://www.minotrifleandpistol.com/calendar.html",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Shooting Sports",
+        "Family & Kids"
+      ],
+      "source_id": "mrpc",
+      "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "a5bb05b06b62",
+      "title": "Minot State Baseball vs St. Cloud State University - Game 1",
+      "start": "2027-04-24T13:30:00-05:00",
+      "end": "2027-04-24T16:30:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, Corbett Field",
+      "address": "",
+      "description": "Minot State Baseball vs St. Cloud State University - Game 1",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10414&amp;sport_id=1",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "30077e1b5178",
+      "title": "Minot State Baseball vs St. Cloud State University - Game 2",
+      "start": "2027-04-24T16:00:00-05:00",
+      "end": "2027-04-24T19:00:00-05:00",
+      "date": "2027-04-24",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, Corbett Field",
+      "address": "",
+      "description": "Minot State Baseball vs St. Cloud State University - Game 2",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10415&amp;sport_id=1",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "a5771cc3fa21",
+      "title": "iMagicon 2027",
+      "start": "2027-04-25T00:00:00-05:00",
+      "end": "2027-04-25T23:59:59-05:00",
+      "date": "2027-04-25",
+      "all_day": true,
+      "scope": "off-base",
+      "venue": "North Dakota State Fair Center",
+      "address": "2005 Burdick Expressway East, Minot, ND",
+      "description": "iMagicon returns for its 13th year April 23-25, 2027, at the North Dakota State Fair Center in Minot. Whether you’re a die-hard collector, a casual fan, or just looking for something unique, you’ll find incredible treasures from local artists, creators, and top-tier vendors from across the United States! The legends…",
+      "url": "https://visitminot.org/event-calendar/imagicon-2027/2027-04-25/",
+      "image": "https://visitminot.org/wp-content/uploads/2025/05/684262864_1583541097110857_8437412437936413346_n-768x284.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     }
   ]
 }
