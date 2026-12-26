@@ -2219,6 +2219,16 @@ button, input, select {
   line-height: 1.55;
 }
 
+.footer-link {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-link:hover {
+  color: #bae6fd;
+}
+
 .footer-disclaimer {
   margin-top: 8px;
   padding-top: 8px;
