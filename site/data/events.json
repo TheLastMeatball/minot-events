@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:57:06.661905-06:00",
+  "generated_at": "2026-12-25T12:54:49.722940-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,9 +14,9 @@
     "Free"
   ],
   "counts": {
-    "total": 502,
+    "total": 501,
     "on_base": 78,
-    "off_base": 424,
+    "off_base": 423,
     "shooting_sports": 77
   },
   "facilities": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-24T12:57:09.723311-06:00"
+      "checked_at": "2026-12-25T12:54:52.997638-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-24T12:57:09.723311-06:00"
+      "checked_at": "2026-12-25T12:54:52.997638-06:00"
     },
     "holiday_hours": {
       "title": "Christmas Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
       "is_image": true,
-      "checked_at": "2026-12-24T12:57:09.723311-06:00"
+      "checked_at": "2026-12-25T12:54:52.997638-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 64,
-      "duration_sec": 3.06,
+      "duration_sec": 3.27,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 64
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 2.89,
+      "duration_sec": 3.01,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 12
     },
     {
@@ -77,9 +77,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 78,
-      "duration_sec": 0.89,
+      "duration_sec": 1.08,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 76
     },
     {
@@ -89,10 +89,10 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 271,
-      "duration_sec": 8.82,
+      "duration_sec": 12.27,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
-      "active_count": 246
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
+      "active_count": 245
     },
     {
       "id": "minot-parks",
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.48,
+      "duration_sec": 0.42,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 0
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 22,
-      "duration_sec": 0.74,
+      "duration_sec": 0.86,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 21
     },
     {
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 54,
-      "duration_sec": 0.41,
+      "duration_sec": 0.38,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 54
     },
     {
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.34,
+      "duration_sec": 0.28,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.21,
+      "duration_sec": 0.22,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 12
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.6,
+      "duration_sec": 0.58,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 2
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.3,
+      "duration_sec": 2.38,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.23,
+      "duration_sec": 0.62,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 0
     },
     {
@@ -197,118 +197,13 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.12,
+      "duration_sec": 0.37,
       "error": null,
-      "last_synced": "2026-12-24T12:57:06.661905-06:00",
+      "last_synced": "2026-12-25T12:54:49.722940-06:00",
       "active_count": 0
     }
   ],
   "events": [
-    {
-      "id": "b97dac0dedb2",
-      "title": "Outdoor Ice Skating – Citizens Alley",
-      "start": "2026-12-24T08:00:00-06:00",
-      "end": "2026-12-24T20:00:00-06:00",
-      "date": "2026-12-24",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "⛸️ Grab your skates and skate on real ice in the outdoor rink at Citizens Alley! Enjoy leisure skating daily from 8 AM-8 PM when the rink isn’t reserved or hosting a scheduled activity. Bring your own skates to skate for FREE or rent a pair during Skate Shack hours. Start Time: 8:00 AM End Time: 8:00 PM",
-      "url": "https://visitminot.org/event-calendar/outdoor-ice-skating/2026-12-24/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "8b31a8234dc4",
-      "title": "Fun Zone @ Minot Auditorium",
-      "start": "2026-12-24T09:00:00-06:00",
-      "end": "2026-12-24T23:00:00-06:00",
-      "date": "2026-12-24",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "The Minot Fun Zone is being provided free of charge to all area residents through the Minot Park District. The bouncy castles are provided in partnership with the Minot Area Community Foundation. Location: Minot Auditorium-Old Armory (east side of the building) – 420 3rd Ave SW Hours of Operation: Tuesdays…",
-      "url": "https://northernsentry.com/events/fun-zone-minot-auditorium/",
-      "image": "https://northernsentry.com/wp-content/uploads/2024/12/252864064_4811386312228036_1352433338801407606_n.avif",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "04ad71d1202e",
-      "title": "Free Nachos @ Blur Rider",
-      "start": "2026-12-24T16:00:00-06:00",
-      "end": "2026-12-24T23:25:00-06:00",
-      "date": "2026-12-24",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "You don’t have to be a luchador to body slam this deal! Every Thursday at the Blue – Orphan chips included Stiff Drinks – Live Music – Good Times",
-      "url": "https://northernsentry.com/events/free-nachos-blur-rider/",
-      "image": "https://northernsentry.com/wp-content/uploads/2024/08/Events-Calendar-Graphics-72.avif",
-      "cost": "",
-      "categories": [
-        "Arts & Music"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "95979d9d639e",
-      "title": "Christmas in the Park",
-      "start": "2026-12-24T17:30:00-06:00",
-      "end": "2026-12-24T22:00:00-06:00",
-      "date": "2026-12-24",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Oak Park",
-      "address": "1300 4th Ave NW, Minot, ND",
-      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
-      "url": "https://visitminot.org/event-calendar/christmas-in-the-park/2026-12-24/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
-      "cost": "$10",
-      "categories": [
-        "Outdoors & Rec"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "8a41efd50865",
-      "title": "Introduction to Drawing",
-      "start": "2026-12-24T18:00:00-06:00",
-      "end": null,
-      "date": "2026-12-24",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Nature's Nook Children's Toys & Books",
-      "address": "Nature's Nook Children's Toys & Books",
-      "description": "Welcome to our Introduction to Drawing class for ages 10 and older! In this 1.5 hour weekly class, we will cover the basic principles of drawing, including perspective, composition, shading, and sketching techniques. This course is designed for beginners with little or no prior experience in drawing. Throughout the…",
-      "url": "https://naturesnookart.com/products/beginning-drawing",
-      "image": "https://northernsentry.com/wp-content/uploads/2023/04/Intro-to-Drawing.avif",
-      "cost": "$55",
-      "categories": [
-        "Family & Kids",
-        "Community & Fair"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
     {
       "id": "769ff8e2208d",
       "title": "Outdoor Ice Skating – Citizens Alley",
@@ -350,27 +245,6 @@
       ],
       "source_id": "northern-sentry",
       "source_name": "Northern Sentry"
-    },
-    {
-      "id": "1fc5de7ab1f7",
-      "title": "Friday Flicks",
-      "start": "2026-12-25T16:30:00-06:00",
-      "end": "2026-12-25T23:00:00-06:00",
-      "date": "2026-12-25",
-      "all_day": false,
-      "scope": "on-base",
-      "venue": "",
-      "address": "",
-      "description": "Grab some free popcorn and join us at Rockers Bar & Grill for Friday Flicks! Enjoy a double-feature lineup of movies throughout November, with each showing beginning at 4:30PM.",
-      "url": "https://5thforcesupport.com/event/friday-flicks-2-2/2026-12-25/",
-      "image": "https://5thforcesupport.com/wp-content/uploads/2026/11/Friday-Flicks-Dec-26-768x606.jpg",
-      "cost": "",
-      "categories": [
-        "Arts & Music",
-        "Food & Social"
-      ],
-      "source_id": "5fss",
-      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "196c6e2bb2b8",
@@ -1378,6 +1252,28 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "15a9226829cc",
+      "title": "Fun Zone @ Minot Auditorium",
+      "start": "2026-12-31T09:00:00-06:00",
+      "end": "2026-12-31T23:00:00-06:00",
+      "date": "2026-12-31",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "The Minot Fun Zone is being provided free of charge to all area residents through the Minot Park District. The bouncy castles are provided in partnership with the Minot Area Community Foundation. Location: Minot Auditorium-Old Armory (east side of the building) – 420 3rd Ave SW Hours of Operation: Tuesdays…",
+      "url": "https://northernsentry.com/events/fun-zone-minot-auditorium/",
+      "image": "https://northernsentry.com/wp-content/uploads/2024/12/252864064_4811386312228036_1352433338801407606_n.avif",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Outdoors & Rec",
+        "Community & Fair"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
+    },
+    {
       "id": "fc1541ddecce",
       "title": "NOON Year’s Eve at the Discovery Center",
       "start": "2026-12-31T10:00:00-06:00",
@@ -1399,6 +1295,26 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "334204d055ea",
+      "title": "Free Nachos @ Blur Rider",
+      "start": "2026-12-31T16:00:00-06:00",
+      "end": "2026-12-31T23:25:00-06:00",
+      "date": "2026-12-31",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "You don’t have to be a luchador to body slam this deal! Every Thursday at the Blue – Orphan chips included Stiff Drinks – Live Music – Good Times",
+      "url": "https://northernsentry.com/events/free-nachos-blur-rider/",
+      "image": "https://northernsentry.com/wp-content/uploads/2024/08/Events-Calendar-Graphics-72.avif",
+      "cost": "",
+      "categories": [
+        "Arts & Music"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
     },
     {
       "id": "f25126840a27",
@@ -1440,6 +1356,27 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "66ac9d1fcac3",
+      "title": "Introduction to Drawing",
+      "start": "2026-12-31T18:00:00-06:00",
+      "end": null,
+      "date": "2026-12-31",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Nature's Nook Children's Toys & Books",
+      "address": "Nature's Nook Children's Toys & Books",
+      "description": "Welcome to our Introduction to Drawing class for ages 10 and older! In this 1.5 hour weekly class, we will cover the basic principles of drawing, including perspective, composition, shading, and sketching techniques. This course is designed for beginners with little or no prior experience in drawing. Throughout the…",
+      "url": "https://naturesnookart.com/products/beginning-drawing",
+      "image": "https://northernsentry.com/wp-content/uploads/2023/04/Intro-to-Drawing.avif",
+      "cost": "$55",
+      "categories": [
+        "Family & Kids",
+        "Community & Fair"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
     },
     {
       "id": "83ee557cdd41",
@@ -7591,15 +7528,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "e5345f3428f2",
+      "id": "d23847af5ef3",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -9345,15 +9282,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "cffa4b569eb2",
+      "id": "55c0fa00d40a",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -10610,6 +10547,47 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "f4b41d601c49",
+      "title": "iMagicon 2027",
+      "start": "2027-04-24T00:00:00-05:00",
+      "end": "2027-04-24T23:59:59-05:00",
+      "date": "2027-04-24",
+      "all_day": true,
+      "scope": "off-base",
+      "venue": "North Dakota State Fair Center",
+      "address": "2005 Burdick Expressway East, Minot, ND",
+      "description": "iMagicon returns for its 13th year April 23-25, 2027, at the North Dakota State Fair Center in Minot. Whether you’re a die-hard collector, a casual fan, or just looking for something unique, you’ll find incredible treasures from local artists, creators, and top-tier vendors from across the United States! The legends…",
+      "url": "https://visitminot.org/event-calendar/imagicon-2027/2027-04-24/",
+      "image": "https://visitminot.org/wp-content/uploads/2025/05/684262864_1583541097110857_8437412437936413346_n-768x284.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "8c6ae4677a90",
+      "title": "Winter STEAM Challenges",
+      "start": "2027-04-24T00:00:00-05:00",
+      "end": "2027-04-24T23:59:59-05:00",
+      "date": "2027-04-24",
+      "all_day": true,
+      "scope": "on-base",
+      "venue": "Library",
+      "address": "156 Missile Ave, Minot AFB, ND",
+      "description": "Chill Out & Challenge Yourself with Winter STEAM! Keep your brain buzzing all winter long with fun, hands-on STEAM challenges! Each week brings a new adventure featuring take-home activity kits or exciting demonstration videos posted to the Library Facebook page by 10 AM on Saturdays. Get creative, experiment, and…",
+      "url": "https://5thforcesupport.com/event/winter-steam-challenges/2027-04-24/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/11/Library-in-December-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     }
   ]
 }
