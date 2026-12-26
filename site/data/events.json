@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:45:26.839435-06:00",
+  "generated_at": "2026-12-25T19:10:48.813219-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-25T18:45:30.121607-06:00"
+      "checked_at": "2026-12-25T19:10:51.797586-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-25T18:45:30.121607-06:00"
+      "checked_at": "2026-12-25T19:10:51.797586-06:00"
     },
     "holiday_hours": {
       "title": "Christmas Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
       "is_image": true,
-      "checked_at": "2026-12-25T18:45:30.121607-06:00"
+      "checked_at": "2026-12-25T19:10:51.797586-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 64,
-      "duration_sec": 3.28,
+      "duration_sec": 2.98,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 64
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 3.17,
+      "duration_sec": 2.61,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 12
     },
     {
@@ -77,9 +77,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 78,
-      "duration_sec": 1.7,
+      "duration_sec": 0.9,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 76
     },
     {
@@ -89,9 +89,9 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 271,
-      "duration_sec": 10.45,
+      "duration_sec": 10.15,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 245
     },
     {
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.4,
+      "duration_sec": 0.46,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 0
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 22,
-      "duration_sec": 0.96,
+      "duration_sec": 0.76,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 21
     },
     {
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 54,
-      "duration_sec": 0.36,
+      "duration_sec": 0.54,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 54
     },
     {
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.24,
+      "duration_sec": 0.43,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.22,
+      "duration_sec": 0.21,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 12
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 1.55,
+      "duration_sec": 0.47,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 2
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.39,
+      "duration_sec": 2.17,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.71,
+      "duration_sec": 0.36,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 0
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.25,
+      "duration_sec": 0.19,
       "error": null,
-      "last_synced": "2026-12-25T18:45:26.839435-06:00",
+      "last_synced": "2026-12-25T19:10:48.813219-06:00",
       "active_count": 0
     }
   ],
@@ -7528,15 +7528,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "e5345f3428f2",
+      "id": "d23847af5ef3",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -9282,15 +9282,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "cffa4b569eb2",
+      "id": "55c0fa00d40a",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
