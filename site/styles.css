@@ -273,6 +273,7 @@ button, input, select {
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.1em;
+  line-height: 1.2;
   color: #7dd3fc;
   background: #0c2240;
   border: 1px solid rgba(56, 189, 248, 0.45);
@@ -289,11 +290,12 @@ button, input, select {
   gap: 6px;
   font-size: 0.76rem;
   font-weight: 700;
+  line-height: 1.2;
   color: #e2e8f0;
   background: #0d1d36;
   border: 1px solid rgba(148, 163, 184, 0.34);
   box-shadow: 0 2px 10px rgba(4, 12, 28, 0.42);
-  padding: 4px 11px;
+  padding: 5px 11px;
   border-radius: 999px;
 }
 
@@ -732,6 +734,22 @@ button, input, select {
 }
 
 @media (max-width: 640px) {
+  .hero-eyebrow-row {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 58px;
+    gap: 7px;
+  }
+  .hero-eyebrow {
+    font-size: 0.67rem;
+    letter-spacing: 0.08em;
+    padding: 5px 10px;
+    white-space: nowrap;
+  }
+  .hero-weather-pill {
+    font-size: 0.72rem;
+    padding: 5px 10px;
+  }
   .wx-icicle-strip {
     height: 19px;
     opacity: 0.72;
