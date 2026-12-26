@@ -14,6 +14,9 @@ const state = {
 };
 
 const els = {
+  heroEl: document.getElementById("top"),
+  heroWeatherFx: document.getElementById("hero-weather-fx"),
+  heroWeatherPill: document.getElementById("hero-weather-pill"),
   statToday: document.getElementById("stat-today"),
   statWeekend: document.getElementById("stat-weekend"),
   statOnBase: document.getElementById("stat-onbase"),
@@ -370,6 +373,322 @@ function downloadSingleIcs(ev) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* ---------- Live Minot Weather (Hero-Only Subtle Sky Effects) ---------- */
+
+const MINOT_WEATHER_URL =
+  "https://api.open-meteo.com/v1/forecast?latitude=48.2325&longitude=-101.2963&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FChicago";
+
+const WEATHER_CACHE_KEY = "minot-events-wx-v3";
+const WEATHER_CACHE_MS = 30 * 60 * 1000; // Ping Open-Meteo at most once every 30 min per browser
+
+const WIND_GUST_SVG = `<svg viewBox="0 0 220 26" fill="none" stroke="rgba(224,242,254,0.75)" stroke-width="1.6" stroke-linecap="round"><path d="M6 16 Q72 15 142 13 Q178 12 194 9 Q204 7 202 3.5 Q200 1 193 2.5"/><path d="M36 22 Q104 22 172 20" stroke-opacity="0.48" stroke-width="1.2"/></svg>`;
+
+const ICE_RIM_SVG = `<svg viewBox="0 0 1200 30" preserveAspectRatio="xMidYMin slice" fill="none"><path d="M0 0 H1200 V3 L1186 4 L1182 14 L1178 4 L1158 3 L1152 22 L1147 4 L1128 3 L1124 11 L1120 3 L1088 3 L1082 25 L1077 4 L1068 12 L1063 3 L1022 3 L1018 16 L1013 3 L976 3 L971 20 L966 4 L956 10 L952 3 L908 3 L903 15 L898 3 L854 3 L848 24 L843 4 L832 13 L828 3 L784 3 L780 14 L775 3 L732 3 L727 21 L722 4 L684 3 L680 11 L676 3 L632 3 L626 23 L621 4 L612 12 L608 3 L564 3 L560 15 L555 3 L508 3 L502 25 L497 4 L486 13 L482 3 L438 3 L434 12 L430 3 L386 3 L381 20 L376 4 L334 3 L330 14 L325 3 L278 3 L272 24 L267 4 L256 12 L252 3 L210 3 L206 16 L201 3 L156 3 L150 22 L145 4 L134 11 L130 3 L88 3 L83 18 L78 4 L44 3 L39 14 L35 3 L14 3 L10 10 L6 3 L0 3 Z" fill="rgba(186,230,253,0.42)"/><path d="M1152 22 L1150 3 L1154 3 Z M1082 25 L1080 3 L1084 3 Z M971 20 L969 3 L973 3 Z M848 24 L846 3 L850 3 Z M727 21 L725 3 L729 3 Z M626 23 L624 3 L628 3 Z M502 25 L500 3 L504 3 Z M381 20 L379 3 L383 3 Z M272 24 L270 3 L274 3 Z M150 22 L148 3 L152 3 Z M83 18 L81 3 L85 3 Z" fill="rgba(255,255,255,0.52)"/><rect x="0" y="0" width="1200" height="2.5" fill="rgba(240,249,255,0.55)"/></svg>`;
+
+const ICE_CRYSTAL_SVG = `<svg viewBox="0 0 48 48" fill="none" stroke="rgba(224,242,254,0.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(24 24)"><path d="M0 -19 V19 M-16.5 -9.5 L16.5 9.5 M16.5 -9.5 L-16.5 9.5"/><path d="M-4 -14 L0 -10 L4 -14 M-4 14 L0 10 L4 14"/><path d="M-13.5 -3.5 L-8.7 -5 L-10.2 -9.8 M13.5 3.5 L8.7 5 L10.2 9.8"/><path d="M13.5 -3.5 L8.7 -5 L10.2 -9.8 M-13.5 3.5 L-8.7 5 L-10.2 9.8"/><polygon points="0,-5.5 4.8,-2.8 4.8,2.8 0,5.5 -4.8,2.8 -4.8,-2.8" fill="rgba(224,242,254,0.22)"/></g></svg>`;
+
+function mapWmoWeather(code, isDay) {
+  const c = Number(code);
+  if ([71, 73, 75, 77, 85, 86].includes(c)) {
+    const label = c === 75 || c === 86 ? "Heavy Snow" : "Snow";
+    return { theme: isDay ? "snow-day" : "snow-night", label, icon: "❄" };
+  }
+  if ([95, 96, 99].includes(c)) {
+    return { theme: isDay ? "storm-day" : "storm-night", label: "Storms", icon: "⛈" };
+  }
+  if ([51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82].includes(c)) {
+    const label = c >= 51 && c <= 57 ? "Drizzle" : "Rain";
+    return { theme: isDay ? "rain-day" : "rain-night", label, icon: "🌧" };
+  }
+  if ([45, 48].includes(c)) {
+    return { theme: isDay ? "fog-day" : "fog-night", label: "Fog", icon: "🌫" };
+  }
+  if ([2, 3].includes(c)) {
+    const label = c === 3 ? "Cloudy" : "Partly Cloudy";
+    return isDay
+      ? { theme: "cloudy-day", label, icon: "⛅" }
+      : { theme: "cloudy-night", label, icon: "☁" };
+  }
+  return isDay
+    ? { theme: "clear-day", label: "Sunny", icon: "☀" }
+    : { theme: "clear-night", label: "Clear Night", icon: "☾" };
+}
+
+function renderHeroWeatherParticles(theme, temp = null, wind = null) {
+  if (!els.heroWeatherFx) return;
+  els.heroWeatherFx.innerHTML = "";
+  const isPrecip = theme.startsWith("snow") || theme.startsWith("rain") || theme.startsWith("storm");
+  const isFrosty = Number.isFinite(temp) && temp <= 32 && !isPrecip;
+  const isWindy = Number.isFinite(wind) && wind >= 18;
+
+  if (els.heroEl) {
+    els.heroEl.dataset.weather = theme;
+    els.heroEl.dataset.frost = isFrosty ? "true" : "false";
+    els.heroEl.dataset.wind = isWindy ? "true" : "false";
+  }
+
+  const frag = document.createDocumentFragment();
+
+  if (theme === "snow-day" || theme === "snow-night") {
+    const count = isWindy ? 52 : 42;
+    for (let i = 0; i < count; i++) {
+      const d = document.createElement("span");
+      d.className = "wx-flake";
+      const size = i % 3 === 0 ? 5.5 : 2.5 + ((i * 5) % 3);
+      d.style.width = `${size}px`;
+      d.style.height = `${size}px`;
+      d.style.left = `${(i * 2.45 + (i % 4) * 1.1) % 100}%`;
+      d.style.animationDuration = isWindy
+        ? `${2.4 + (i % 5) * 0.45}s`
+        : `${5.5 + (i % 7) * 1.1}s`;
+      d.style.animationDelay = `${-((i * 0.7) % 8)}s`;
+      d.style.setProperty(
+        "--wx-drift",
+        isWindy ? `${135 + (i % 5) * 28}px` : `${(i % 2 === 0 ? 1 : -1) * (20 + (i % 5) * 10)}px`
+      );
+      d.style.setProperty("--wx-op", `${0.46 + (i % 4) * 0.15}`);
+      frag.appendChild(d);
+    }
+  } else if (
+    theme === "rain-day" ||
+    theme === "rain-night" ||
+    theme === "storm-day" ||
+    theme === "storm-night"
+  ) {
+    const isStorm = theme.startsWith("storm");
+    if (isStorm) {
+      const bolt = document.createElement("span");
+      bolt.className = "wx-lightning";
+      frag.appendChild(bolt);
+    }
+    const count = isStorm ? 56 : 46;
+    const hardWind = isWindy || isStorm;
+    for (let i = 0; i < count; i++) {
+      const d = document.createElement("span");
+      d.className = "wx-drop";
+      d.style.left = `${(i * 2.25) % 108}%`;
+      d.style.animationDuration = hardWind
+        ? `${0.48 + (i % 5) * 0.08}s`
+        : `${0.68 + (i % 6) * 0.12}s`;
+      d.style.animationDelay = `${-((i * 0.17) % 1.2)}s`;
+      if (hardWind) {
+        d.style.setProperty("--wx-rain-deg", "25deg");
+        d.style.setProperty("--wx-rain-x", "-135px");
+      }
+      frag.appendChild(d);
+    }
+  } else if (theme === "fog-day" || theme === "fog-night") {
+    if (theme === "fog-night") {
+      const moon = document.createElement("span");
+      moon.className = "wx-moon wx-moon-dim";
+      frag.appendChild(moon);
+    }
+    for (let i = 0; i < 4; i++) {
+      const f = document.createElement("span");
+      f.className = theme === "fog-night" ? "wx-fog-bank wx-fog-night" : "wx-fog-bank";
+      f.style.top = `${8 + i * 24}%`;
+      f.style.animationDuration = `${11 + i * 4}s`;
+      f.style.animationDelay = `${-(i * 3)}s`;
+      frag.appendChild(f);
+    }
+  } else if (theme === "clear-night") {
+    const moon = document.createElement("span");
+    moon.className = "wx-moon";
+    frag.appendChild(moon);
+    for (let i = 0; i < 38; i++) {
+      const d = document.createElement("span");
+      d.className = "wx-star";
+      const size = i % 7 === 0 ? 3.4 : 1.5 + (i % 3) * 0.7;
+      d.style.width = `${size}px`;
+      d.style.height = `${size}px`;
+      d.style.left = `${(i * 11.3 + 3) % 95}%`;
+      d.style.top = `${(i * 17.7 + 6) % 78}%`;
+      d.style.animationDuration = `${2.4 + (i % 5) * 1.1}s`;
+      d.style.animationDelay = `${-((i * 0.7) % 5)}s`;
+      frag.appendChild(d);
+    }
+  } else if (theme === "cloudy-night") {
+    const moon = document.createElement("span");
+    moon.className = "wx-moon wx-moon-dim";
+    frag.appendChild(moon);
+    const cover = document.createElement("span");
+    cover.className = "wx-cloud-cover wx-cloud-night";
+    frag.appendChild(cover);
+    for (let i = 0; i < 14; i++) {
+      const d = document.createElement("span");
+      d.className = "wx-star";
+      d.style.width = "2px";
+      d.style.height = "2px";
+      d.style.left = `${(i * 15.1 + 5) % 88}%`;
+      d.style.top = `${(i * 19.3 + 8) % 62}%`;
+      d.style.animationDuration = `${3.5 + (i % 4)}s`;
+      d.style.animationDelay = `${-(i * 0.8)}s`;
+      frag.appendChild(d);
+    }
+    for (let i = 0; i < 4; i++) {
+      const c = document.createElement("span");
+      c.className = "wx-cloud wx-cloud-dark";
+      c.style.width = `${260 + i * 75}px`;
+      c.style.height = `${84 + i * 20}px`;
+      c.style.top = `${10 + i * 19}%`;
+      c.style.left = "0";
+      c.style.animationDuration = `${(isWindy ? 12 : 24) + i * 6}s`;
+      c.style.animationDelay = `${-(i * 5)}s`;
+      frag.appendChild(c);
+    }
+  } else if (theme === "clear-day") {
+    const halo = document.createElement("span");
+    halo.className = "wx-sun-halo";
+    frag.appendChild(halo);
+    const sun = document.createElement("span");
+    sun.className = "wx-sun";
+    frag.appendChild(sun);
+  } else if (theme === "cloudy-day") {
+    const halo = document.createElement("span");
+    halo.className = "wx-sun-halo";
+    frag.appendChild(halo);
+    const sun = document.createElement("span");
+    sun.className = "wx-sun wx-sun-dim";
+    frag.appendChild(sun);
+    const cover = document.createElement("span");
+    cover.className = "wx-cloud-cover";
+    frag.appendChild(cover);
+    for (let i = 0; i < 4; i++) {
+      const c = document.createElement("span");
+      c.className = "wx-cloud";
+      c.style.width = `${270 + i * 70}px`;
+      c.style.height = `${86 + i * 18}px`;
+      c.style.top = `${8 + i * 18}%`;
+      c.style.left = "0";
+      c.style.animationDuration = `${(isWindy ? 12 : 24) + i * 6}s`;
+      c.style.animationDelay = `${-(i * 5)}s`;
+      frag.appendChild(c);
+    }
+  }
+
+  // Add sweeping North Dakota wind gust ribbons whenever wind >= 18 mph
+  if (isWindy) {
+    const gustCount = wind >= 28 ? 9 : 6;
+    for (let i = 0; i < gustCount; i++) {
+      const w = document.createElement("span");
+      w.className = "wx-wind-gust";
+      w.style.top = `${12 + (i * 13) % 72}%`;
+      w.style.width = `${170 + (i % 4) * 45}px`;
+      w.style.animationDuration = `${(wind >= 28 ? 2.4 : 3.4) + (i % 4) * 0.7}s`;
+      w.style.animationDelay = `${-(i * 0.9)}s`;
+      w.style.setProperty("--wx-wind-op", `${0.34 + (i % 3) * 0.14}`);
+      w.innerHTML = WIND_GUST_SVG;
+      frag.appendChild(w);
+    }
+  }
+
+  // Add translucent ice-frost top rim, upper frosted corners & ice crystals whenever <= 32°F
+  if (isFrosty) {
+    const icicles = document.createElement("span");
+    icicles.className = "wx-icicle-strip";
+    icicles.innerHTML = ICE_RIM_SVG;
+    frag.appendChild(icicles);
+
+    ["wx-ice-tl", "wx-ice-tr"].forEach((pos) => {
+      const bloom = document.createElement("span");
+      bloom.className = `wx-ice-bloom ${pos}`;
+      frag.appendChild(bloom);
+    });
+
+    const crystals = [
+      { left: "1.4%", top: "14px", size: 28, delay: 0 },
+      { left: "4.6%", top: "52px", size: 17, delay: -1.8 },
+      { left: "94.5%", top: "16px", size: 22, delay: -2.9 },
+      { left: "96.8%", top: "52px", size: 15, delay: -1.1 },
+    ];
+    crystals.forEach((c) => {
+      const el = document.createElement("span");
+      el.className = "wx-ice-crystal";
+      el.style.left = c.left;
+      el.style.top = c.top;
+      el.style.width = `${c.size}px`;
+      el.style.height = `${c.size}px`;
+      el.style.animationDelay = `${c.delay}s`;
+      el.innerHTML = ICE_CRYSTAL_SVG;
+      frag.appendChild(el);
+    });
+
+    for (let i = 0; i < 12; i++) {
+      const g = document.createElement("span");
+      g.className = "wx-frost-glint";
+      g.style.left = `${(i * 8.4 + 3) % 95}%`;
+      g.style.top = `${4 + (i % 5) * 4.5}%`;
+      g.style.animationDuration = `${2.2 + (i % 4) * 0.9}s`;
+      g.style.animationDelay = `${-((i * 0.6) % 4)}s`;
+      frag.appendChild(g);
+    }
+  }
+
+  els.heroWeatherFx.appendChild(frag);
+}
+
+function renderWeatherPill({ icon, temp, label, feels, wind }) {
+  if (!els.heroWeatherPill) return;
+  const windHtml =
+    Number.isFinite(wind) && wind >= 15
+      ? ` <span class="wx-wind">&middot; ${wind >= 25 ? "Windy" : "Wind"} ${Math.round(wind)} mph</span>`
+      : "";
+  const feelsHtml =
+    Number.isFinite(feels) && Math.abs(feels - temp) >= 3
+      ? ` <span class="wx-feels">&middot; Feels ${Math.round(feels)}&deg;F</span>`
+      : "";
+  els.heroWeatherPill.innerHTML = `<span aria-hidden="true">${esc(icon)}</span><span>${Math.round(temp)}&deg;F &middot; ${esc(label)}</span>${windHtml}${feelsHtml}`;
+  els.heroWeatherPill.classList.remove("hidden");
+}
+
+async function initMinotWeather() {
+  let liveWx = null;
+
+  try {
+    const cached = JSON.parse(localStorage.getItem(WEATHER_CACHE_KEY) || "null");
+    if (cached && Date.now() - cached.ts < WEATHER_CACHE_MS) {
+      liveWx = cached.wx;
+    }
+  } catch {
+    // ignore storage errors
+  }
+
+  if (!liveWx) {
+    try {
+      const resp = await fetch(MINOT_WEATHER_URL);
+      if (resp.ok) {
+        const json = await resp.json();
+        const cur = json && json.current;
+        if (cur && Number.isFinite(cur.temperature_2m)) {
+          const mapped = mapWmoWeather(cur.weather_code, Boolean(cur.is_day));
+          liveWx = {
+            theme: mapped.theme,
+            icon: mapped.icon,
+            label: mapped.label,
+            temp: cur.temperature_2m,
+            feels: cur.apparent_temperature,
+            wind: cur.wind_speed_10m,
+          };
+          try {
+            localStorage.setItem(WEATHER_CACHE_KEY, JSON.stringify({ ts: Date.now(), wx: liveWx }));
+          } catch {
+            // ignore quota errors
+          }
+        }
+      }
+    } catch {
+      // Silently fall back to default hero sky
+    }
+  }
+
+  if (liveWx) {
+    renderHeroWeatherParticles(liveWx.theme, liveWx.temp, liveWx.wind);
+    renderWeatherPill(liveWx);
+  } else {
+    renderHeroWeatherParticles("clear-night", null, null);
+  }
 }
 
 /* ---------- Theme ---------- */
@@ -1367,6 +1686,7 @@ function bindEvents() {
 
 async function init() {
   initTheme();
+  initMinotWeather();
   bindEvents();
 
   const todayStr = getMinotTodayStr();
