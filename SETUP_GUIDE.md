@@ -27,7 +27,7 @@ You do **not** need to rent a server, pay monthly hosting fees, or manually upda
 Open Terminal on your Mac and run these commands (replace `YOUR_USERNAME` with your GitHub username):
 
 ```bash
-cd "/Users/tylerprete/.gemini/antigravity/scratch/minot-events"
+cd "/Users/tylerprete/Google Antigravity/minot-events"
 git init
 git branch -M main
 git add .
