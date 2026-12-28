@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:59:10.063983-06:00",
+  "generated_at": "2026-12-28T16:46:12.827494-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,9 +14,9 @@
     "Free"
   ],
   "counts": {
-    "total": 498,
-    "on_base": 77,
-    "off_base": 421,
+    "total": 503,
+    "on_base": 81,
+    "off_base": 422,
     "shooting_sports": 80
   },
   "facilities": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-28T12:59:13.557784-06:00"
+      "checked_at": "2026-12-28T16:46:16.027224-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,7 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-28T12:59:13.557784-06:00"
-    },
-    "holiday_hours": {
-      "title": "Christmas Holiday Hours",
-      "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
-      "is_image": true,
-      "checked_at": "2026-12-28T12:59:13.557784-06:00"
+      "checked_at": "2026-12-28T16:46:16.027224-06:00"
     }
   },
   "sources": [
@@ -52,11 +46,11 @@
       "scope": "on-base",
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
-      "raw_count": 63,
-      "duration_sec": 3.49,
+      "raw_count": 67,
+      "duration_sec": 3.2,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
-      "active_count": 63
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
+      "active_count": 67
     },
     {
       "id": "fss-facilities",
@@ -65,9 +59,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 3.34,
+      "duration_sec": 2.95,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 12
     },
     {
@@ -77,9 +71,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 82,
-      "duration_sec": 1.62,
+      "duration_sec": 1.13,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 79
     },
     {
@@ -89,9 +83,9 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 255,
-      "duration_sec": 9.29,
+      "duration_sec": 10.78,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 230
     },
     {
@@ -101,9 +95,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.46,
+      "duration_sec": 0.72,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 2
     },
     {
@@ -113,9 +107,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 25,
-      "duration_sec": 0.86,
+      "duration_sec": 2.56,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 24
     },
     {
@@ -125,9 +119,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.33,
+      "duration_sec": 0.32,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 59
     },
     {
@@ -137,9 +131,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.23,
+      "duration_sec": 0.73,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +143,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.27,
+      "duration_sec": 0.25,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 12
     },
     {
@@ -160,11 +154,11 @@
       "scope": "off-base",
       "url": "https://skibwp.com/events/",
       "status": "ok",
-      "raw_count": 2,
-      "duration_sec": 1.26,
+      "raw_count": 3,
+      "duration_sec": 0.54,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
-      "active_count": 2
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
+      "active_count": 3
     },
     {
       "id": "northern-sentry",
@@ -173,9 +167,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.58,
+      "duration_sec": 2.32,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +179,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.47,
+      "duration_sec": 1.39,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 0
     },
     {
@@ -197,9 +191,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 1.75,
+      "duration_sec": 1.55,
       "error": null,
-      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "last_synced": "2026-12-28T16:46:12.827494-06:00",
       "active_count": 0
     }
   ],
@@ -411,6 +405,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "c381bd7bb916",
+      "title": "FREE Archery Simulator",
+      "start": "2026-12-29T09:00:00-06:00",
+      "end": "2026-12-29T16:00:00-06:00",
+      "date": "2026-12-29",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Ready to take your best shot? Head over to Outdoor Recreation for a FREE Archery Simulator experience! Whether you’re a first-timer or a seasoned sharpshooter, this is your chance to test your aim, challenge your friends, and have some fun as we wrap up the year! 29 December – 31 December 0900 – 1600 Up to 4 people…",
+      "url": "https://5thforcesupport.com/event/free-archery-simulator/2026-12-29/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Archery-Simulator-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Outdoors & Rec"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "dc2fb7dcec65",
       "title": "Fun Zone @Minot Auditorium",
       "start": "2026-12-29T09:00:00-06:00",
@@ -431,6 +445,27 @@
       ],
       "source_id": "northern-sentry",
       "source_name": "Northern Sentry"
+    },
+    {
+      "id": "2a9e6e0fd552",
+      "title": "Bounce into the New Year at the Turf!",
+      "start": "2026-12-29T09:30:00-06:00",
+      "end": "2026-12-31T16:00:00-06:00",
+      "date": "2026-12-29",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Keep the kids entertained during winter break with some bouncing fun at the Turf! Join Outdoor Recreation (ODR) December 29–31, from 9:30 AM–4:00 PM, for FREE family fun! Open to all families with a valid DoD ID card. Bring the kids, burn off some energy, and bounce your way into the New Year! December 29–31 9:30…",
+      "url": "https://5thforcesupport.com/event/bounce-into-the-new-year-at-the-turf/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Bounce-into-the-New-Year-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Outdoors & Rec"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "61d4bc95c8f2",
@@ -596,6 +631,26 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "9660e7962c89",
+      "title": "FREE Archery Simulator",
+      "start": "2026-12-30T09:00:00-06:00",
+      "end": "2026-12-30T16:00:00-06:00",
+      "date": "2026-12-30",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Ready to take your best shot? Head over to Outdoor Recreation for a FREE Archery Simulator experience! Whether you’re a first-timer or a seasoned sharpshooter, this is your chance to test your aim, challenge your friends, and have some fun as we wrap up the year! 29 December – 31 December 0900 – 1600 Up to 4 people…",
+      "url": "https://5thforcesupport.com/event/free-archery-simulator/2026-12-30/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Archery-Simulator-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Outdoors & Rec"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "c7a9f15d7824",
@@ -788,6 +843,26 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "365b8aa4757b",
+      "title": "FREE Archery Simulator",
+      "start": "2026-12-31T09:00:00-06:00",
+      "end": "2026-12-31T16:00:00-06:00",
+      "date": "2026-12-31",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Ready to take your best shot? Head over to Outdoor Recreation for a FREE Archery Simulator experience! Whether you’re a first-timer or a seasoned sharpshooter, this is your chance to test your aim, challenge your friends, and have some fun as we wrap up the year! 29 December – 31 December 0900 – 1600 Up to 4 people…",
+      "url": "https://5thforcesupport.com/event/free-archery-simulator/2026-12-31/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Archery-Simulator-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Outdoors & Rec"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "15a9226829cc",
@@ -3331,6 +3406,27 @@
       ],
       "source_id": "mouse-river-players",
       "source_name": "Mouse River Players"
+    },
+    {
+      "id": "111bcacda59c",
+      "title": "Military Appreciation Day (Bottineau Winter Park)",
+      "start": "2027-01-18T00:00:00-06:00",
+      "end": null,
+      "date": "2027-01-18",
+      "all_day": true,
+      "scope": "off-base",
+      "venue": "Bottineau Winter Park",
+      "address": "1 Winter Park Rd, Bottineau, ND",
+      "description": "Winter skiing, tubing, or live music event at Bottineau Winter Park.",
+      "url": "https://skibwp.com/events/",
+      "image": "https://skibwp.com/wp-content/uploads/2026/12/Military-Appreciation-day-8.5-x-11-in.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Outdoors & Rec"
+      ],
+      "source_id": "bottineau-winter-park",
+      "source_name": "Bottineau Winter Park"
     },
     {
       "id": "96032dadcd61",
@@ -7217,15 +7313,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "e5345f3428f2",
+      "id": "d23847af5ef3",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -8971,15 +9067,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "cffa4b569eb2",
+      "id": "55c0fa00d40a",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -10279,15 +10375,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "620a5f76e9a0",
+      "id": "b3f0e9930c3d",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-04-24T08:00:00-05:00",
       "end": "2027-04-24T16:00:00-05:00",
       "date": "2027-04-24",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
