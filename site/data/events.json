@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:20:14.550018-06:00",
+  "generated_at": "2026-12-28T01:38:27.370022-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,10 +14,10 @@
     "Free"
   ],
   "counts": {
-    "total": 499,
-    "on_base": 76,
-    "off_base": 423,
-    "shooting_sports": 81
+    "total": 497,
+    "on_base": 77,
+    "off_base": 420,
+    "shooting_sports": 80
   },
   "facilities": {
     "bowling": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-27T19:20:16.521179-06:00"
+      "checked_at": "2026-12-28T01:38:30.584940-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-27T19:20:16.521179-06:00"
+      "checked_at": "2026-12-28T01:38:30.584940-06:00"
     },
     "holiday_hours": {
       "title": "Christmas Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
       "is_image": true,
-      "checked_at": "2026-12-27T19:20:16.521179-06:00"
+      "checked_at": "2026-12-28T01:38:30.584940-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 63,
-      "duration_sec": 1.97,
+      "duration_sec": 3.21,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 63
     },
     {
@@ -64,11 +64,11 @@
       "scope": "mixed",
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
-      "raw_count": 17,
-      "duration_sec": 1.71,
+      "raw_count": 18,
+      "duration_sec": 2.79,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
-      "active_count": 11
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
+      "active_count": 12
     },
     {
       "id": "mrpc",
@@ -76,11 +76,11 @@
       "scope": "off-base",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
-      "raw_count": 83,
-      "duration_sec": 0.87,
+      "raw_count": 82,
+      "duration_sec": 1.24,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
-      "active_count": 80
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
+      "active_count": 79
     },
     {
       "id": "visit-minot",
@@ -88,11 +88,11 @@
       "scope": "off-base",
       "url": "https://visitminot.org/",
       "status": "ok",
-      "raw_count": 260,
-      "duration_sec": 5.85,
+      "raw_count": 256,
+      "duration_sec": 5.76,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
-      "active_count": 235
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
+      "active_count": 231
     },
     {
       "id": "minot-parks",
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.48,
+      "duration_sec": 0.72,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 0
     },
     {
@@ -112,11 +112,11 @@
       "scope": "off-base",
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
-      "raw_count": 23,
-      "duration_sec": 0.73,
+      "raw_count": 25,
+      "duration_sec": 0.89,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
-      "active_count": 22
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
+      "active_count": 24
     },
     {
       "id": "msu-beavers",
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.47,
+      "duration_sec": 0.3,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 59
     },
     {
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.39,
+      "duration_sec": 0.24,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.22,
+      "duration_sec": 0.25,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 12
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.13,
+      "duration_sec": 1.2,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 2
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.52,
+      "duration_sec": 2.44,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.24,
+      "duration_sec": 1.38,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 0
     },
     {
@@ -197,118 +197,13 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.17,
+      "duration_sec": 0.21,
       "error": null,
-      "last_synced": "2026-12-27T19:20:14.550018-06:00",
+      "last_synced": "2026-12-28T01:38:27.370022-06:00",
       "active_count": 0
     }
   ],
   "events": [
-    {
-      "id": "703ff053d7a5",
-      "title": "Multi-Gun Match (Rifle, Pistol & Shotgun)",
-      "start": "2026-12-27T08:00:00-06:00",
-      "end": "2026-12-27T14:00:00-06:00",
-      "date": "2026-12-27",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Indoor Range MRPC",
-      "address": "1600 62nd St SW, Minot, ND",
-      "description": "Action shooting competition combining pistol, rifle, and shotgun across timed stages. New shooters and spectators are welcome. Club notes: Match director Jason G at +1 (701) 720-1598 Multi-gun (PCSL) Sunday (May 26th) Setup: 8am Registration: 930-950 Safety briefing: 950 Shooting: 1000 3 Stages 2 or 3 gun 100 rifle…",
-      "url": "http://www.minotrifleandpistol.com/calendar.html",
-      "image": "",
-      "cost": "",
-      "categories": [
-        "Shooting Sports"
-      ],
-      "source_id": "mrpc",
-      "source_name": "Minot Rifle & Pistol Club"
-    },
-    {
-      "id": "227b6097bbcf",
-      "title": "Outdoor Ice Skating – Citizens Alley",
-      "start": "2026-12-27T08:00:00-06:00",
-      "end": "2026-12-27T20:00:00-06:00",
-      "date": "2026-12-27",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "⛸️ Grab your skates and skate on real ice in the outdoor rink at Citizens Alley! Enjoy leisure skating daily from 8 AM-8 PM when the rink isn’t reserved or hosting a scheduled activity. Bring your own skates to skate for FREE or rent a pair during Skate Shack hours. Start Time: 8:00 AM End Time: 8:00 PM",
-      "url": "https://visitminot.org/event-calendar/outdoor-ice-skating/2026-12-27/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "83f56bb1ed79",
-      "title": "Ice Skate Rental & Concessions at Citizens Alley",
-      "start": "2026-12-27T12:00:00-06:00",
-      "end": "2026-12-27T14:00:00-06:00",
-      "date": "2026-12-27",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "Planning a day of outdoor ice skating in downtown Minot? Stop by the Citizens Alley Skate Shack for skate rentals, hot cocoa, coffee, snacks, and a place to sit down and lace up! Whether you’re bringing the family for a skate or meeting friends downtown, the Skate Shack has what you need to enjoy a little winter fun…",
-      "url": "https://visitminot.org/event-calendar/ice-skate-rental-concessions-at-citizens-alley/2026-12-27/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/4-1-768x432.jpg",
-      "cost": "$5",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Food & Social",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "4c2f54bb78d7",
-      "title": "Ice Bumper Cars at Citizens Alley",
-      "start": "2026-12-27T14:00:00-06:00",
-      "end": "2026-12-27T16:00:00-06:00",
-      "date": "2026-12-27",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "Add a little extra fun to your winter with a ride on our outdoor ice bumper car track in downtown Minot! Bump, spin, and glide across the ice during a 12-minute ride that’s sure to bring plenty of laughs. It’s a fun winter activity for families, friends, and visitors of all ages. RIDE DETAILS $12 per car + booking…",
-      "url": "https://visitminot.org/event-calendar/ice-bumper-cars-at-citizens-alley/2026-12-27/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-1-768x432.jpg",
-      "cost": "$12",
-      "categories": [
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "9274b06a75c6",
-      "title": "Christmas in the Park",
-      "start": "2026-12-27T17:30:00-06:00",
-      "end": "2026-12-27T22:00:00-06:00",
-      "date": "2026-12-27",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Oak Park",
-      "address": "1300 4th Ave NW, Minot, ND",
-      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
-      "url": "https://visitminot.org/event-calendar/christmas-in-the-park/2026-12-27/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
-      "cost": "$10",
-      "categories": [
-        "Outdoors & Rec"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
     {
       "id": "14465d24c4f4",
       "title": "FREE BOOK DAY!!",
@@ -6079,6 +5974,48 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "e35b2af14e1f",
+      "title": "That's Craftastic!",
+      "start": "2027-02-10T17:00:00-06:00",
+      "end": "2027-02-10T20:00:00-06:00",
+      "date": "2027-02-10",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "Free program at the Minot Public Library.",
+      "url": "https://minot-nd.whofi.com/calendar/event/1263541",
+      "image": "",
+      "cost": "Free",
+      "categories": [
+        "Family & Kids",
+        "Free"
+      ],
+      "source_id": "minot-library",
+      "source_name": "Minot Public Library"
+    },
+    {
+      "id": "2bcfaa538cb1",
+      "title": "3D Build After Dark: Straw Charms and Bookmarks",
+      "start": "2027-02-10T18:00:00-06:00",
+      "end": "2027-02-10T19:00:00-06:00",
+      "date": "2027-02-10",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "Free program at the Minot Public Library.",
+      "url": "https://minot-nd.whofi.com/calendar/event/1357559",
+      "image": "",
+      "cost": "Free",
+      "categories": [
+        "Family & Kids",
+        "Free"
+      ],
+      "source_id": "minot-library",
+      "source_name": "Minot Public Library"
+    },
+    {
       "id": "3cc2ba8ee9ff",
       "title": "Teen Night: Jump Jam",
       "start": "2027-02-10T18:00:00-06:00",
@@ -6119,6 +6056,28 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "ad33945c9ac4",
+      "title": "Rough Rider Lanes: $2 Bowling Night",
+      "start": "2027-02-11T16:00:00-06:00",
+      "end": "2027-02-11T21:00:00-06:00",
+      "date": "2027-02-11",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Rough Rider Lanes",
+      "address": "140 Peacekeeper Place, Minot AFB, ND",
+      "description": "$2 per game bowling every Thursday at Rough Rider Lanes (plus Multi-Sport Simulator and snack bar). Call 701-727-4715 for lane availability or holiday hours.",
+      "url": "https://5thforcesupport.com/bowling/",
+      "image": "",
+      "cost": "$2 per game",
+      "categories": [
+        "Sports",
+        "Food & Social",
+        "Community & Fair"
+      ],
+      "source_id": "fss-facilities",
+      "source_name": "5th FSS Facilities (Live)"
     },
     {
       "id": "42fe0459d92a",
@@ -7233,15 +7192,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "d23847af5ef3",
+      "id": "e5345f3428f2",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "Minot Rifle & Pistol Club",
-      "address": "",
+      "venue": "upper range mrpc",
+      "address": "1600 62nd St SW, Minot, ND",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -8987,15 +8946,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "55c0fa00d40a",
+      "id": "cffa4b569eb2",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "Minot Rifle & Pistol Club",
-      "address": "",
+      "venue": "upper range mrpc",
+      "address": "1600 62nd St SW, Minot, ND",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -10295,15 +10254,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "b3f0e9930c3d",
+      "id": "620a5f76e9a0",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-04-24T08:00:00-05:00",
       "end": "2027-04-24T16:00:00-05:00",
       "date": "2027-04-24",
       "all_day": false,
       "scope": "off-base",
-      "venue": "Minot Rifle & Pistol Club",
-      "address": "",
+      "venue": "upper range mrpc",
+      "address": "1600 62nd St SW, Minot, ND",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
