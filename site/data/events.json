@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:12:50.325069-06:00",
+  "generated_at": "2026-12-28T12:59:10.063983-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,9 +14,9 @@
     "Free"
   ],
   "counts": {
-    "total": 497,
+    "total": 498,
     "on_base": 77,
-    "off_base": 420,
+    "off_base": 421,
     "shooting_sports": 80
   },
   "facilities": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-28T07:12:53.857547-06:00"
+      "checked_at": "2026-12-28T12:59:13.557784-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-28T07:12:53.857547-06:00"
+      "checked_at": "2026-12-28T12:59:13.557784-06:00"
     },
     "holiday_hours": {
       "title": "Christmas Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-Christmas.jpg",
       "is_image": true,
-      "checked_at": "2026-12-28T07:12:53.857547-06:00"
+      "checked_at": "2026-12-28T12:59:13.557784-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 63,
-      "duration_sec": 3.53,
+      "duration_sec": 3.49,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 63
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 3.31,
+      "duration_sec": 3.34,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 12
     },
     {
@@ -77,9 +77,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 82,
-      "duration_sec": 1.06,
+      "duration_sec": 1.62,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 79
     },
     {
@@ -88,11 +88,11 @@
       "scope": "off-base",
       "url": "https://visitminot.org/",
       "status": "ok",
-      "raw_count": 256,
-      "duration_sec": 6.72,
+      "raw_count": 255,
+      "duration_sec": 9.29,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
-      "active_count": 231
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "active_count": 230
     },
     {
       "id": "minot-parks",
@@ -100,11 +100,11 @@
       "scope": "off-base",
       "url": "https://minotparks.com/events/",
       "status": "ok",
-      "raw_count": 0,
-      "duration_sec": 0.47,
+      "raw_count": 2,
+      "duration_sec": 0.46,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
-      "active_count": 0
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
+      "active_count": 2
     },
     {
       "id": "minot-library",
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 25,
-      "duration_sec": 0.91,
+      "duration_sec": 0.86,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 24
     },
     {
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.55,
+      "duration_sec": 0.33,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 59
     },
     {
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.25,
+      "duration_sec": 0.23,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.24,
+      "duration_sec": 0.27,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 12
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.33,
+      "duration_sec": 1.26,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 2
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.86,
+      "duration_sec": 2.58,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.66,
+      "duration_sec": 0.47,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 0
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.2,
+      "duration_sec": 1.75,
       "error": null,
-      "last_synced": "2026-12-28T07:12:50.325069-06:00",
+      "last_synced": "2026-12-28T12:59:10.063983-06:00",
       "active_count": 0
     }
   ],
@@ -242,28 +242,6 @@
       "categories": [
         "Family & Kids",
         "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "8714d9a9ff09",
-      "title": "Slay Bells & Paintbrushes Murder Mystery Paint Night Version 2",
-      "start": "2026-12-28T08:00:00-06:00",
-      "end": "2026-12-28T17:00:00-06:00",
-      "date": "2026-12-28",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Badlands Restaurant and Bar",
-      "address": "1400 31st Ave SW, Minot, ND",
-      "description": "The mystery isn’t over! Slay Bells & Paintbrushes: Version 2 is coming Monday, December 28! The first event sold out, so we’ve added a whole new night of holiday mystery, painting, and sleuthing! Date: Monday, December 28, 2026 Time: 6:00 p.m. Location: Badlands Restaurant, Minot, ND What to Expect: Same characters…",
-      "url": "https://visitminot.org/event-calendar/slay-bells-paintbrushes-murder-mystery-paint-night-version-2/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/Slay-bells-and-paint-brushes-768x432.jpg",
-      "cost": "$35.00",
-      "categories": [
-        "Arts & Music",
-        "Food & Social",
         "Community & Fair"
       ],
       "source_id": "visit-minot",
@@ -476,7 +454,7 @@
       "source_name": "Visit Minot"
     },
     {
-      "id": "0f06cc4d2f04",
+      "id": "0ac6ac9daac5",
       "title": "Christmas in the Park",
       "start": "2026-12-29T17:30:00-06:00",
       "end": "2026-12-29T22:00:00-06:00",
@@ -486,10 +464,11 @@
       "venue": "Oak Park",
       "address": "1300 4th Ave NW, Minot, ND",
       "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
-      "url": "https://visitminot.org/event-calendar/christmas-in-the-park/2026-12-29/",
+      "url": "https://visitminot.org/event-calendar/christmas-in-the-park-2/",
       "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
       "cost": "$10",
       "categories": [
+        "Arts & Music",
         "Outdoors & Rec"
       ],
       "source_id": "visit-minot",
@@ -1401,6 +1380,29 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "567036d2d355",
+      "title": "Fun Zone",
+      "start": "2027-01-05T09:00:00-06:00",
+      "end": "2027-03-25T12:00:00-05:00",
+      "date": "2027-01-05",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Municipal Auditorium",
+      "address": "420 3rd Ave SW, Minot, ND",
+      "description": "Sponsored by Xcel Energy!!! Watch Smurfs under the night sky at Oak Park! Make sure you pack your blankets, lawn chairs, and snacks for a cozy evening! All movies start at sunset.",
+      "url": "https://minotparks.com/event/fun-zone/",
+      "image": "https://minotparks.com/wp-content/uploads/2026/10/Fun-Zone-Back-768x960.png",
+      "cost": "Free",
+      "categories": [
+        "Family & Kids",
+        "Arts & Music",
+        "Outdoors & Rec",
+        "Free"
+      ],
+      "source_id": "minot-parks",
+      "source_name": "Minot Park District"
+    },
+    {
       "id": "f7fc7092dc90",
       "title": "Minot Parks Fun Zone",
       "start": "2027-01-05T09:00:00-06:00",
@@ -1884,6 +1886,29 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
+      "id": "e5deecf03437",
+      "title": "Kids’ Night Out",
+      "start": "2027-01-08T17:00:00-06:00",
+      "end": "2027-01-08T20:00:00-06:00",
+      "date": "2027-01-08",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Souris Valley Golf Course",
+      "address": "2400 14th Ave SW, Minot",
+      "description": "Sponsored by Xcel Energy!!! Watch Smurfs under the night sky at Oak Park! Make sure you pack your blankets, lawn chairs, and snacks for a cozy evening! All movies start at sunset.",
+      "url": "https://minotparks.com/event/kids-night-out-2/",
+      "image": "https://minotparks.com/wp-content/uploads/2026/12/Kids-Night-Out-Post-768x960.png",
+      "cost": "$10",
+      "categories": [
+        "Family & Kids",
+        "Sports",
+        "Arts & Music",
+        "Outdoors & Rec"
+      ],
+      "source_id": "minot-parks",
+      "source_name": "Minot Park District"
+    },
+    {
       "id": "8aaeaaee6385",
       "title": "Prairie Havoc Shakespeare Presents: Twelfth Night",
       "start": "2027-01-08T19:30:00-06:00",
@@ -1904,7 +1929,7 @@
       "source_name": "Visit Minot"
     },
     {
-      "id": "8c69a80b8662",
+      "id": "d68399bfac97",
       "title": "Minot Minotauros VS Aberdeen Wings",
       "start": "2027-01-08T19:35:00-06:00",
       "end": "2027-01-08T22:00:00-06:00",
@@ -1914,7 +1939,7 @@
       "venue": "Maysa Arena",
       "address": "2501 W Burdick Expy, Minot, ND",
       "description": "🏒 Minot Minotauros vs. Aberdeen Wings Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Aberdeen Wings! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
-      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-aberdeen-wings/2027-01-08/",
+      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-aberdeen-wings-2/",
       "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
       "cost": "$9 – $12",
       "categories": [
