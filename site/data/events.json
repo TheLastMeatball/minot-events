@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:02:20.382339-06:00",
+  "generated_at": "2026-12-29T19:10:28.359759-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,8 +14,8 @@
     "Free"
   ],
   "counts": {
-    "total": 504,
-    "on_base": 85,
+    "total": 507,
+    "on_base": 88,
     "off_base": 419,
     "shooting_sports": 81
   },
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-29T13:02:24.143214-06:00"
+      "checked_at": "2026-12-29T19:10:31.767595-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,7 +36,7 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-29T13:02:24.143214-06:00"
+      "checked_at": "2026-12-29T19:10:31.767595-06:00"
     }
   },
   "sources": [
@@ -46,11 +46,11 @@
       "scope": "on-base",
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
-      "raw_count": 72,
-      "duration_sec": 3.76,
+      "raw_count": 75,
+      "duration_sec": 3.4,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
-      "active_count": 72
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "active_count": 75
     },
     {
       "id": "fss-facilities",
@@ -59,9 +59,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 18,
-      "duration_sec": 3.42,
+      "duration_sec": 3.0,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 12
     },
     {
@@ -71,9 +71,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 83,
-      "duration_sec": 1.2,
+      "duration_sec": 1.0,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 80
     },
     {
@@ -83,9 +83,9 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 249,
-      "duration_sec": 6.09,
+      "duration_sec": 4.87,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 224
     },
     {
@@ -95,9 +95,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.6,
+      "duration_sec": 0.48,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 2
     },
     {
@@ -107,9 +107,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 26,
-      "duration_sec": 1.06,
+      "duration_sec": 0.73,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 25
     },
     {
@@ -119,9 +119,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.57,
+      "duration_sec": 0.49,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 59
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.49,
+      "duration_sec": 0.41,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 3
     },
     {
@@ -143,9 +143,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.26,
+      "duration_sec": 0.22,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 12
     },
     {
@@ -155,9 +155,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.76,
+      "duration_sec": 0.41,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 3
     },
     {
@@ -167,9 +167,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 3.17,
+      "duration_sec": 2.43,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 12
     },
     {
@@ -179,9 +179,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.8,
+      "duration_sec": 1.95,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 0
     },
     {
@@ -191,9 +191,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.22,
+      "duration_sec": 0.17,
       "error": null,
-      "last_synced": "2026-12-29T13:02:20.382339-06:00",
+      "last_synced": "2026-12-29T19:10:28.359759-06:00",
       "active_count": 0
     }
   ],
@@ -323,6 +323,27 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "64f0edb46d0d",
+      "title": "FREE Bowling",
+      "start": "2026-12-29T16:00:00-06:00",
+      "end": "2026-12-29T21:00:00-06:00",
+      "date": "2026-12-29",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Bowling Center",
+      "address": "140 Peacekeeper Pl, Minot AFB, ND",
+      "description": "RING IN THE NEW YEAR WITH FREE BOWLING! Wrap up 2026 with some fun at Rough Rider Lanes! Join us for three days of FREE bowling, FREE food (while supplies last), and good times with friends and family. December 29–31 1600–2100 Rough Rider Lanes Bring your crew, hit the lanes, and enjoy some end-of-year fun!",
+      "url": "https://5thforcesupport.com/event/free-bowling/2026-12-29/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Bowling-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "0ac6ac9daac5",
@@ -598,6 +619,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "9b10e23984ce",
+      "title": "FREE Bowling",
+      "start": "2026-12-30T16:00:00-06:00",
+      "end": "2026-12-30T21:00:00-06:00",
+      "date": "2026-12-30",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Bowling Center",
+      "address": "140 Peacekeeper Pl, Minot AFB, ND",
+      "description": "RING IN THE NEW YEAR WITH FREE BOWLING! Wrap up 2026 with some fun at Rough Rider Lanes! Join us for three days of FREE bowling, FREE food (while supplies last), and good times with friends and family. December 29–31 1600–2100 Rough Rider Lanes Bring your crew, hit the lanes, and enjoy some end-of-year fun!",
+      "url": "https://5thforcesupport.com/event/free-bowling/2026-12-30/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Bowling-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "837f372314aa",
       "title": "Christmas in the Park",
       "start": "2026-12-30T17:30:00-06:00",
@@ -744,6 +786,27 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "d41f17c87498",
+      "title": "FREE Bowling",
+      "start": "2026-12-31T16:00:00-06:00",
+      "end": "2026-12-31T21:00:00-06:00",
+      "date": "2026-12-31",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Bowling Center",
+      "address": "140 Peacekeeper Pl, Minot AFB, ND",
+      "description": "RING IN THE NEW YEAR WITH FREE BOWLING! Wrap up 2026 with some fun at Rough Rider Lanes! Join us for three days of FREE bowling, FREE food (while supplies last), and good times with friends and family. December 29–31 1600–2100 Rough Rider Lanes Bring your crew, hit the lanes, and enjoy some end-of-year fun!",
+      "url": "https://5thforcesupport.com/event/free-bowling/2026-12-31/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Bowling-26-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "334204d055ea",
