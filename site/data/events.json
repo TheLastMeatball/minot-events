@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:10:28.359759-06:00",
+  "generated_at": "2026-12-30T01:17:32.092533-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,10 +14,10 @@
     "Free"
   ],
   "counts": {
-    "total": 507,
-    "on_base": 88,
-    "off_base": 419,
-    "shooting_sports": 81
+    "total": 499,
+    "on_base": 86,
+    "off_base": 413,
+    "shooting_sports": 80
   },
   "facilities": {
     "bowling": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-29T19:10:31.767595-06:00"
+      "checked_at": "2026-12-30T01:17:35.923336-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,7 +36,7 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-29T19:10:31.767595-06:00"
+      "checked_at": "2026-12-30T01:17:35.923336-06:00"
     }
   },
   "sources": [
@@ -46,11 +46,11 @@
       "scope": "on-base",
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
-      "raw_count": 75,
-      "duration_sec": 3.4,
+      "raw_count": 72,
+      "duration_sec": 3.83,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
-      "active_count": 75
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
+      "active_count": 72
     },
     {
       "id": "fss-facilities",
@@ -58,11 +58,11 @@
       "scope": "mixed",
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
-      "raw_count": 18,
-      "duration_sec": 3.0,
+      "raw_count": 19,
+      "duration_sec": 3.56,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
-      "active_count": 12
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
+      "active_count": 13
     },
     {
       "id": "mrpc",
@@ -70,11 +70,11 @@
       "scope": "off-base",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
-      "raw_count": 83,
-      "duration_sec": 1.0,
+      "raw_count": 82,
+      "duration_sec": 1.34,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
-      "active_count": 80
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
+      "active_count": 79
     },
     {
       "id": "visit-minot",
@@ -82,11 +82,11 @@
       "scope": "off-base",
       "url": "https://visitminot.org/",
       "status": "ok",
-      "raw_count": 249,
-      "duration_sec": 4.87,
+      "raw_count": 245,
+      "duration_sec": 5.98,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
-      "active_count": 224
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
+      "active_count": 219
     },
     {
       "id": "minot-parks",
@@ -95,9 +95,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 2,
-      "duration_sec": 0.48,
+      "duration_sec": 0.3,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 2
     },
     {
@@ -107,9 +107,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 26,
-      "duration_sec": 0.73,
+      "duration_sec": 0.95,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 25
     },
     {
@@ -119,9 +119,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.49,
+      "duration_sec": 0.57,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 59
     },
     {
@@ -133,7 +133,7 @@
       "raw_count": 3,
       "duration_sec": 0.41,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 3
     },
     {
@@ -143,9 +143,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 0.22,
+      "duration_sec": 0.21,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 12
     },
     {
@@ -157,7 +157,7 @@
       "raw_count": 3,
       "duration_sec": 0.41,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 3
     },
     {
@@ -167,9 +167,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.43,
+      "duration_sec": 2.57,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 12
     },
     {
@@ -179,9 +179,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 1.95,
+      "duration_sec": 0.76,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 0
     },
     {
@@ -191,262 +191,13 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.17,
+      "duration_sec": 0.28,
       "error": null,
-      "last_synced": "2026-12-29T19:10:28.359759-06:00",
+      "last_synced": "2026-12-30T01:17:32.092533-06:00",
       "active_count": 0
     }
   ],
   "events": [
-    {
-      "id": "9bba400639b9",
-      "title": "Pizza Ranch- Kids Day",
-      "start": "2026-12-29T00:00:00-06:00",
-      "end": "2026-12-29T00:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": true,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "Kids Day, Kids 12 and under eat free! ( 1 kid per paying adult). Come on in for some kid favorites like Mac & Cheese, Chicken Fingers and of course Pepperoni pizza and our new Chocolate Chip Cookie!",
-      "url": "https://northernsentry.com/events/pizza-ranch-kids-day/",
-      "image": "https://northernsentry.com/wp-content/uploads/2023/01/280330185_10158888668395756_8496395537073672630_n.avif",
-      "cost": "",
-      "categories": [
-        "Family & Kids"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "4dcb8a8a9b36",
-      "title": "Outdoor Ice Skating – Citizens Alley",
-      "start": "2026-12-29T08:00:00-06:00",
-      "end": "2026-12-29T20:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "⛸️ Grab your skates and skate on real ice in the outdoor rink at Citizens Alley! Enjoy leisure skating daily from 8 AM-8 PM when the rink isn’t reserved or hosting a scheduled activity. Bring your own skates to skate for FREE or rent a pair during Skate Shack hours. Start Time: 8:00 AM End Time: 8:00 PM",
-      "url": "https://visitminot.org/event-calendar/outdoor-ice-skating/2026-12-29/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "c381bd7bb916",
-      "title": "FREE Archery Simulator",
-      "start": "2026-12-29T09:00:00-06:00",
-      "end": "2026-12-29T16:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "on-base",
-      "venue": "",
-      "address": "",
-      "description": "Ready to take your best shot? Head over to Outdoor Recreation for a FREE Archery Simulator experience! Whether you’re a first-timer or a seasoned sharpshooter, this is your chance to test your aim, challenge your friends, and have some fun as we wrap up the year! 29 December – 31 December 0900 – 1600 Up to 4 people…",
-      "url": "https://5thforcesupport.com/event/free-archery-simulator/2026-12-29/",
-      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Archery-Simulator-26-768x606.jpg",
-      "cost": "",
-      "categories": [
-        "Outdoors & Rec"
-      ],
-      "source_id": "5fss",
-      "source_name": "5th FSS (Minot AFB)"
-    },
-    {
-      "id": "dc2fb7dcec65",
-      "title": "Fun Zone @Minot Auditorium",
-      "start": "2026-12-29T09:00:00-06:00",
-      "end": "2026-12-29T12:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "The Minot Fun Zone is being provided free of charge to all area residents through the Minot Park District. The bouncy castles are provided in partnership with the Minot Area Community Foundation. Location: Minot Auditorium-Old Armory (east side of the building) – 420 3rd Ave SW Hours of Operation: Tuesdays…",
-      "url": "https://northernsentry.com/events/fun-zone-minot-auditorium-2/",
-      "image": "https://northernsentry.com/wp-content/uploads/2024/12/252864064_4811386312228036_1352433338801407606_n.avif",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "2a9e6e0fd552",
-      "title": "Bounce into the New Year at the Turf!",
-      "start": "2026-12-29T09:30:00-06:00",
-      "end": "2026-12-31T16:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "on-base",
-      "venue": "",
-      "address": "",
-      "description": "Keep the kids entertained during winter break with some bouncing fun at the Turf! Join Outdoor Recreation (ODR) December 29–31, from 9:30 AM–4:00 PM, for FREE family fun! Open to all families with a valid DoD ID card. Bring the kids, burn off some energy, and bounce your way into the New Year! December 29–31 9:30…",
-      "url": "https://5thforcesupport.com/event/bounce-into-the-new-year-at-the-turf/",
-      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Bounce-into-the-New-Year-26-768x606.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec"
-      ],
-      "source_id": "5fss",
-      "source_name": "5th FSS (Minot AFB)"
-    },
-    {
-      "id": "61d4bc95c8f2",
-      "title": "Teen Movie Saturday – Spider-Man: Brand New Day",
-      "start": "2026-12-29T13:00:00-06:00",
-      "end": "2026-12-29T15:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Ward County Public Library",
-      "address": "225 3rd Street SW, Minot, ND",
-      "description": "Join us for a special Teen Movie Saturday on a Tuesday to watch Spider-man: Brand New Day. The event is free.",
-      "url": "https://visitminot.org/event-calendar/teen-movie-saturday-spider-man-brand-new-day/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/11/Spider-Man-Brand-New-Day-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Arts & Music"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "64f0edb46d0d",
-      "title": "FREE Bowling",
-      "start": "2026-12-29T16:00:00-06:00",
-      "end": "2026-12-29T21:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "on-base",
-      "venue": "Bowling Center",
-      "address": "140 Peacekeeper Pl, Minot AFB, ND",
-      "description": "RING IN THE NEW YEAR WITH FREE BOWLING! Wrap up 2026 with some fun at Rough Rider Lanes! Join us for three days of FREE bowling, FREE food (while supplies last), and good times with friends and family. December 29–31 1600–2100 Rough Rider Lanes Bring your crew, hit the lanes, and enjoy some end-of-year fun!",
-      "url": "https://5thforcesupport.com/event/free-bowling/2026-12-29/",
-      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Free-Bowling-26-768x606.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Sports"
-      ],
-      "source_id": "5fss",
-      "source_name": "5th FSS (Minot AFB)"
-    },
-    {
-      "id": "0ac6ac9daac5",
-      "title": "Christmas in the Park",
-      "start": "2026-12-29T17:30:00-06:00",
-      "end": "2026-12-29T22:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Oak Park",
-      "address": "1300 4th Ave NW, Minot, ND",
-      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
-      "url": "https://visitminot.org/event-calendar/christmas-in-the-park-2/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
-      "cost": "$10",
-      "categories": [
-        "Arts & Music",
-        "Outdoors & Rec"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "b9f627a3e333",
-      "title": "Oysters and Champagne with Karen",
-      "start": "2026-12-29T18:00:00-06:00",
-      "end": "2026-12-29T21:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Gourmet Chef",
-      "address": "122 Main Street S, Minot, ND",
-      "description": "Hands-On Class: We’re ringing in the New Year with this special 1-hour class! Chef Karen Weber is teaching us how to shuck and prepare fresh oysters, the best sauces and mignonettes for serving, as well as how to pop the perfect glass of champagne! Happy 2027! Must be 21 years or older to attend. Tuesday, December…",
-      "url": "https://visitminot.org/event-calendar/oysters-and-champagne-with-karen/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/11/Oysters-and-Champagne-768x432.jpg",
-      "cost": "$65",
-      "categories": [
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "d0a5891273e7",
-      "title": "Civil Air Patrol",
-      "start": "2026-12-29T18:30:00-06:00",
-      "end": "2026-12-29T20:30:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "Interested in aviation, search & rescue, and leadership opportunities? Come visit the Magic City Composite Squadron - Civil Air Patrol at Avflight, 2400 N Broadway, on Tuesday evenings, 6:30-8:30 to find out more information. Cadets can join as early as age 12; adults can join at any age. Great opportuinity for…",
-      "url": "https://northernsentry.com/events/civil-air-patrol/",
-      "image": "https://northernsentry.com/wp-content/uploads/2023/12/Event_Poster_png.avif",
-      "cost": "",
-      "categories": [
-        "Community & Fair"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "d58906d8340a",
-      "title": ".22 Rimfire Rifle Night (Open Shoot)",
-      "start": "2026-12-29T19:00:00-06:00",
-      "end": "2026-12-29T21:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Minot Rifle & Pistol Club",
-      "address": "",
-      "description": "Casual indoor .22 caliber rimfire rifle night at Minot Rifle & Pistol Club. Great low-recoil entry point for beginners. Club notes: 22 rifle only Bradley’s are the Range Safety Officer",
-      "url": "http://www.minotrifleandpistol.com/calendar.html",
-      "image": "",
-      "cost": "",
-      "categories": [
-        "Shooting Sports"
-      ],
-      "source_id": "mrpc",
-      "source_name": "Minot Rifle & Pistol Club"
-    },
-    {
-      "id": "3987de0fb071",
-      "title": "Trivia Night: New Year’s Time Machine: Decade Trivia",
-      "start": "2026-12-29T19:00:00-06:00",
-      "end": "2026-12-29T21:00:00-06:00",
-      "date": "2026-12-29",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Ebeneezer’s",
-      "address": "300 Central Ave E, Minot, ND",
-      "description": "NEW YEAR’S TIME MACHINE: DECADES TRIVIA Before we say goodbye to 2026, we’re taking a trip BACK through the decades! Join us at Ebeneezer’s for New Year’s Time Machine: Decades Trivia—a night packed with the music, movies, TV, trends and totally unforgettable moments from years gone by. We’re traveling through the…",
-      "url": "https://visitminot.org/event-calendar/trivia-night-new-years-time-machine-decade-trivia/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Trivia-New-Years-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Arts & Music",
-        "Food & Social"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
     {
       "id": "1ef06e7e7f52",
       "title": "Outdoor Ice Skating – Citizens Alley",
@@ -1372,6 +1123,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "56430ef331a4",
+      "title": "Pizza Ranch- Kids Day",
+      "start": "2027-01-05T00:00:00-06:00",
+      "end": "2027-01-05T00:00:00-06:00",
+      "date": "2027-01-05",
+      "all_day": true,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "Kids Day, Kids 12 and under eat free! ( 1 kid per paying adult). Come on in for some kid favorites like Mac & Cheese, Chicken Fingers and of course Pepperoni pizza and our new Chocolate Chip Cookie!",
+      "url": "https://northernsentry.com/events/pizza-ranch-kids-day/",
+      "image": "https://northernsentry.com/wp-content/uploads/2023/01/280330185_10158888668395756_8496395537073672630_n.avif",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
+    },
+    {
       "id": "e18aec735c06",
       "title": "Outdoor Ice Skating – Citizens Alley",
       "start": "2027-01-05T08:00:00-06:00",
@@ -1415,6 +1186,28 @@
       ],
       "source_id": "minot-parks",
       "source_name": "Minot Park District"
+    },
+    {
+      "id": "67aa97b90a0d",
+      "title": "Fun Zone @Minot Auditorium",
+      "start": "2027-01-05T09:00:00-06:00",
+      "end": "2027-01-05T12:00:00-06:00",
+      "date": "2027-01-05",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "The Minot Fun Zone is being provided free of charge to all area residents through the Minot Park District. The bouncy castles are provided in partnership with the Minot Area Community Foundation. Location: Minot Auditorium-Old Armory (east side of the building) – 420 3rd Ave SW Hours of Operation: Tuesdays…",
+      "url": "https://northernsentry.com/events/fun-zone-minot-auditorium-2/",
+      "image": "https://northernsentry.com/wp-content/uploads/2024/12/252864064_4811386312228036_1352433338801407606_n.avif",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Outdoors & Rec",
+        "Community & Fair"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
     },
     {
       "id": "f7fc7092dc90",
@@ -1479,6 +1272,26 @@
       ],
       "source_id": "minot-library",
       "source_name": "Minot Public Library"
+    },
+    {
+      "id": "eb73c5f34467",
+      "title": "Civil Air Patrol",
+      "start": "2027-01-05T18:30:00-06:00",
+      "end": "2027-01-05T20:30:00-06:00",
+      "date": "2027-01-05",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "Interested in aviation, search & rescue, and leadership opportunities? Come visit the Magic City Composite Squadron - Civil Air Patrol at Avflight, 2400 N Broadway, on Tuesday evenings, 6:30-8:30 to find out more information. Cadets can join as early as age 12; adults can join at any age. Great opportuinity for…",
+      "url": "https://northernsentry.com/events/civil-air-patrol/",
+      "image": "https://northernsentry.com/wp-content/uploads/2023/12/Event_Poster_png.avif",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
     },
     {
       "id": "9fba6ab10947",
@@ -6733,6 +6546,28 @@
       "source_name": "Minot State Beavers"
     },
     {
+      "id": "3aaa5a435008",
+      "title": "Rough Rider Lanes (Adult Only Bowling)",
+      "start": "2027-02-13T21:00:00-06:00",
+      "end": "2027-02-13T23:59:00-06:00",
+      "date": "2027-02-13",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Rough Rider Lanes",
+      "address": "140 Peacekeeper Place, Minot AFB, ND",
+      "description": "Saturday late-night unlimited bowling for ages 18 and older at Rough Rider Lanes ($15 unlimited per person). Call 701-727-4715 to confirm holiday hours.",
+      "url": "https://5thforcesupport.com/bowling/",
+      "image": "",
+      "cost": "$15 unlimited",
+      "categories": [
+        "Sports",
+        "Food & Social",
+        "Community & Fair"
+      ],
+      "source_id": "fss-facilities",
+      "source_name": "5th FSS Facilities (Live)"
+    },
+    {
       "id": "a252ceeed341",
       "title": "USPSA Practical Pistol Match (Action Shooting)",
       "start": "2027-02-14T08:00:00-06:00",
@@ -7384,15 +7219,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "e5345f3428f2",
+      "id": "d23847af5ef3",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -9138,15 +8973,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "cffa4b569eb2",
+      "id": "55c0fa00d40a",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -10446,15 +10281,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "620a5f76e9a0",
+      "id": "b3f0e9930c3d",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-04-24T08:00:00-05:00",
       "end": "2027-04-24T16:00:00-05:00",
       "date": "2027-04-24",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
