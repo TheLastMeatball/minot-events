@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:03:12.767132-06:00",
+  "generated_at": "2026-12-31T12:55:03.272294-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,9 +14,9 @@
     "Free"
   ],
   "counts": {
-    "total": 513,
-    "on_base": 84,
-    "off_base": 429,
+    "total": 543,
+    "on_base": 91,
+    "off_base": 452,
     "shooting_sports": 80
   },
   "facilities": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2026-12-31T07:03:15.555577-06:00"
+      "checked_at": "2026-12-31T12:55:06.945132-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2026-12-31T07:03:15.555577-06:00"
+      "checked_at": "2026-12-31T12:55:06.945132-06:00"
     },
     "holiday_hours": {
       "title": "Click Here for FSS Facility Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-New-Year.pdf",
       "is_image": false,
-      "checked_at": "2026-12-31T07:03:15.555577-06:00"
+      "checked_at": "2026-12-31T12:55:06.945132-06:00"
     }
   },
   "sources": [
@@ -52,11 +52,11 @@
       "scope": "on-base",
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
-      "raw_count": 70,
-      "duration_sec": 2.79,
+      "raw_count": 77,
+      "duration_sec": 3.67,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
-      "active_count": 70
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
+      "active_count": 77
     },
     {
       "id": "fss-facilities",
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 19,
-      "duration_sec": 2.32,
+      "duration_sec": 3.31,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 13
     },
     {
@@ -77,9 +77,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 82,
-      "duration_sec": 0.92,
+      "duration_sec": 0.96,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 79
     },
     {
@@ -88,11 +88,11 @@
       "scope": "off-base",
       "url": "https://visitminot.org/",
       "status": "ok",
-      "raw_count": 263,
-      "duration_sec": 7.58,
+      "raw_count": 286,
+      "duration_sec": 11.35,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
-      "active_count": 233
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
+      "active_count": 256
     },
     {
       "id": "minot-parks",
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.57,
+      "duration_sec": 0.64,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 3
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 26,
-      "duration_sec": 0.8,
+      "duration_sec": 0.85,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 25
     },
     {
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.5,
+      "duration_sec": 0.66,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 59
     },
     {
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.38,
+      "duration_sec": 0.58,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 3
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 13,
-      "duration_sec": 0.19,
+      "duration_sec": 0.21,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 13
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.86,
+      "duration_sec": 1.05,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 3
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 1.91,
+      "duration_sec": 2.2,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 16.34,
+      "duration_sec": 0.43,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 0
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.17,
+      "duration_sec": 0.29,
       "error": null,
-      "last_synced": "2026-12-31T07:03:12.767132-06:00",
+      "last_synced": "2026-12-31T12:55:03.272294-06:00",
       "active_count": 0
     }
   ],
@@ -362,7 +362,7 @@
       "scope": "off-base",
       "venue": "Oak Park",
       "address": "1300 4th Ave NW, Minot, ND",
-      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting in the Friday after Thanksgiving and running through New Years Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
+      "description": "Christmas in the Park is held annually in Minot’s Oak Park starting on the Friday after Thanksgiving and running through New Year’s Eve. Please join us in celebrating the season with a lovely light display! $10 per car. Sunday – Thursday: 5:30 pm – 10 pm Friday & Saturday 5:30 pm – 10:30 pm Cash preferred, cards…",
       "url": "https://visitminot.org/event-calendar/christmas-in-the-park/2026-12-31/",
       "image": "https://visitminot.org/wp-content/uploads/2026/10/Christmas-in-the-Park-768x432.jpg",
       "cost": "$10",
@@ -487,7 +487,7 @@
       "all_day": false,
       "scope": "off-base",
       "venue": "Bootlegrz Bar",
-      "address": "515 20th Ave SW STE 2B, Minot, ND",
+      "address": "515 20th Ave SE STE 2B, Minot, ND",
       "description": "Live Music Thursday & Friday night! Thursday 8:30pm-12:30am & Friday 8pm – Midnight!",
       "url": "https://visitminot.org/event-calendar/prodigal-road-bootlegrz/2026-12-31/",
       "image": "https://visitminot.org/wp-content/uploads/2026/10/Prodigal-Road-768x432.jpg",
@@ -605,6 +605,26 @@
       "source_name": "Northern Sentry"
     },
     {
+      "id": "5b1016282511",
+      "title": "Caesar Day at The Spot",
+      "start": "2027-01-01T11:00:00-06:00",
+      "end": "2027-01-01T16:00:00-06:00",
+      "date": "2027-01-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "The Spot",
+      "address": "6 2nd Street NE, Minot, ND",
+      "description": "Caesar Day at The Spot January 1, 2027 | 11 AM – 4 PM Kick off the New Year at The Spot with a build-your-own Caesar bar! Customize your classic Caesar or switch things up by swapping vodka for gin, tequila or, if you’re feeling adventurous, mango habanero whiskey. Enjoy a complimentary light brunch featuring…",
+      "url": "https://visitminot.org/event-calendar/caesar-day-at-the-spot/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Caesar-day-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "d8cf0947a68f",
       "title": "House of Skatin’ Pop-Up Roller Rink",
       "start": "2027-01-01T16:00:00-06:00",
@@ -627,6 +647,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "110d5314386b",
+      "title": "Minot Minotauros vs. Bismarck Bobcats",
+      "start": "2027-01-01T19:30:00-06:00",
+      "end": "2027-01-01T22:00:00-06:00",
+      "date": "2027-01-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Maysa Arena",
+      "address": "2501 W Burdick Expy, Minot, ND",
+      "description": "🏒 Minot Minotauros vs. Bismarck Bobcats Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Bismarck Bobcats! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
+      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-bismarck-bobcats/2027-01-01/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
+      "cost": "$9 – $12",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "bb8b5383a36f",
       "title": "Prodigal Road @ Bootlegrz!",
       "start": "2027-01-01T20:00:00-06:00",
@@ -635,7 +676,7 @@
       "all_day": false,
       "scope": "off-base",
       "venue": "Bootlegrz Bar",
-      "address": "515 20th Ave SW STE 2B, Minot, ND",
+      "address": "515 20th Ave SE STE 2B, Minot, ND",
       "description": "Live Music Thursday & Friday night! Thursday 8:30pm-12:30am & Friday 8pm – Midnight!",
       "url": "https://visitminot.org/event-calendar/prodigal-road-bootlegrz/2027-01-01/",
       "image": "https://visitminot.org/wp-content/uploads/2026/10/Prodigal-Road-768x432.jpg",
@@ -742,7 +783,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-01-02/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -816,6 +857,27 @@
       "source_name": "Minot Rifle & Pistol Club"
     },
     {
+      "id": "79b910daa15b",
+      "title": "Last Day FREE BOWL",
+      "start": "2027-01-02T14:00:00-06:00",
+      "end": "2027-01-02T14:00:00-06:00",
+      "date": "2027-01-02",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Don’t miss your chance for FREE BOWLING at Rough Rider Lanes! Join us for the last day of free bowling on January 2, 2027, from 1400–2100 . Enjoy some time on the lanes, bring your friends and family, and take advantage of this great opportunity! 18+ After Hours: Keep the fun going from 2100–2400. FREE FOOD while…",
+      "url": "https://5thforcesupport.com/event/last-day-free-bowl/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/Bowl-Special-Jan-27-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "812f58aa6a61",
       "title": "Chicken Fried Steak Dinner at the Minot VFW",
       "start": "2027-01-02T17:30:00-06:00",
@@ -832,6 +894,27 @@
       "categories": [
         "Family & Kids",
         "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "315b0d457901",
+      "title": "Minot Minotauros vs. Bismarck Bobcats",
+      "start": "2027-01-02T19:30:00-06:00",
+      "end": "2027-01-02T22:00:00-06:00",
+      "date": "2027-01-02",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Maysa Arena",
+      "address": "2501 W Burdick Expy, Minot, ND",
+      "description": "🏒 Minot Minotauros vs. Bismarck Bobcats Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Bismarck Bobcats! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
+      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-bismarck-bobcats/2027-01-02/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
+      "cost": "$9 – $12",
+      "categories": [
+        "Family & Kids",
+        "Sports"
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
@@ -945,7 +1028,7 @@
       "source_name": "Northern Sentry"
     },
     {
-      "id": "b158a85ea5f1",
+      "id": "b47a5fe701d6",
       "title": "New Year’s Eve with The Donny Dahl Band",
       "start": "2027-01-03T21:30:00-06:00",
       "end": "2027-01-03T23:30:00-06:00",
@@ -955,7 +1038,7 @@
       "venue": "The Original Bar and Nightclub",
       "address": "720 N Broadway, Minot, ND",
       "description": "New Year’s Eve with The Donny Dahl Band Ring in 2027 with a weekend of live music at The Original Bar and Nightclub! Presented by Bitzergency, The Donny Dahl Band takes the stage on New Year’s Eve to send off 2026 with a night of music, dancing, and celebration. The party continues Friday and Saturday with two more…",
-      "url": "https://visitminot.org/event-calendar/new-years-eve-with-the-donny-dahl-band/2027-01-03/",
+      "url": "https://visitminot.org/event-calendar/new-years-eve-with-the-donny-dahl-band-2/",
       "image": "https://visitminot.org/wp-content/uploads/2026/12/Donny-Dahl-Band-768x432.jpg",
       "cost": "Cover Charge",
       "categories": [
@@ -1198,6 +1281,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "ef8d924785a1",
+      "title": "READ Dogs",
+      "start": "2027-01-05T16:00:00-06:00",
+      "end": "2027-01-05T17:00:00-06:00",
+      "date": "2027-01-05",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "R.E.A.D. – Reading Education Assistance Dogs Practice your reading skills with a furry friend at the Minot Public Library! The Reading Education Assistance Dogs (R.E.A.D.) program offers a welcoming, relaxed environment where readers of all ages can build confidence and improve their reading skills. Participants can…",
+      "url": "https://visitminot.org/event-calendar/read-dogs/2027-01-05/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/READ-Dogs-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "1269b4d59f6a",
       "title": "Teen Perler Bead Party",
       "start": "2027-01-05T16:00:00-06:00",
@@ -1218,6 +1321,26 @@
       ],
       "source_id": "minot-library",
       "source_name": "Minot Public Library"
+    },
+    {
+      "id": "023816eb2c12",
+      "title": "Winter Best-of-4 Challenge Tournament",
+      "start": "2027-01-05T16:00:00-06:00",
+      "end": "2027-01-30T23:30:00-06:00",
+      "date": "2027-01-05",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Bowling Center",
+      "address": "140 Peacekeeper Pl, Minot AFB, ND",
+      "description": "Ready to kick off the new year with some friendly competition? Join us at Rough Rider Lanes from 4-30 January 2027 for our Winter Best-of-4 Challenge Tournament! Here’s how it works: Bowl 4 qualifying games anytime during our published open-bowling hours throughout January. Your lowest score is thrown out , and your…",
+      "url": "https://5thforcesupport.com/event/winter-best-of-4-challenge/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/January-2027-Rough-Rider-Bowling-Center-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "bea11d1e232d",
@@ -1346,6 +1469,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "e34c747c9994",
+      "title": "Fitness Advisory Council",
+      "start": "2027-01-06T12:00:00-06:00",
+      "end": "2027-01-06T14:00:00-06:00",
+      "date": "2027-01-06",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "",
+      "address": "",
+      "description": "Join us for the Fitness Advisory Council on January 6 at 1200 at McAdoo Fitness Center, Court B! Stay informed and get involved as we discuss the latest fitness updates, upcoming events, sports news, and opportunities to enhance fitness programs and services. Your input and feedback are welcome! Location: McAdoo…",
+      "url": "https://5thforcesupport.com/event/fitness-advisory-council/",
+      "image": "https://5thforcesupport.com/wp-content/uploads/2026/12/09.30-Fitness-Advisory-Council-1-768x606.jpg",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "1986a3c2f0f3",
       "title": "Kids’ Open Gym – Gymagic",
       "start": "2027-01-06T12:00:00-06:00",
@@ -1365,6 +1508,47 @@
       ],
       "source_id": "northern-sentry",
       "source_name": "Northern Sentry"
+    },
+    {
+      "id": "337f5c12d459",
+      "title": "Sponsorship Training",
+      "start": "2027-01-06T13:00:00-06:00",
+      "end": "2027-01-06T14:00:00-06:00",
+      "date": "2027-01-06",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Military & Family Readiness Center",
+      "address": "291 Peacekeeper PL, Minot AFB, ND",
+      "description": "Learn all about the Sponsorship Program on 6 January 2027 from 1:00PM – 2:00PM. • How to complete the required training • What you can do to be a great sponsor • Resources available to you and your command • Opportunities to ask questions • And much more! Registration required prior to event. For details or to…",
+      "url": "https://5thforcesupport.com/event/sponsorship-training-3/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
+      "id": "326d48db8738",
+      "title": "Live with Katie: Eye of the Tiger Painting",
+      "start": "2027-01-06T18:00:00-06:00",
+      "end": "2027-01-06T19:30:00-06:00",
+      "date": "2027-01-06",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "Live with Katie: Eye of the Tiger Painting Create a vibrant work of art to display or gift! Join Katie at the Minot Public Library for a fun, hands-on painting program where teens will create a colorful painting of a tiger’s eye peeking through tropical leaves. Event Details: Date: Wednesday, January 6, 2027 Time…",
+      "url": "https://visitminot.org/event-calendar/live-with-katie-eye-of-the-tiger-painting/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Eye-of-the-Tiger-Painting-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Arts & Music"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "55b682567ec6",
@@ -1428,6 +1612,27 @@
       ],
       "source_id": "mrpc",
       "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "89b374978806",
+      "title": "Mixtape Bingo at Ebeneezer’s",
+      "start": "2027-01-06T19:00:00-06:00",
+      "end": "2027-01-06T22:00:00-06:00",
+      "date": "2027-01-06",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Mixtape Bingo at Ebeneezer’s Every 2nd and 4th Wednesday of the Month | 7 PM | Ebeneezer’s 🎶 Forget the numbers — we’re playing bingo with music! Join Shannon Kupser at Ebeneezer’s for a night of great music, friendly competition and plenty of fun. Listen to the songs, find them on your bingo card and mark them off…",
+      "url": "https://visitminot.org/event-calendar/mixtape-bingo-at-ebeneezers/2027-01-06/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Music-Bingo-Wednesdays-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "a047e6ff8968",
@@ -1768,7 +1973,7 @@
       "source_name": "Minot Park District"
     },
     {
-      "id": "8aaeaaee6385",
+      "id": "f955aa5164d0",
       "title": "Prairie Havoc Shakespeare Presents: Twelfth Night",
       "start": "2027-01-08T19:30:00-06:00",
       "end": "2027-01-08T21:30:00-06:00",
@@ -1778,7 +1983,7 @@
       "venue": "Minot State University",
       "address": "500 University Ave W, Minot",
       "description": "Join us for the first-ever Prairie Havoc Shakespeare production and experience a Shakespeare comedy as you’ve never seen it before! Our company of players is excited to bring you “Twelfth Night” in the Recital/Lecture Hall on the first floor of Hartnett Hall on the campus of Minot State University. Admission: Name…",
-      "url": "https://visitminot.org/event-calendar/prairie-havoc-shakespeare-presents-twelfth-night/2027-01-08/",
+      "url": "https://visitminot.org/event-calendar/prairie-havoc-shakespeare-presents-twelfth-night-2/",
       "image": "https://visitminot.org/wp-content/uploads/2026/12/Twelfth-Night-768x432.jpg",
       "cost": "free will",
       "categories": [
@@ -1967,7 +2172,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-01-09/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -2028,7 +2233,7 @@
       "scope": "off-base",
       "venue": "Minot Municipal Auditorium",
       "address": "420 3rd Ave SW, Minot, ND",
-      "description": "THE NEXT CHAPTER OF DBL IS HERE! With the conclusion of the inaugural Prairie Bowl, it’s time to announce our next BIG ev ent… THE 2027 DBL SHOWCASE EVENT! Saturday, January 9th, 2027 Minot Municipal Auditorium | Minot, ND We’re bringing the excitement to Minot as we prepare for the Dakota Basketball League’s…",
+      "description": "THE NEXT CHAPTER OF DBL IS HERE! With the conclusion of the inaugural Prairie Bowl, it’s time to announce our next BIG event… THE 2027 DBL SHOWCASE EVENT! Saturday, January 9th, 2027 Minot Municipal Auditorium | Minot, ND We’re bringing the excitement to Minot as we prepare for the Dakota Basketball League’s…",
       "url": "https://visitminot.org/event-calendar/dakota-basketball-league-showcase-event/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/2027-DBL-Showcase-768x432.jpg",
       "cost": "$5 – $10",
@@ -2119,6 +2324,26 @@
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "63beea6d4702",
+      "title": "Living Art Exhibition",
+      "start": "2027-01-09T18:30:00-06:00",
+      "end": "2027-01-09T21:30:00-06:00",
+      "date": "2027-01-09",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Taube Museum of Art",
+      "address": "2 Main Street N, Minot, ND",
+      "description": "Living Art Exhibition January 9, 2027 | 6:30 PM | Taube Museum of Art Experience art beyond the gallery walls at the Taube Museum of Art’s Living Art Exhibition! Inspired by pieces from the museum’s permanent collection, local artists transform traditional artwork into wearable works of art for this unique…",
+      "url": "https://visitminot.org/event-calendar/living-art-exhibition/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Living-Art-Exhibition-768x432.jpg",
+      "cost": "$20 – $25",
+      "categories": [
+        "Arts & Music"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "1ad29bb98ac5",
@@ -2254,7 +2479,7 @@
       "date": "2027-01-10",
       "all_day": false,
       "scope": "off-base",
-      "venue": "NDSU North Central Research Extenion Center",
+      "venue": "NDSU North Central Research Extension Center",
       "address": "5400 Highway 83 S, Minot, ND",
       "description": "We are excited to share an upcoming youth opportunity for hands-on learning! 4-H Calving School , presented by Dr. Kelly Schaefer, Lacey Quail, Paige Brummund, Emily Burkett, and Kathryn Slavick. Registration is required. A minimum of 20 4-H members (4-H ages 12–18) are needed, and participation is limited to a…",
       "url": "https://visitminot.org/event-calendar/4-h-calving-school/2027-01-10/",
@@ -2418,7 +2643,7 @@
       "date": "2027-01-12",
       "all_day": false,
       "scope": "off-base",
-      "venue": "NDSU North Central Research Extenion Center",
+      "venue": "NDSU North Central Research Extension Center",
       "address": "5400 Highway 83 S, Minot, ND",
       "description": "We are excited to share an upcoming youth opportunity for hands-on learning! 4-H Calving School , presented by Dr. Kelly Schaefer, Lacey Quail, Paige Brummund, Emily Burkett, and Kathryn Slavick. Registration is required. A minimum of 20 4-H members (4-H ages 12–18) are needed, and participation is limited to a…",
       "url": "https://visitminot.org/event-calendar/4-h-calving-school/2027-01-12/",
@@ -2596,6 +2821,27 @@
       ],
       "source_id": "5fss",
       "source_name": "5th FSS (Minot AFB)"
+    },
+    {
+      "id": "12b8fc0cadd4",
+      "title": "Mixtape Bingo at Ebeneezer’s",
+      "start": "2027-01-13T19:00:00-06:00",
+      "end": "2027-01-13T22:00:00-06:00",
+      "date": "2027-01-13",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Mixtape Bingo at Ebeneezer’s Every 2nd and 4th Wednesday of the Month | 7 PM | Ebeneezer’s 🎶 Forget the numbers — we’re playing bingo with music! Join Shannon Kupser at Ebeneezer’s for a night of great music, friendly competition and plenty of fun. Listen to the songs, find them on your bingo card and mark them off…",
+      "url": "https://visitminot.org/event-calendar/mixtape-bingo-at-ebeneezers/2027-01-13/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Music-Bingo-Wednesdays-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "d76215a4b63b",
@@ -3092,7 +3338,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-01-16/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -3274,6 +3520,27 @@
       "source_name": "5th FSS Facilities (Live)"
     },
     {
+      "id": "e743a26d7d5f",
+      "title": "Señor Taco Latino Night at The Spot",
+      "start": "2027-01-16T21:00:00-06:00",
+      "end": "2027-01-16T23:59:00-06:00",
+      "date": "2027-01-16",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "The Spot",
+      "address": "6 2nd Street NE, Minot, ND",
+      "description": "Señor Taco Latino Night at The Spot January 16, 2027 | 9 PM – 2 AM Get ready for a night of Latin music and dancing at The Spot! Join Señor Taco and DJ KingMex for an energetic evening on the dance floor. Cover Charge: $10 Ages: 18+ Location: Upstairs at The Spot Entrance: East side of the building Grab your friends…",
+      "url": "https://visitminot.org/event-calendar/senor-taco-latino-night-at-the-spot/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Senor-Taco-Night-768x432.jpg",
+      "cost": "$10.00",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "9d43c0a402a9",
       "title": "Outdoor Ice Skating – Citizens Alley",
       "start": "2027-01-17T08:00:00-06:00",
@@ -3291,6 +3558,26 @@
         "Family & Kids",
         "Outdoors & Rec",
         "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "1a878143968e",
+      "title": "Bootlegrz Bar Deep Stack Poker Tournament",
+      "start": "2027-01-17T10:30:00-06:00",
+      "end": "2027-01-17T17:00:00-06:00",
+      "date": "2027-01-17",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Bootlegrz Bar",
+      "address": "515 20th Ave SE STE 2B, Minot, ND",
+      "description": "Bootlegrz Bar Deep Stack Poker Tournament January 17, 2027 | 11 AM | Bootlegrz Lounge & Casino The Roughrider Poker Tour presents Event 4: Bootlegrz Bar Deep Stack, featuring a $20,000 estimated prize pool . The tournament is conducted by and for the Minot Junior Golf Association Inc. (G-0275). Tournament Details…",
+      "url": "https://visitminot.org/event-calendar/bootlegrz-bar-deep-stack-poker-tournament/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Bootlegrz-Deep-Stack-768x432.jpg",
+      "cost": "$300.00",
+      "categories": [
+        "Food & Social"
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
@@ -3315,6 +3602,27 @@
       ],
       "source_id": "mouse-river-players",
       "source_name": "Mouse River Players"
+    },
+    {
+      "id": "8beb249d6dc7",
+      "title": "Social on Ice",
+      "start": "2027-01-17T18:30:00-06:00",
+      "end": "2027-01-17T20:30:00-06:00",
+      "date": "2027-01-17",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Maysa Arena",
+      "address": "2501 W Burdick Expy, Minot, ND",
+      "description": "Social on Ice January 17, 2027 | 6:30 PM | Maysa Arena ⛸️ Glide into the New Year & Keep Shining! The Minot Spouses Club invites spouses to trade their everyday shoes for skates and sparkle! Enjoy an evening of ice skating, laughter, delicious snacks and friendly competition as you kick off the new year together…",
+      "url": "https://visitminot.org/event-calendar/110178/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Social-on-Ice-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Outdoors & Rec",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "111bcacda59c",
@@ -3465,6 +3773,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "98554f5366ab",
+      "title": "Thrift Savings Plan for Military",
+      "start": "2027-01-19T10:00:00-06:00",
+      "end": "2027-01-19T11:30:00-06:00",
+      "date": "2027-01-19",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Military & Family Readiness Center",
+      "address": "291 Peacekeeper PL, Minot AFB, ND",
+      "description": "Learn all about TSP at our Military & Family Readiness Center on 19 January 2027 from 1000 – 1130! • How to participate • Tax advantages • Agency matching & vesting • TSP fund choices • Minimizing risk • Maximizing returns • How your money grows • Withdrawal options • AND A LOT MORE!!! For more information or to…",
+      "url": "https://5thforcesupport.com/event/thrift-savings-plan-for-military/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "57cfca7c24ef",
       "title": "Teen Book Bedazzling",
       "start": "2027-01-19T16:00:00-06:00",
@@ -3550,6 +3878,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "d67360e9ba0d",
+      "title": "Bundles for Babies",
+      "start": "2027-01-20T09:00:00-06:00",
+      "end": "2027-01-20T10:30:00-06:00",
+      "date": "2027-01-20",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Military & Family Readiness Center",
+      "address": "291 Peacekeeper PL, Minot AFB, ND",
+      "description": "Expecting a new addition to your family? You won’t want to miss this FREE class on 20 January 2027 from 0900-1030 at the Military & Family Readiness Center! Here’s what you can expect from attending the class: • Learn new parenting skills • Learn about support programs • Budget for your growing family • Network with…",
+      "url": "https://5thforcesupport.com/event/bundles-for-babies-3/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Community & Fair"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
+    },
+    {
       "id": "1c1949b7575b",
       "title": "Minot Parks Fun Zone",
       "start": "2027-01-20T09:00:00-06:00",
@@ -3568,6 +3917,26 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "2063cc3e07b9",
+      "title": "First Duty Station Officer Financial Course",
+      "start": "2027-01-20T13:00:00-06:00",
+      "end": "2027-01-20T15:00:00-06:00",
+      "date": "2027-01-20",
+      "all_day": false,
+      "scope": "on-base",
+      "venue": "Military & Family Readiness Center",
+      "address": "291 Peacekeeper PL, Minot AFB, ND",
+      "description": "Sign up today for the First Duty Station Officer Financial Course on 20 January 2027 from 1300-1500 at the Military & Family Readiness Center! In accordance with AFI 36-3009 First Term/First Duty Station Officers must complete this financial course upon arrival to Minot AFB. The following will be taught in this…",
+      "url": "https://5thforcesupport.com/event/first-duty-station-officer-financial-course/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "5fss",
+      "source_name": "5th FSS (Minot AFB)"
     },
     {
       "id": "884cfb9e19fd",
@@ -3652,6 +4021,27 @@
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "b75f61e46db7",
+      "title": "Mixtape Bingo at Ebeneezer’s",
+      "start": "2027-01-20T19:00:00-06:00",
+      "end": "2027-01-20T22:00:00-06:00",
+      "date": "2027-01-20",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Mixtape Bingo at Ebeneezer’s Every 2nd and 4th Wednesday of the Month | 7 PM | Ebeneezer’s 🎶 Forget the numbers — we’re playing bingo with music! Join Shannon Kupser at Ebeneezer’s for a night of great music, friendly competition and plenty of fun. Listen to the songs, find them on your bingo card and mark them off…",
+      "url": "https://visitminot.org/event-calendar/mixtape-bingo-at-ebeneezers/2027-01-20/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Music-Bingo-Wednesdays-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "bb1742067ade",
@@ -3795,6 +4185,27 @@
       "url": "https://visitminot.org/event-calendar/sensory-friendly-night-3/2027-01-21/",
       "image": "https://visitminot.org/wp-content/uploads/2026/12/Events-Calendar-Graphics-2026-12-09T105319.835-768x432.jpg",
       "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Arts & Music"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "7f8c47f77c1e",
+      "title": "Pause. Paint. with Prairie Grit.",
+      "start": "2027-01-21T17:30:00-06:00",
+      "end": "2027-01-21T19:00:00-06:00",
+      "date": "2027-01-21",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot YMCA",
+      "address": "3515 16th Street SW, Minot, ND",
+      "description": "Pause. Paint. with Prairie Grit. Take a night off and paint with Prairie Grit at the Minot Family YMCA! Enjoy a relaxing evening of creativity with step-by-step painting instruction. No experience is needed, and you’ll get to take your finished painting home. Your $25 registration includes pizza, all painting…",
+      "url": "https://visitminot.org/event-calendar/pause-paint-with-prairie-grit/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Pause-Paint-with-Prairie-Grit-768x432.jpg",
+      "cost": "$28.52",
       "categories": [
         "Family & Kids",
         "Arts & Music"
@@ -4169,7 +4580,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-01-23/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -4505,7 +4916,7 @@
       "scope": "off-base",
       "venue": "The Grand Oasis Hotel",
       "address": "1505 N Broadway, Minot, ND",
-      "description": "Start 2027 with purpose, possibility, and powerful connections! The Minot Area Chamber EDC Women Connect Committee invites you to the second annual Intentional Collisions, a unique networking experience designed encourage meaningful mentorship on January 26 from 3:00 p.m. to 5:30 p.m. at the Grand Oasis Hotel in…",
+      "description": "Start 2027 with purpose, possibility, and powerful connections! The Minot Area Chamber EDC Women Connect Committee invites you to the second annual Intentional Collisions, a unique networking experience designed to encourage meaningful mentorship on January 26 from 3:00 p.m. to 5:30 p.m. at the Grand Oasis Hotel in…",
       "url": "https://visitminot.org/event-calendar/intentional-collisions-a-women-connect-networking-event/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/Chamber-Events-768x432.jpg",
       "cost": "$30",
@@ -4715,6 +5126,27 @@
       "url": "https://visitminot.org/event-calendar/night-sky-paint-night-at-atypical/",
       "image": "https://visitminot.org/wp-content/uploads/2026/12/A-Night-Sky-Paint-Night-768x432.jpg",
       "cost": "$40",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "fc2c081c8022",
+      "title": "Mixtape Bingo at Ebeneezer’s",
+      "start": "2027-01-27T19:00:00-06:00",
+      "end": "2027-01-27T22:00:00-06:00",
+      "date": "2027-01-27",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Mixtape Bingo at Ebeneezer’s Every 2nd and 4th Wednesday of the Month | 7 PM | Ebeneezer’s 🎶 Forget the numbers — we’re playing bingo with music! Join Shannon Kupser at Ebeneezer’s for a night of great music, friendly competition and plenty of fun. Listen to the songs, find them on your bingo card and mark them off…",
+      "url": "https://visitminot.org/event-calendar/mixtape-bingo-at-ebeneezers/2027-01-27/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Music-Bingo-Wednesdays-768x432.jpg",
+      "cost": "",
       "categories": [
         "Arts & Music",
         "Food & Social"
@@ -5175,7 +5607,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-01-30/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -5414,6 +5846,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "cbf93cbd36df",
+      "title": "READ Dogs",
+      "start": "2027-02-02T16:00:00-06:00",
+      "end": "2027-02-02T17:00:00-06:00",
+      "date": "2027-02-02",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "R.E.A.D. – Reading Education Assistance Dogs Practice your reading skills with a furry friend at the Minot Public Library! The Reading Education Assistance Dogs (R.E.A.D.) program offers a welcoming, relaxed environment where readers of all ages can build confidence and improve their reading skills. Participants can…",
+      "url": "https://visitminot.org/event-calendar/read-dogs/2027-02-02/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/READ-Dogs-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "f2ddc96f4b5a",
       "title": "Teen Watercolor Planets",
       "start": "2027-02-02T16:00:00-06:00",
@@ -5517,6 +5969,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "369234804298",
+      "title": "Movie Matinee & Craft: Forgotten Island",
+      "start": "2027-02-03T14:00:00-06:00",
+      "end": "2027-02-03T15:30:00-06:00",
+      "date": "2027-02-03",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "Movie Matinee & Craft: Forgotten Island (PG) Grab your pillows, blankets, drinks with lids, and favorite snacks, and get cozy at the Minot Public Library! Enjoy a showing of Forgotten Island (PG) on the big screen, then stick around for a fun, movie-themed craft. Event Details: Date: Wednesday, February 3, 2027 Time…",
+      "url": "https://visitminot.org/event-calendar/movie-matinee-craft-forgotten-island/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Movie-Matinee-Craft-Forgotten-Island-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids",
+        "Arts & Music"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "726e41ad5119",
       "title": "Date Night, Paired Canvases Paint Night",
       "start": "2027-02-03T18:30:00-06:00",
@@ -5556,6 +6029,27 @@
       ],
       "source_id": "mrpc",
       "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "510bca08e9c0",
+      "title": "Mixtape Bingo at Ebeneezer’s",
+      "start": "2027-02-03T19:00:00-06:00",
+      "end": "2027-02-03T22:00:00-06:00",
+      "date": "2027-02-03",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Mixtape Bingo at Ebeneezer’s Every 2nd and 4th Wednesday of the Month | 7 PM | Ebeneezer’s 🎶 Forget the numbers — we’re playing bingo with music! Join Shannon Kupser at Ebeneezer’s for a night of great music, friendly competition and plenty of fun. Listen to the songs, find them on your bingo card and mark them off…",
+      "url": "https://visitminot.org/event-calendar/mixtape-bingo-at-ebeneezers/2027-02-03/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Music-Bingo-Wednesdays-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Food & Social"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "87889a58a67e",
@@ -5711,7 +6205,7 @@
       "scope": "off-base",
       "venue": "Magic City Discovery Center",
       "address": "1545 1st Street NW, Minot, ND",
-      "description": "Hands-on creative workshops where kids, families, and adults can explore, create, and make something over their own! Parent or guardian must stay with children, this is not a drop off program. One project per paid slot. Adults may purchase a spot to make their own project too! Start Time: 6:00 PM End Time: 8:00 PM",
+      "description": "Hands-on creative workshops where kids, families, and adults can explore, create, and make something of their own! Parent or guardian must stay with children, this is not a drop off program. One project per paid slot. Adults may purchase a spot to make their own project too! Start Time: 6:00 PM End Time: 8:00 PM",
       "url": "https://visitminot.org/event-calendar/made-with-discovery-mixed-media-valentine-collages/",
       "image": "https://visitminot.org/wp-content/uploads/2026/09/Discovery-Workshop-768x432.png",
       "cost": "$25",
@@ -5858,7 +6352,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-02-06/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -6493,6 +6987,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "9bba0d66185d",
+      "title": "Minot Minotauros vs. Bismarck Bobcats",
+      "start": "2027-02-12T19:30:00-06:00",
+      "end": "2027-02-12T22:00:00-06:00",
+      "date": "2027-02-12",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Maysa Arena",
+      "address": "2501 W Burdick Expy, Minot, ND",
+      "description": "🏒 Minot Minotauros vs. Bismarck Bobcats Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Bismarck Bobcats! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
+      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-bismarck-bobcats/2027-02-12/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
+      "cost": "$9 – $12",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "8ebd1fa24a55",
       "title": "Minot State Men's Hockey vs University of Jamestown",
       "start": "2027-02-12T19:30:00-06:00",
@@ -6607,7 +7122,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-02-13/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -6764,6 +7279,47 @@
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "c5c6b7a49874",
+      "title": "Love Stinks: Singles Saturday",
+      "start": "2027-02-13T18:00:00-06:00",
+      "end": "2027-02-13T22:00:00-06:00",
+      "date": "2027-02-13",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Ebeneezer’s",
+      "address": "300 Central Ave E, Minot, ND",
+      "description": "Love Stinks: Singles Saturday February 13, 2027 | 6 PM | Ebeneezer’s 💔 Cupid missed? Dating apps got you exhausted? Rather have a pint than another awkward first date? Ditch the cheesy romance and join Ebeneezer’s for an Anti-Valentine’s celebration dedicated to being single, having fun and celebrating your…",
+      "url": "https://visitminot.org/event-calendar/love-stinks-singles-saturday/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Anti-Valentine-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "e8d6e63681f8",
+      "title": "Minot Minotauros vs. Bismarck Bobcats",
+      "start": "2027-02-13T19:30:00-06:00",
+      "end": "2027-02-13T22:00:00-06:00",
+      "date": "2027-02-13",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Maysa Arena",
+      "address": "2501 W Burdick Expy, Minot, ND",
+      "description": "🏒 Minot Minotauros vs. Bismarck Bobcats Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Bismarck Bobcats! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
+      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-bismarck-bobcats/2027-02-13/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
+      "cost": "$9 – $12",
+      "categories": [
+        "Family & Kids",
+        "Sports"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "499bb3e7929d",
@@ -7186,7 +7742,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-02-20/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -7380,6 +7936,26 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "f3a809b60bce",
+      "title": "2027 NDFA State Fire School Vendor Show",
+      "start": "2027-02-26T07:00:00-06:00",
+      "end": "2027-02-27T14:00:00-06:00",
+      "date": "2027-02-26",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "North Dakota State Fair Center",
+      "address": "2005 Burdick Expressway East, Minot, ND",
+      "description": "2027 NDFA State Fire School Vendor Show The 2027 NDFA State Fire School Vendor Show brings together firefighters, fire chiefs, officers, training officers, and fire service professionals from across North Dakota. Explore the latest firefighting equipment, apparatus, technology, training resources, and services while…",
+      "url": "https://visitminot.org/event-calendar/2027-ndfa-state-fire-school-vendor-show/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/2027-Fire-School-Vendor-Show-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
       "id": "54730cf857ca",
       "title": "Membership Day",
       "start": "2027-02-26T16:00:00-06:00",
@@ -7532,7 +8108,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-02-27/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -7582,6 +8158,26 @@
       ],
       "source_id": "5fss",
       "source_name": "5th FSS (Minot AFB)"
+    },
+    {
+      "id": "bf3789722c4a",
+      "title": "Regency Murder Mystery Masquerade",
+      "start": "2027-02-27T17:00:00-06:00",
+      "end": "2027-02-27T22:30:00-06:00",
+      "date": "2027-02-27",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Carnegie Center Of Minot",
+      "address": "105 2nd Ave SE, Minot, ND",
+      "description": "Regency Murder Mystery Masquerade February 27, 2027 | 5 PM – 10:30 PM | Carnegie Center The Murder Mystery Masquerade returns for its third event! This time, be transported into the Regency era, where four royal houses converge for one fateful evening of murder, mystery and hidden identities. Do you have what it…",
+      "url": "https://visitminot.org/event-calendar/regency-murder-mystery-masquerade/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/Murder-Mystery-Masquerade-768x432.jpg",
+      "cost": "$40",
+      "categories": [
+        "Arts & Music"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "42737a59e38a",
@@ -7678,6 +8274,26 @@
       "description": "Looking for a fun way to keep the kids active this winter? Join us at Minot Parks Fun Zone for FREE indoor play for children ages 10 & under! Tuesdays, Wednesdays & Thursdays 9:00am–Noon Minot Municipal Auditorium – Armory (East Side) Enjoy bounce castles and plenty of room to play in a warm environment all winter…",
       "url": "https://visitminot.org/event-calendar/minot-parks-fun-zone/2027-03-02/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/Fun-Zone-Minot-Parks-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
+    },
+    {
+      "id": "c2029e45d674",
+      "title": "READ Dogs",
+      "start": "2027-03-02T16:00:00-06:00",
+      "end": "2027-03-02T17:00:00-06:00",
+      "date": "2027-03-02",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "R.E.A.D. – Reading Education Assistance Dogs Practice your reading skills with a furry friend at the Minot Public Library! The Reading Education Assistance Dogs (R.E.A.D.) program offers a welcoming, relaxed environment where readers of all ages can build confidence and improve their reading skills. Participants can…",
+      "url": "https://visitminot.org/event-calendar/read-dogs/2027-03-02/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/READ-Dogs-768x432.jpg",
       "cost": "",
       "categories": [
         "Family & Kids"
@@ -7960,7 +8576,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-03-06/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -8215,26 +8831,6 @@
       "source_name": "Visit Minot"
     },
     {
-      "id": "92cb06108cce",
-      "title": "Impendence, Inc.: Chili Bowl XI",
-      "start": "2027-03-11T17:00:00-06:00",
-      "end": "2027-03-11T20:00:00-06:00",
-      "date": "2027-03-11",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "The Grand Oasis Hotel",
-      "address": "1505 N Broadway, Minot, ND",
-      "description": "🌶️ Chili Bowl XI: We’re Turning It Up to 11! 🔥 Save the date for the return of Minot’s favorite chili showdown! Independence, Inc. is bringing the heat for our 11th annual Chili Bowl. 📅 Thursday, March 11, 2027 ⏰ 5:00–8:00 PM 📍 Grand Oasis Hotel | Minot, ND Get ready for another exciting evening of delicious chili…",
-      "url": "https://visitminot.org/event-calendar/108436/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/Independence-Inc.-Chili-Bowl-XI-768x432.jpg",
-      "cost": "entry fee",
-      "categories": [
-        "Food & Social"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
       "id": "e769fd2c4631",
       "title": "Sensory Friendly Night",
       "start": "2027-03-11T17:00:00-06:00",
@@ -8368,7 +8964,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-03-13/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -8819,7 +9415,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-03-20/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -9306,7 +9902,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-03-27/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -9674,7 +10270,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-04-03/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -9767,7 +10363,7 @@
     },
     {
       "id": "8d8d9b1bfc53",
-      "title": "The 2027 MOT Gala formally the Martini Masquerade",
+      "title": "The 2027 MOT Gala formerly the Martini Masquerade",
       "start": "2027-04-03T17:15:00-05:00",
       "end": "2027-04-03T23:30:00-05:00",
       "date": "2027-04-03",
@@ -9827,6 +10423,26 @@
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "5ad04d135d12",
+      "title": "READ Dogs",
+      "start": "2027-04-06T16:00:00-05:00",
+      "end": "2027-04-06T17:00:00-05:00",
+      "date": "2027-04-06",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot Public Library",
+      "address": "516 2nd Ave SW, Minot, ND",
+      "description": "R.E.A.D. – Reading Education Assistance Dogs Practice your reading skills with a furry friend at the Minot Public Library! The Reading Education Assistance Dogs (R.E.A.D.) program offers a welcoming, relaxed environment where readers of all ages can build confidence and improve their reading skills. Participants can…",
+      "url": "https://visitminot.org/event-calendar/read-dogs/2027-04-06/",
+      "image": "https://visitminot.org/wp-content/uploads/2026/12/READ-Dogs-768x432.jpg",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "visit-minot",
+      "source_name": "Visit Minot"
     },
     {
       "id": "911543d2b4a7",
@@ -10022,7 +10638,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-04-10/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -10368,7 +10984,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-04-17/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -10470,7 +11086,7 @@
       "scope": "off-base",
       "venue": "Minot Lodge Senior Living",
       "address": "601 24th Ave SW, Minot, ND",
-      "description": "Join us on Earth Day as Minot Lodge Senior Living hosts Business AFter Hours. Enjoy great food, prizes and networking. $5 per person at the door. No refunds. If you purchased a single event ticket and are unable to attend, a representative may attend in your abscence.",
+      "description": "Join us on Earth Day as Minot Lodge Senior Living hosts Business After Hours. Enjoy great food, prizes and networking. $5 per person at the door. No refunds. If you purchased a single event ticket and are unable to attend, a representative may attend in your absence.",
       "url": "https://visitminot.org/event-calendar/business-after-hours-3/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/Chamber-Events-768x432.jpg",
       "cost": "$5.00",
@@ -10614,7 +11230,7 @@
       "scope": "off-base",
       "venue": "Dakota Square Mall",
       "address": "2400 10th street SW, Minot, ND",
-      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, jewelry, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait…",
+      "description": "Your favorites from local summer markets are joining together to continue the fun – indoors! Expect choices of sweets, treats, honey, crafted items, jewelry, 3-D printed creations, unique gifts, proteins, household items, breads, and even goodies for your 4-legged friends! These small businesses can’t wait to meet…",
       "url": "https://visitminot.org/event-calendar/minot-tastes-creations-market/2027-04-24/",
       "image": "https://visitminot.org/wp-content/uploads/2026/11/889331230_122201931284603508_9003935472278753999_n-768x432.jpg",
       "cost": "",
@@ -10728,7 +11344,7 @@
     },
     {
       "id": "7fcfecd0faa7",
-      "title": "“Pink’s Bar & Grill” – $5,000est. 1st Place Prize! $300 Buy-In",
+      "title": "“Pink’s Bar & Grill” – $5,000 est. 1st Place Prize! $300 Buy-In",
       "start": "2027-04-25T10:30:00-05:00",
       "end": "2027-04-25T17:00:00-05:00",
       "date": "2027-04-25",
