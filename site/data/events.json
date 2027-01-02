@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:56:20.183102-06:00",
+  "generated_at": "2027-01-01T19:07:24.851777-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,9 +14,9 @@
     "Free"
   ],
   "counts": {
-    "total": 531,
+    "total": 538,
     "on_base": 90,
-    "off_base": 441,
+    "off_base": 448,
     "shooting_sports": 80
   },
   "facilities": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2027-01-01T12:56:23.658156-06:00"
+      "checked_at": "2027-01-01T19:07:27.233655-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2027-01-01T12:56:23.658156-06:00"
+      "checked_at": "2027-01-01T19:07:27.233655-06:00"
     },
     "holiday_hours": {
       "title": "Click Here for FSS Facility Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-New-Year.pdf",
       "is_image": false,
-      "checked_at": "2027-01-01T12:56:23.658156-06:00"
+      "checked_at": "2027-01-01T19:07:27.233655-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 76,
-      "duration_sec": 3.47,
+      "duration_sec": 2.38,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 76
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 19,
-      "duration_sec": 3.08,
+      "duration_sec": 2.38,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 13
     },
     {
@@ -77,9 +77,9 @@
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
       "raw_count": 82,
-      "duration_sec": 0.8,
+      "duration_sec": 0.93,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 79
     },
     {
@@ -89,9 +89,9 @@
       "url": "https://visitminot.org/",
       "status": "ok",
       "raw_count": 277,
-      "duration_sec": 8.24,
+      "duration_sec": 7.09,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 247
     },
     {
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.58,
+      "duration_sec": 0.4,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 3
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 26,
-      "duration_sec": 0.84,
+      "duration_sec": 0.91,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 25
     },
     {
@@ -125,9 +125,9 @@
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
       "raw_count": 59,
-      "duration_sec": 0.46,
+      "duration_sec": 0.63,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 59
     },
     {
@@ -136,11 +136,11 @@
       "scope": "off-base",
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
-      "raw_count": 3,
-      "duration_sec": 0.35,
+      "raw_count": 10,
+      "duration_sec": 0.45,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
-      "active_count": 3
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "active_count": 10
     },
     {
       "id": "mouse-river-players",
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 13,
-      "duration_sec": 0.23,
+      "duration_sec": 0.26,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 13
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.14,
+      "duration_sec": 0.42,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 1
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 2.3,
+      "duration_sec": 3.0,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.87,
+      "duration_sec": 0.73,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 0
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.12,
+      "duration_sec": 0.2,
       "error": null,
-      "last_synced": "2027-01-01T12:56:20.183102-06:00",
+      "last_synced": "2027-01-01T19:07:24.851777-06:00",
       "active_count": 0
     }
   ],
@@ -2381,6 +2381,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "bbb48ac138f3",
+      "title": "MSU Life Event: Free Lunch",
+      "start": "2027-01-12T11:00:00-06:00",
+      "end": "2027-01-12T13:00:00-06:00",
+      "date": "2027-01-12",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Food & Social",
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
+    },
+    {
       "id": "719b06d28321",
       "title": "Teen After School Gaming",
       "start": "2027-01-12T15:30:00-06:00",
@@ -2420,6 +2441,26 @@
       ],
       "source_id": "mrpc",
       "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "b91278cec2ab",
+      "title": "MSU Life Event",
+      "start": "2027-01-12T19:00:00-06:00",
+      "end": "2027-01-12T21:00:00-06:00",
+      "date": "2027-01-12",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
     },
     {
       "id": "ed2a32d453ad",
@@ -2505,6 +2546,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "869bf91809c1",
+      "title": "MSU Life Event: Free Lunch",
+      "start": "2027-01-13T11:00:00-06:00",
+      "end": "2027-01-13T13:00:00-06:00",
+      "date": "2027-01-13",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Food & Social",
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
+    },
+    {
       "id": "4feb6f21ec68",
       "title": "That's Craftastic!",
       "start": "2027-01-13T17:00:00-06:00",
@@ -2569,6 +2631,27 @@
       "source_name": "Visit Minot"
     },
     {
+      "id": "0934bf84923a",
+      "title": "MSU Life Event: AMC Movie Night",
+      "start": "2027-01-13T19:00:00-06:00",
+      "end": "2027-01-13T21:00:00-06:00",
+      "date": "2027-01-13",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "AMC Movie Theater, Dakota Square Mall",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Arts & Music",
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
+    },
+    {
       "id": "d76215a4b63b",
       "title": "New Provider Orientation",
       "start": "2027-01-14T08:00:00-06:00",
@@ -2629,6 +2712,27 @@
       ],
       "source_id": "visit-minot",
       "source_name": "Visit Minot"
+    },
+    {
+      "id": "20b0b9c5a8db",
+      "title": "MSU Life Event: Free Lunch",
+      "start": "2027-01-14T11:00:00-06:00",
+      "end": "2027-01-14T13:00:00-06:00",
+      "date": "2027-01-14",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Food & Social",
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
     },
     {
       "id": "0244c77064b5",
@@ -2713,6 +2817,26 @@
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "71383d66fe76",
+      "title": "MSU Life Informational Meeting",
+      "start": "2027-01-14T19:00:00-06:00",
+      "end": "2027-01-14T20:00:00-06:00",
+      "date": "2027-01-14",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Interested in joining MSU Life to help plan, coordinate and host 100+ can't-miss student events for Minot State University students throughout the academic year? Join us for an informational meeting Thursday, January 14th at 7 p.m. in the Beaver Dam. Contact the Student Activities Office with questions or to request…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Community & Fair"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
     },
     {
       "id": "32c39a055a6c",
@@ -3579,6 +3703,26 @@
       ],
       "source_id": "mrpc",
       "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "38d93480506f",
+      "title": "MSU Life Event: Casino Night",
+      "start": "2027-01-19T19:00:00-06:00",
+      "end": "2027-01-19T21:00:00-06:00",
+      "date": "2027-01-19",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Beaver Dam",
+      "address": "500 University Ave W, Minot, ND",
+      "description": "Join MSU Life for a free event, open to all current MSU students with a valid student ID. Follow @msu_life on Instagram for event updates. Contact the Student Activities Office with questions or to request participation accommodations. Event details are subject to change. Contact: Aaron Hughes Email…",
+      "url": "https://www.minotstateu.edu/calendar/",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Free"
+      ],
+      "source_id": "msu-campus",
+      "source_name": "Minot State Arts & Campus"
     },
     {
       "id": "53d61684746f",
@@ -7762,15 +7906,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "e5345f3428f2",
+      "id": "d23847af5ef3",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-02-27T08:00:00-06:00",
       "end": "2027-02-27T16:00:00-06:00",
       "date": "2027-02-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -9577,15 +9721,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "cffa4b569eb2",
+      "id": "55c0fa00d40a",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-03-27T08:00:00-05:00",
       "end": "2027-03-27T16:00:00-05:00",
       "date": "2027-03-27",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
@@ -10905,15 +11049,15 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
-      "id": "620a5f76e9a0",
+      "id": "b3f0e9930c3d",
       "title": "Buffalo Shoot (Long-Range Rifle Match)",
       "start": "2027-04-24T08:00:00-05:00",
       "end": "2027-04-24T16:00:00-05:00",
       "date": "2027-04-24",
       "all_day": false,
       "scope": "off-base",
-      "venue": "upper range mrpc",
-      "address": "1600 62nd St SW, Minot, ND",
+      "venue": "Minot Rifle & Pistol Club",
+      "address": "",
       "description": "Long-range rifle competition (200 to 725 yards) modeled after the Quigley match. Open to new shooters and spectators. Club notes: Contact Rob M with questions at (701) 240-8670 Match starts at 10:00",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "image": "",
