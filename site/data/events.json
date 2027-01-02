@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:07:24.851777-06:00",
+  "generated_at": "2027-01-02T01:04:34.319344-06:00",
   "timezone": "America/Chicago",
   "window_days": 120,
   "categories": [
@@ -14,10 +14,10 @@
     "Free"
   ],
   "counts": {
-    "total": 538,
+    "total": 536,
     "on_base": 90,
-    "off_base": 448,
-    "shooting_sports": 80
+    "off_base": 446,
+    "shooting_sports": 81
   },
   "facilities": {
     "bowling": {
@@ -27,7 +27,7 @@
       "phone": "701-727-4715",
       "status": "open",
       "hours_summary": "Tue-Thu: 4 PM-9 PM | Fri: 4 PM-10 PM | Sat: 2 PM-9 PM | Sat Adults-Only Bowling: 9 PM-Midnight",
-      "checked_at": "2027-01-01T19:07:27.233655-06:00"
+      "checked_at": "2027-01-02T01:04:36.123169-06:00"
     },
     "golf": {
       "id": "golf",
@@ -36,13 +36,13 @@
       "phone": "701-723-3164",
       "status": "seasonal_closed",
       "hours_summary": "Seasonal (Spring-Fall): Mon-Fri: 9:00AM - Dusk | Sat-Sun: 8:00AM - Dusk",
-      "checked_at": "2027-01-01T19:07:27.233655-06:00"
+      "checked_at": "2027-01-02T01:04:36.123169-06:00"
     },
     "holiday_hours": {
       "title": "Click Here for FSS Facility Holiday Hours",
       "url": "https://5thforcesupport.com/wp-content/uploads/2026/12/FSS-Facility-Holiday-Hours-New-Year.pdf",
       "is_image": false,
-      "checked_at": "2027-01-01T19:07:27.233655-06:00"
+      "checked_at": "2027-01-02T01:04:36.123169-06:00"
     }
   },
   "sources": [
@@ -53,9 +53,9 @@
       "url": "https://5thforcesupport.com/events/",
       "status": "ok",
       "raw_count": 76,
-      "duration_sec": 2.38,
+      "duration_sec": 1.8,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 76
     },
     {
@@ -65,9 +65,9 @@
       "url": "https://5thforcesupport.com/bowling/",
       "status": "ok",
       "raw_count": 19,
-      "duration_sec": 2.38,
+      "duration_sec": 1.4,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 13
     },
     {
@@ -76,23 +76,23 @@
       "scope": "off-base",
       "url": "http://www.minotrifleandpistol.com/calendar.html",
       "status": "ok",
-      "raw_count": 82,
-      "duration_sec": 0.93,
+      "raw_count": 83,
+      "duration_sec": 0.87,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
-      "active_count": 79
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
+      "active_count": 80
     },
     {
       "id": "visit-minot",
       "name": "Visit Minot",
       "scope": "off-base",
       "url": "https://visitminot.org/",
-      "status": "ok",
-      "raw_count": 277,
-      "duration_sec": 7.09,
-      "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
-      "active_count": 247
+      "status": "cached",
+      "raw_count": 247,
+      "duration_sec": 0.07,
+      "error": "HTTP Error 403: Forbidden",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
+      "active_count": 240
     },
     {
       "id": "minot-parks",
@@ -101,9 +101,9 @@
       "url": "https://minotparks.com/events/",
       "status": "ok",
       "raw_count": 3,
-      "duration_sec": 0.4,
+      "duration_sec": 0.53,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 3
     },
     {
@@ -113,9 +113,9 @@
       "url": "https://www.minotlibrary.org/calendar/",
       "status": "ok",
       "raw_count": 26,
-      "duration_sec": 0.91,
+      "duration_sec": 0.68,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 25
     },
     {
@@ -124,11 +124,11 @@
       "scope": "off-base",
       "url": "https://msubeavers.com/calendar",
       "status": "ok",
-      "raw_count": 59,
-      "duration_sec": 0.63,
+      "raw_count": 63,
+      "duration_sec": 0.4,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
-      "active_count": 59
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
+      "active_count": 63
     },
     {
       "id": "msu-campus",
@@ -137,9 +137,9 @@
       "url": "https://www.minotstateu.edu/calendar/",
       "status": "ok",
       "raw_count": 10,
-      "duration_sec": 0.45,
+      "duration_sec": 0.34,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 10
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://mouseriverplayers.com/mrp-calendar/",
       "status": "ok",
       "raw_count": 13,
-      "duration_sec": 0.26,
+      "duration_sec": 0.17,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 13
     },
     {
@@ -161,9 +161,9 @@
       "url": "https://skibwp.com/events/",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.42,
+      "duration_sec": 0.11,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 1
     },
     {
@@ -173,9 +173,9 @@
       "url": "https://northernsentry.com/events/",
       "status": "ok",
       "raw_count": 12,
-      "duration_sec": 3.0,
+      "duration_sec": 2.37,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 12
     },
     {
@@ -185,9 +185,9 @@
       "url": "https://ndstatefair.com/events/",
       "status": "ok",
       "raw_count": 0,
-      "duration_sec": 0.73,
+      "duration_sec": 1.1,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 0
     },
     {
@@ -197,181 +197,13 @@
       "url": "https://www.ymcaminot.org/events",
       "status": "ok",
       "raw_count": 1,
-      "duration_sec": 0.2,
+      "duration_sec": 0.1,
       "error": null,
-      "last_synced": "2027-01-01T19:07:24.851777-06:00",
+      "last_synced": "2027-01-02T01:04:34.319344-06:00",
       "active_count": 0
     }
   ],
   "events": [
-    {
-      "id": "da03d20ad1b1",
-      "title": "Hangovers & Pints",
-      "start": "2027-01-01T00:00:00-06:00",
-      "end": "2027-01-01T23:59:59-06:00",
-      "date": "2027-01-01",
-      "all_day": true,
-      "scope": "off-base",
-      "venue": "Ebeneezer’s",
-      "address": "300 Central Ave E, Minot, ND",
-      "description": "🍺 Hangovers & Pints – New Year’s Day at Ebeneezer’s Had a little too much fun ringing in 2027? Roll out of bed, throw on something comfortable, and head to Ebeneezer’s for Hangovers & Pints! Date: January 1, 2027 Time: All day Location: Ebeneezer’s Eatery & Irish Pub Enjoy a laid-back New Year’s Day featuring: 🍔…",
-      "url": "https://visitminot.org/event-calendar/hangovers-pints/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/hangovers-and-pints-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "74a1c7c69957",
-      "title": "Outdoor Ice Skating – Citizens Alley",
-      "start": "2027-01-01T08:00:00-06:00",
-      "end": "2027-01-01T20:00:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Citizens Alley",
-      "address": "3 1st St SE Suite 2, Minot",
-      "description": "⛸️ Grab your skates and skate on real ice in the outdoor rink at Citizens Alley! Enjoy leisure skating daily from 8 AM-8 PM when the rink isn’t reserved or hosting a scheduled activity. Bring your own skates to skate for FREE or rent a pair during Skate Shack hours. Start Time: 8:00 AM End Time: 8:00 PM",
-      "url": "https://visitminot.org/event-calendar/outdoor-ice-skating/2027-01-01/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/5-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "92cda9994b66",
-      "title": "TODDLER JUMP TIME!! High Air Ground",
-      "start": "2027-01-01T10:00:00-06:00",
-      "end": "2027-01-01T15:00:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "",
-      "address": "",
-      "description": "It’s Toddler Time every Friday from 10-3pm! Parent and child 3 and under for only $12! Add another child for $8",
-      "url": "https://northernsentry.com/events/toddler-jump-time-high-air-ground/",
-      "image": "https://northernsentry.com/wp-content/uploads/2024/02/Calendar-of-Events-169-2024-01-19T152126.215.avif",
-      "cost": "",
-      "categories": [
-        "Family & Kids"
-      ],
-      "source_id": "northern-sentry",
-      "source_name": "Northern Sentry"
-    },
-    {
-      "id": "5b1016282511",
-      "title": "Caesar Day at The Spot",
-      "start": "2027-01-01T11:00:00-06:00",
-      "end": "2027-01-01T16:00:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "The Spot",
-      "address": "6 2nd Street NE, Minot, ND",
-      "description": "Caesar Day at The Spot January 1, 2027 | 11 AM – 4 PM Kick off the New Year at The Spot with a build-your-own Caesar bar! Customize your classic Caesar or switch things up by swapping vodka for gin, tequila or, if you’re feeling adventurous, mango habanero whiskey. Enjoy a complimentary light brunch featuring…",
-      "url": "https://visitminot.org/event-calendar/caesar-day-at-the-spot/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/Caesar-day-768x432.jpg",
-      "cost": "",
-      "categories": [
-        "Food & Social"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "d8cf0947a68f",
-      "title": "House of Skatin’ Pop-Up Roller Rink",
-      "start": "2027-01-01T16:00:00-06:00",
-      "end": "2027-01-01T18:00:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "North Dakota State Fair Center",
-      "address": "2005 Burdick Expressway East, Minot, ND",
-      "description": "House of Skatin’ Pop-Up Roller Rink Roll into the New Year with House of Skatin’! Grab your friends and family and head to the North Dakota State Fair Center for two days of indoor roller skating. With multiple skating sessions throughout the weekend, it’s the perfect opportunity to get active, escape the winter…",
-      "url": "https://visitminot.org/event-calendar/house-of-skatin-pop-up-roller-rink/2027-01-01/1/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/House-of-Skatin-1-768x432.jpg",
-      "cost": "$5 – $8",
-      "categories": [
-        "Family & Kids",
-        "Outdoors & Rec",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "110d5314386b",
-      "title": "Minot Minotauros vs. Bismarck Bobcats",
-      "start": "2027-01-01T19:30:00-06:00",
-      "end": "2027-01-01T22:00:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Maysa Arena",
-      "address": "2501 W Burdick Expy, Minot, ND",
-      "description": "🏒 Minot Minotauros vs. Bismarck Bobcats Get ready for a night of hockey at the Maysa Arena as the Minot Minotauros take on the Bismarck Bobcats! ⏰ Puck drops: 7:35 PM 📍 Maysa Arena 🎟️ Tickets: • $12 Barstool Seating • $10 Assigned Seating • $9 Advance Online Tickets • Kids 5 & under are FREE! Come out, cheer on the…",
-      "url": "https://visitminot.org/event-calendar/minot-minotauros-vs-bismarck-bobcats/2027-01-01/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/08/Events-Calendar-Graphics-14-768x432.png",
-      "cost": "$9 – $12",
-      "categories": [
-        "Family & Kids",
-        "Sports"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "bb8b5383a36f",
-      "title": "Prodigal Road @ Bootlegrz!",
-      "start": "2027-01-01T20:00:00-06:00",
-      "end": "2027-01-01T23:59:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "Bootlegrz Bar",
-      "address": "515 20th Ave SE STE 2B, Minot, ND",
-      "description": "Live Music Thursday & Friday night! Thursday 8:30pm-12:30am & Friday 8pm – Midnight!",
-      "url": "https://visitminot.org/event-calendar/prodigal-road-bootlegrz/2027-01-01/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/10/Prodigal-Road-768x432.jpg",
-      "cost": "Possible Cover Charge",
-      "categories": [
-        "Arts & Music",
-        "Food & Social"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
-    {
-      "id": "39d6efaadb01",
-      "title": "New Year’s Eve with The Donny Dahl Band",
-      "start": "2027-01-01T21:30:00-06:00",
-      "end": "2027-01-01T23:30:00-06:00",
-      "date": "2027-01-01",
-      "all_day": false,
-      "scope": "off-base",
-      "venue": "The Original Bar and Nightclub",
-      "address": "720 N Broadway, Minot, ND",
-      "description": "New Year’s Eve with The Donny Dahl Band Ring in 2027 with a weekend of live music at The Original Bar and Nightclub! Presented by Bitzergency, The Donny Dahl Band takes the stage on New Year’s Eve to send off 2026 with a night of music, dancing, and celebration. The party continues Friday and Saturday with two more…",
-      "url": "https://visitminot.org/event-calendar/new-years-eve-with-the-donny-dahl-band/2027-01-01/",
-      "image": "https://visitminot.org/wp-content/uploads/2026/12/Donny-Dahl-Band-768x432.jpg",
-      "cost": "Cover Charge",
-      "categories": [
-        "Arts & Music",
-        "Food & Social",
-        "Community & Fair"
-      ],
-      "source_id": "visit-minot",
-      "source_name": "Visit Minot"
-    },
     {
       "id": "bf08fe4f7234",
       "title": "Winter STEAM Challenges",
@@ -1592,6 +1424,26 @@
       "source_name": "5th FSS (Minot AFB)"
     },
     {
+      "id": "63856959afa5",
+      "title": "TODDLER JUMP TIME!! High Air Ground",
+      "start": "2027-01-08T10:00:00-06:00",
+      "end": "2027-01-08T15:00:00-06:00",
+      "date": "2027-01-08",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "",
+      "address": "",
+      "description": "It’s Toddler Time every Friday from 10-3pm! Parent and child 3 and under for only $12! Add another child for $8",
+      "url": "https://northernsentry.com/events/toddler-jump-time-high-air-ground/",
+      "image": "https://northernsentry.com/wp-content/uploads/2024/02/Calendar-of-Events-169-2024-01-19T152126.215.avif",
+      "cost": "",
+      "categories": [
+        "Family & Kids"
+      ],
+      "source_id": "northern-sentry",
+      "source_name": "Northern Sentry"
+    },
+    {
       "id": "ebf64e1a59fc",
       "title": "Conversations with the Mayor",
       "start": "2027-01-08T13:00:00-06:00",
@@ -1623,12 +1475,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs Midland University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10275&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -2040,12 +1890,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs Midland University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10276&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -2893,12 +2741,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs University of Jamestown Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10277&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -2935,10 +2781,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs University of Sioux Falls Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10238&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -2978,12 +2823,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs Midland University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10314&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -3000,10 +2843,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs University of Sioux Falls Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10163&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -3231,10 +3073,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs Southwest Minnesota State University Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10239&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -3252,12 +3093,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs University of Jamestown Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10278&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -3294,10 +3133,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs Southwest Minnesota State University Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10164&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -3315,12 +3153,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs Midland University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10315&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -3881,12 +3717,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs University of Mary Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10316&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -4198,10 +4032,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs Winona State University Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10240&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -4239,10 +4072,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs Winona State University Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10165&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -4514,10 +4346,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs Concordia-St. Paul Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10241&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -4535,10 +4366,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs Concordia-St. Paul Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10166&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -6722,10 +6552,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs University of Minnesota Crookston Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10246&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -6763,10 +6592,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs University of Minnesota Crookston Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10171&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -6804,12 +6632,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs Lindenwood University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10285&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -6888,12 +6714,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs University of Jamestown Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10322&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -7075,10 +6899,9 @@
       "address": "",
       "description": "Minot State Men's Basketball vs Minnesota State University Moorhead Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10247&amp;sport_id=7",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/3-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -7096,12 +6919,10 @@
       "address": "",
       "description": "Minot State Women's Hockey vs Lindenwood University Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10286&amp;sport_id=31",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/4-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -7140,10 +6961,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs Minnesota State University Moorhead Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10172&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -7202,12 +7022,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs University of Jamestown Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10323&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -7511,10 +7329,9 @@
       "address": "",
       "description": "Minot State Women's Basketball vs Northern State University Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10173&amp;sport_id=11",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/2-1-768x432.jpg",
-      "cost": "$11 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
         "Sports"
       ],
       "source_id": "msu-beavers",
@@ -8060,12 +7877,10 @@
       "address": "",
       "description": "Minot State Men's Hockey vs University of Jamestown Streaming Video: https://www.midcosportsplus.com/?school=minot-state-university Tickets: https://events.hometownticketing.com/boxoffice/minotstate/L2VtYmVkL2FsbA==",
       "url": "https://msubeavers.com/calendar.aspx?game_id=10324&amp;sport_id=39",
-      "image": "https://visitminot.org/wp-content/uploads/2026/09/5-768x432.jpg",
-      "cost": "$6 – $16",
+      "image": "",
+      "cost": "",
       "categories": [
-        "Family & Kids",
-        "Sports",
-        "Food & Social"
+        "Sports"
       ],
       "source_id": "msu-beavers",
       "source_name": "Minot State Beavers"
@@ -11351,6 +11166,106 @@
       ],
       "source_id": "5fss",
       "source_name": "5th FSS (Minot AFB)"
+    },
+    {
+      "id": "68bd7ece9ed4",
+      "title": "Minot State Softball vs Wayne State College - Game 1",
+      "start": "2027-05-01T12:00:00-05:00",
+      "end": "2027-05-01T14:00:00-05:00",
+      "date": "2027-05-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, SCHEELS South Hill Softball Complex",
+      "address": "",
+      "description": "Minot State Softball vs Wayne State College - Game 1",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10372&amp;sport_id=9",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "f45bfa8f821d",
+      "title": "IDPA Defensive Pistol Match (Action Shooting)",
+      "start": "2027-05-01T13:00:00-05:00",
+      "end": "2027-05-01T18:00:00-05:00",
+      "date": "2027-05-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Indoor range",
+      "address": "1600 62nd St SW, Minot, ND",
+      "description": "International Defensive Pistol Association (IDPA) defensive pistol competition using practical holsters and realistic scenarios. New shooters are welcome, and no club membership is required. Club notes: Match Director Jason G +1 (701) 720-1598 8 am setup 10 am hammers down 100+ round count",
+      "url": "http://www.minotrifleandpistol.com/calendar.html",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Shooting Sports"
+      ],
+      "source_id": "mrpc",
+      "source_name": "Minot Rifle & Pistol Club"
+    },
+    {
+      "id": "50c3f41f68c6",
+      "title": "Minot State Baseball vs Bemidji State University - Game 1",
+      "start": "2027-05-01T13:30:00-05:00",
+      "end": "2027-05-01T16:30:00-05:00",
+      "date": "2027-05-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, Corbett Field",
+      "address": "",
+      "description": "Minot State Baseball vs Bemidji State University - Game 1",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10418&amp;sport_id=1",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "e31cb062baa2",
+      "title": "Minot State Softball vs Wayne State College - Game 2",
+      "start": "2027-05-01T14:00:00-05:00",
+      "end": "2027-05-01T16:00:00-05:00",
+      "date": "2027-05-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, SCHEELS South Hill Softball Complex",
+      "address": "",
+      "description": "Minot State Softball vs Wayne State College - Game 2",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10373&amp;sport_id=9",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
+    },
+    {
+      "id": "8af4a5aa4d94",
+      "title": "Minot State Baseball vs Bemidji State University - Game 2",
+      "start": "2027-05-01T16:00:00-05:00",
+      "end": "2027-05-01T19:00:00-05:00",
+      "date": "2027-05-01",
+      "all_day": false,
+      "scope": "off-base",
+      "venue": "Minot, ND, Corbett Field",
+      "address": "",
+      "description": "Minot State Baseball vs Bemidji State University - Game 2",
+      "url": "https://msubeavers.com/calendar.aspx?game_id=10419&amp;sport_id=1",
+      "image": "",
+      "cost": "",
+      "categories": [
+        "Sports"
+      ],
+      "source_id": "msu-beavers",
+      "source_name": "Minot State Beavers"
     }
   ]
 }
